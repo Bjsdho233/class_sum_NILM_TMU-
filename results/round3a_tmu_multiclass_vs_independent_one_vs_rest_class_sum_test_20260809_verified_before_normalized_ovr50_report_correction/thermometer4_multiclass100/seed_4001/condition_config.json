@@ -1,0 +1,28 @@
+{
+  "experiment_id": "round3a_tmu_multiclass_vs_independent_one_vs_rest_class_sum_test",
+  "experiment_name": "Round 3A — TMU multiclass versus independent one-vs-rest class-sum test",
+  "condition_id": "thermometer4_multiclass100",
+  "condition_display_name": "Thermometer 4-bit feature-matched encoding with one three-class multiclass TM, 100 clauses per class",
+  "encoding": "thermometer4",
+  "architecture": "one_three_class_multiclass_tm",
+  "number_of_clauses": 100,
+  "model_count": 1,
+  "total_class_clauses": 300,
+  "clauses_per_target_class": 100,
+  "training_rows_per_model_per_epoch": 150,
+  "training_rows_per_ensemble_per_epoch": 150,
+  "source": "strictly_reused_frozen_five_seed_reference",
+  "root_seed": 4001,
+  "model_root_seeds": [
+    4001,
+    4002,
+    4003,
+    4004,
+    4005
+  ],
+  "child_seeds": null,
+  "training_scope": "strictly reused isolated-only multiclass reference",
+  "background_training": false,
+  "overlap_training": false,
+  "test_used_for_selection": false
+}

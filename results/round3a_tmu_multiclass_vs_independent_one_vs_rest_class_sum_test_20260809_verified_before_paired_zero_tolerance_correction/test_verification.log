@@ -1,0 +1,102 @@
+2026-08-09 11:33:18,009 - matplotlib.font_manager - DEBUG - Using fontManager instance from C:\Users\TTH\.matplotlib\fontlist-v390.json
+2026-08-09 11:33:19,003 - tmu.util.cuda_profiler - WARNING - Could not import pycuda: No module named 'pycuda'
+2026-08-09 11:33:19,005 - tmu.clause_bank.clause_bank_cuda - ERROR - No module named 'pycuda'
+Traceback (most recent call last):
+  File "D:\projects\class_sum_rTM_NILM\.venv\Lib\site-packages\tmu\clause_bank\clause_bank_cuda.py", line 41, in <module>
+    from pycuda._driver import Device, Context
+ModuleNotFoundError: No module named 'pycuda'
+2026-08-09 11:33:19,008 - tmu.clause_bank.clause_bank_cuda - WARNING - Could not import pycuda. This indicates that it is not installed! A possible fix is to run 'pip install pycuda'. Fallback to CPU ClauseBanks.
+seed 4001: 0.15s, train_acc=1.000, test isolated argmax=0.333
+seed 4002: 0.19s, train_acc=1.000, test isolated argmax=0.333
+seed 4003: 0.16s, train_acc=1.000, test isolated argmax=0.333
+seed 4004: 0.17s, train_acc=1.000, test isolated argmax=0.333
+seed 4005: 0.13s, train_acc=1.000, test isolated argmax=0.333
+test_boolean_features_match_source_reference_elementwise (test_data_pipeline.DataPipelineTests.test_boolean_features_match_source_reference_elementwise) ... ok
+test_encoder_is_fit_on_train_only (test_data_pipeline.DataPipelineTests.test_encoder_is_fit_on_train_only) ... ok
+test_features_read_aggregate_only (test_data_pipeline.DataPipelineTests.test_features_read_aggregate_only) ... ok
+test_fixed_class_mapping (test_data_pipeline.DataPipelineTests.test_fixed_class_mapping) ... ok
+test_pooling_maps_300_raw_samples_to_60_contiguous_means (test_data_pipeline.DataPipelineTests.test_pooling_maps_300_raw_samples_to_60_contiguous_means) ... ok
+test_snapshot_tmu_arrays_have_uint32_dtypes_and_frozen_shapes (test_data_pipeline.DataPipelineTests.test_snapshot_tmu_arrays_have_uint32_dtypes_and_frozen_shapes) ... ok
+test_train_dataset_is_entirely_isolated_k1 (test_data_pipeline.DataPipelineTests.test_train_dataset_is_entirely_isolated_k1) ... ok
+test_zero_std_is_one_and_bits_are_time_major_msb_first (test_data_pipeline.DataPipelineTests.test_zero_std_is_one_and_bits_are_time_major_msb_first) ... ok
+test_audit_records_boundaries_and_widths (test_encoding.EncodingTests.test_audit_records_boundaries_and_widths) ... ok
+test_binary4_matches_source_reference (test_encoding.EncodingTests.test_binary4_matches_source_reference) ... ok
+test_binary_bit_order_is_msb_first (test_encoding.EncodingTests.test_binary_bit_order_is_msb_first) ... ok
+test_feature_shapes_and_dtype (test_encoding.EncodingTests.test_feature_shapes_and_dtype) ... ok
+test_flatten_is_time_major (test_encoding.EncodingTests.test_flatten_is_time_major) ... ok
+test_higher_value_keeps_lower_thresholds_open (test_encoding.EncodingTests.test_higher_value_keeps_lower_thresholds_open) ... ok
+test_old_baseline_snapshot_still_loads (test_encoding.EncodingTests.test_old_baseline_snapshot_still_loads) ... ok
+test_q16_uses_python_round (test_encoding.EncodingTests.test_q16_uses_python_round) ... ok
+test_q5_boundaries (test_encoding.EncodingTests.test_q5_boundaries) ... ok
+test_snapshot_keeps_raw_windows (test_encoding.EncodingTests.test_snapshot_keeps_raw_windows) ... ok
+test_thermometer_bits_are_binary_and_monotonic (test_encoding.EncodingTests.test_thermometer_bits_are_binary_and_monotonic) ... ok
+test_train_statistics_ignore_validation_and_test (test_encoding.EncodingTests.test_train_statistics_ignore_validation_and_test) ... ok
+test_variants_share_data_labels_and_metadata (test_encoding.EncodingTests.test_variants_share_data_labels_and_metadata) ... ok
+test_full_parity_accepts_new_result_fields (test_encoding_ablation.BaselineParityTests.test_full_parity_accepts_new_result_fields) ... ok
+test_rebuilds_only_derived_files (test_encoding_ablation.ExistingReportTests.test_rebuilds_only_derived_files) ... ok
+test_baseline_path_is_rejected (test_encoding_ablation.OutputSafetyTests.test_baseline_path_is_rejected) ... ok
+test_nonempty_output_is_rejected (test_encoding_ablation.OutputSafetyTests.test_nonempty_output_is_rejected) ... ok
+test_duplicate_identity_is_rejected (test_encoding_ablation.PairedRowsTests.test_duplicate_identity_is_rejected) ... ok
+test_missing_identity_is_rejected (test_encoding_ablation.PairedRowsTests.test_missing_identity_is_rejected) ... ok
+test_nonfinite_retention_uses_common_groups_only (test_encoding_ablation.PairedRowsTests.test_nonfinite_retention_uses_common_groups_only) ... ok
+test_pairs_by_seed_and_group (test_encoding_ablation.PairedRowsTests.test_pairs_by_seed_and_group) ... ok
+test_launches_python_module_process (test_encoding_ablation.WorkerIsolationTests.test_launches_python_module_process) ... ok
+test_real_worker_order_keeps_same_seed_raw_sums (test_encoding_ablation.WorkerIsolationTests.test_real_worker_order_keeps_same_seed_raw_sums) ... ok
+test_calibration_receives_validation_labels_only (test_experiment.ExperimentTests.test_calibration_receives_validation_labels_only) ... ok
+test_tiny_five_seed_end_to_end_writes_complete_seed_directories (test_experiment.ExperimentTests.test_tiny_five_seed_end_to_end_writes_complete_seed_directories) ... ok
+test_child_seed_mapping_is_frozen_and_condition_independent (test_objective_ablation.ExperimentDesignTests.test_child_seed_mapping_is_frozen_and_condition_independent) ... ok
+test_six_conditions_are_complete_and_human_readable (test_objective_ablation.ExperimentDesignTests.test_six_conditions_are_complete_and_human_readable) ... ok
+test_detector_fit_sees_train_only (test_objective_ablation.FitScopeTests.test_detector_fit_sees_train_only) ... ok
+test_frozen_X_shapes_dtype_and_binary_reference (test_objective_ablation.FrozenDataContractTests.test_frozen_X_shapes_dtype_and_binary_reference) ... ok
+test_frozen_files_and_encoded_hashes (test_objective_ablation.FrozenDataContractTests.test_frozen_files_and_encoded_hashes) ... ok
+test_shared_labels_metadata_and_train_scope (test_objective_ablation.FrozenDataContractTests.test_shared_labels_metadata_and_train_scope) ... ok
+test_background_constrained_threshold_maximizes_recall (test_objective_ablation.MetricExtensionTests.test_background_constrained_threshold_maximizes_recall) ... ok
+test_cross_talk_and_conditional_retention (test_objective_ablation.MetricExtensionTests.test_cross_talk_and_conditional_retention) ... ok
+test_all_group_comparison_fields_share_one_numeric_schema (test_objective_ablation.PairedSchemaTests.test_all_group_comparison_fields_share_one_numeric_schema) ... ok
+test_cross_capacity_E_uses_normalized_scores (test_objective_ablation.PairedSchemaTests.test_cross_capacity_E_uses_normalized_scores) ... ok
+test_device_columns_raw_semantics_and_tie_to_absent (test_objective_ablation.ScoreAssemblyTests.test_device_columns_raw_semantics_and_tie_to_absent) ... ok
+test_detector_worker_command_is_one_python_process (test_objective_ablation.WorkerAndParityTests.test_detector_worker_command_is_one_python_process) ... ok
+test_launch_detector_records_independent_subprocess (test_objective_ablation.WorkerAndParityTests.test_launch_detector_records_independent_subprocess) ... ok
+test_multiclass_frozen_reference_parity (test_objective_ablation.WorkerAndParityTests.test_multiclass_frozen_reference_parity) ... ok
+test_anchor_guard_and_balanced_active_sets (test_simulator.SimulatorTests.test_anchor_guard_and_balanced_active_sets) ... ok
+test_basic_transitions_and_two_masks (test_simulator.SimulatorTests.test_basic_transitions_and_two_masks) ... ok
+test_counterfactual_groups_share_components (test_simulator.SimulatorTests.test_counterfactual_groups_share_components) ... ok
+test_power_identity_and_standby (test_simulator.SimulatorTests.test_power_identity_and_standby) ... ok
+test_reproducibility_and_generic_pulse (test_simulator.SimulatorTests.test_reproducibility_and_generic_pulse) ... ok
+test_sample_period_is_configurable (test_simulator.SimulatorTests.test_sample_period_is_configurable) ... ok
+test_split_isolation (test_simulator.SimulatorTests.test_split_isolation) ... ok
+test_trace_contract (test_simulator.SimulatorTests.test_trace_contract) ... ok
+test_train_is_stable_and_isolated (test_simulator.SimulatorTests.test_train_is_stable_and_isolated) ... ok
+test_constructs_exactly_one_three_class_training_model (test_tmu_adapter.TMUAdapterTests.test_constructs_exactly_one_three_class_training_model) ... ok
+test_feature_width_is_set_per_encoding (test_tmu_adapter.TMUAdapterTests.test_feature_width_is_set_per_encoding) ... ok
+test_fit_calls_tmu_once_per_epoch_with_shuffle_true (test_tmu_adapter.TMUAdapterTests.test_fit_calls_tmu_once_per_epoch_with_shuffle_true) ... ok
+test_predict_returns_unclipped_signed_raw_sums_with_n_by_3_shape (test_tmu_adapter.TMUAdapterTests.test_predict_returns_unclipped_signed_raw_sums_with_n_by_3_shape) ... ok
+test_real_tmu_accepts_900_features_and_reloads (test_tmu_adapter.TMUAdapterTests.test_real_tmu_accepts_900_features_and_reloads) ... D:\projects\class_sum_rTM_NILM\.venv\Lib\site-packages\tmu\clause_bank\clause_bank.py:136: DeprecationWarning: NumPy will stop allowing conversion of out-of-bound Python integers to integer arrays.  The conversion of -1 to uint32 will fail in the future.
+For the old behavior, usually:
+    np.array(value).astype(dtype)
+will give the desired result (the cast overflows).
+  self.clause_bank[:, :, 0: self.number_of_state_bits_ta - 1] = np.uint32(~0)
+D:\projects\class_sum_rTM_NILM\.venv\Lib\site-packages\tmu\clause_bank\clause_bank.py:145: DeprecationWarning: NumPy will stop allowing conversion of out-of-bound Python integers to integer arrays.  The conversion of -1 to uint32 will fail in the future.
+For the old behavior, usually:
+    np.array(value).astype(dtype)
+will give the desired result (the cast overflows).
+  self.clause_bank_ind[:, :, :] = np.uint32(~0)
+ok
+test_saved_model_keeps_raw_class_sums (test_tmu_adapter.TMUAdapterTests.test_saved_model_keeps_raw_class_sums) ... ok
+test_tmu_input_dtypes_and_shapes_are_enforced (test_tmu_adapter.TMUAdapterTests.test_tmu_input_dtypes_and_shapes_are_enforced) ... ok
+test_X_is_contiguous_uint32_boolean_with_fixed_width (test_tmu_ovr_adapter.TMUBinaryDetectorAdapterTests.test_X_is_contiguous_uint32_boolean_with_fixed_width) ... ok
+test_constructs_one_binary_tm_with_frozen_parameters (test_tmu_ovr_adapter.TMUBinaryDetectorAdapterTests.test_constructs_one_binary_tm_with_frozen_parameters) ... ok
+test_fit_calls_once_per_epoch_and_requires_two_classes (test_tmu_ovr_adapter.TMUBinaryDetectorAdapterTests.test_fit_calls_once_per_epoch_and_requires_two_classes) ... ok
+test_labels_are_uint32_zero_one_and_both_present (test_tmu_ovr_adapter.TMUBinaryDetectorAdapterTests.test_labels_are_uint32_zero_one_and_both_present) ... ok
+test_ovr50_has_half_scale_raw_range (test_tmu_ovr_adapter.TMUBinaryDetectorAdapterTests.test_ovr50_has_half_scale_raw_range) ... ok
+test_raw_columns_margin_unclipped_and_tie_behavior (test_tmu_ovr_adapter.TMUBinaryDetectorAdapterTests.test_raw_columns_margin_unclipped_and_tie_behavior) ... ok
+test_real_tmu_binary_shape_range_and_reload (test_tmu_ovr_adapter.TMUBinaryDetectorAdapterTests.test_real_tmu_binary_shape_range_and_reload) ... ok
+test_rejects_odd_or_weighted_clause_configuration (test_tmu_ovr_adapter.TMUBinaryDetectorAdapterTests.test_rejects_odd_or_weighted_clause_configuration) ... ok
+test_rejects_raw_sums_outside_clause_bound (test_tmu_ovr_adapter.TMUBinaryDetectorAdapterTests.test_rejects_raw_sums_outside_clause_bound) ... ok
+test_save_reload_checks_complete_validation_and_test (test_tmu_ovr_adapter.TMUBinaryDetectorAdapterTests.test_save_reload_checks_complete_validation_and_test) ... ok
+test_save_requires_both_check_sets (test_tmu_ovr_adapter.TMUBinaryDetectorAdapterTests.test_save_requires_both_check_sets) ... ok
+
+----------------------------------------------------------------------
+Ran 74 tests in 11.930s
+
+OK

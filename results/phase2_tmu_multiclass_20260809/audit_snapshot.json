@@ -1,0 +1,115 @@
+{
+  "captured_at_formal_run_local": "2026-08-09 00:41:13 +0100",
+  "initial_target_snapshot": {
+    "git_status": "## No commits yet on master; all listed project files untracked",
+    "branch": "master",
+    "commit_count": 0,
+    "files": [
+      ".gitignore",
+      ".python-version",
+      "README.md",
+      "pyproject.toml",
+      "src/class_sum_rtm_nilm/__init__.py",
+      "uv.lock",
+      "REDD/README.md",
+      "REDD/kolter-kddsust11.pdf",
+      "REDD/redd_house1_0.csv",
+      "REDD/redd_house1_1.csv",
+      "REDD/redd_house1_10.csv",
+      "REDD/redd_house1_2.csv",
+      "REDD/redd_house1_3.csv",
+      "REDD/redd_house1_4.csv",
+      "REDD/redd_house1_5.csv",
+      "REDD/redd_house1_6.csv",
+      "REDD/redd_house1_7.csv",
+      "REDD/redd_house1_8.csv",
+      "REDD/redd_house1_9.csv",
+      "REDD/redd_house2_0.csv",
+      "REDD/redd_house2_1.csv",
+      "REDD/redd_house2_2.csv",
+      "REDD/redd_house2_3.csv",
+      "REDD/redd_house2_4.csv",
+      "REDD/redd_house2_5.csv",
+      "REDD/redd_house2_6.csv",
+      "REDD/redd_house3_0.csv",
+      "REDD/redd_house3_1.csv",
+      "REDD/redd_house3_2.csv",
+      "REDD/redd_house3_3.csv",
+      "REDD/redd_house3_4.csv",
+      "REDD/redd_house3_5.csv",
+      "REDD/redd_house4_0.csv",
+      "REDD/redd_house4_1.csv",
+      "REDD/redd_house4_2.csv",
+      "REDD/redd_house4_3.csv",
+      "REDD/redd_house4_4.csv",
+      "REDD/redd_house4_5.csv",
+      "REDD/redd_house5_0.csv",
+      "REDD/redd_house6_0.csv",
+      "REDD/redd_house6_1.csv",
+      "REDD/redd_house6_2.csv",
+      "REDD/redd_house6_3.csv"
+    ],
+    "file_count": 43,
+    "pyproject_toml": "[project]\nname = \"class-sum-rtm-nilm\"\nversion = \"0.1.0\"\ndescription = \"Add your description here\"\nreadme = \"README.md\"\nauthors = [\n    { name = \"Tianhang Tan\", email = \"tanjune326@gmail.com\" }\n]\nrequires-python = \">=3.11\"\ndependencies = [\n    \"numpy==1.26.4\",\n    \"tmu==0.8.3\",\n]\n\n[project.scripts]\nclass-sum-rtm-nilm = \"class_sum_rtm_nilm:main\"\n\n[build-system]\nrequires = [\"uv_build>=0.11.6,<0.12.0\"]\nbuild-backend = \"uv_build\"\n",
+    "note": "REDD was pre-existing user content and was not read by the experiment."
+  },
+  "initial_source_snapshot": {
+    "git_status": [
+      "## main...origin/main",
+      " M tsetlin/clause.py",
+      "?? class_sum/",
+      "?? class_sum_pipeline.py",
+      "?? run_class_sum_mvp.py",
+      "?? simulator.py",
+      "?? tests/test_class_sum_pipeline.py",
+      "?? tests/test_simulator.py",
+      "?? tests/test_tsetlin_consistency.py"
+    ],
+    "concurrent_change_disclosure": "During read-only audit, another process added Han multiseed files and changed class_sum_pipeline.py/run_class_sum_mvp.py. Reference export therefore uses before/after SHA-256 stability gates."
+  },
+  "live_target_git_status": {
+    "command": [
+      "git",
+      "status",
+      "--short",
+      "--branch"
+    ],
+    "returncode": 0,
+    "stdout": "## No commits yet on master\n?? .gitignore\n?? .python-version\n?? README.md\n?? REDD/\n?? pyproject.toml\n?? run_tmu_class_sum_multiseed.py\n?? scripts/\n?? simulator.py\n?? src/\n?? tests/\n?? uv.lock\n",
+    "stderr": ""
+  },
+  "live_source_git_status": {
+    "command": [
+      "git",
+      "status",
+      "--short",
+      "--branch"
+    ],
+    "returncode": 0,
+    "stdout": "## main...origin/main\n M tsetlin/clause.py\n?? class_sum/\n?? class_sum_pipeline.py\n?? run_class_sum_mvp.py\n?? run_han_fixed_multiseed.py\n?? simulator.py\n?? tests/test_class_sum_pipeline.py\n?? tests/test_han_fixed_multiseed.py\n?? tests/test_simulator.py\n?? tests/test_tsetlin_consistency.py\n",
+    "stderr": ""
+  },
+  "source_relevant_sha256": {
+    "simulator.py": "ee7a213cf80aa01f4eb815b62c68d57aa77b579929b58e671bcdf17d08436d99",
+    "class_sum_pipeline.py": "bbe1e622074aa11597aad1aaad77e23aeae9ac6aeb1b67040b5d0aa1315192b6",
+    "run_class_sum_mvp.py": "a1cb4efd7f937a08e8c4df4a750012e341c888729e3db75cf04bd2d390e19186",
+    "tests/test_simulator.py": "34822a0447edeb773dd5bed32b527f1a96f783cce3cf278794ca10993378bdc9",
+    "tests/test_class_sum_pipeline.py": "4c21ca62eb8689bb922150edc3456cceee0f4804ce64a433d5d80491b887df6b",
+    "tsetlin/utils/booleanize.py": "c034f75551d5730584ab89de2c388eb917fda480e4891784bf9d624ccf09157c"
+  },
+  "copied_byte_identical": {
+    "simulator.py": true,
+    "tests/test_simulator.py": true
+  },
+  "environment": {
+    "python": "3.11.15",
+    "numpy": "1.26.4",
+    "tmu": "0.8.3",
+    "tmu_classifier_file": "D:\\projects\\class_sum_rTM_NILM\\.venv\\Lib\\site-packages\\tmu\\models\\classification\\vanilla_classifier.py",
+    "tmu_classifier_signature": "(number_of_clauses: int, T: int, s: float, confidence_driven_updating: bool = False, type_i_ii_ratio: float = 1.0, type_i_feedback: bool = True, type_ii_feedback: bool = True, type_iii_feedback: bool = False, d: float = 200.0, platform: str = 'CPU', patch_dim=None, feature_negation=True, boost_true_positive_feedback=1, reuse_random_feedback=0, max_included_literals=None, number_of_state_bits_ta=8, number_of_state_bits_ind=8, weighted_clauses=False, clause_drop_p=0.0, literal_drop_p=0.0, batch_size=100, incremental=True, type_ia_ii_feedback_ratio=0, absorbing=-1, absorbing_include=None, absorbing_exclude=None, literal_sampling=1.0, feedback_rate_excluded_literals=1, literal_insertion_state=-1, seed=None)",
+    "tmu_fit_signature": "(self, X: numpy.ndarray[numpy.uint32], Y: numpy.ndarray[numpy.uint32], shuffle: bool = True, metrics: Optional[list] = None, *args, **kwargs)",
+    "tmu_predict_signature": "(self, X: numpy.ndarray, clip_class_sum: bool = False, return_class_sums: bool = False, **kwargs)",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "pycuda": "not installed; expected CPU fallback warning accepted"
+  }
+}

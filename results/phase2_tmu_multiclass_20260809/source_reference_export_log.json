@@ -1,0 +1,14 @@
+{
+  "command": [
+    "D:\\projects\\class_sum_NILM\\.venv\\Scripts\\python.exe",
+    "-B",
+    "D:\\projects\\class_sum_rTM_NILM\\scripts\\export_source_reference.py",
+    "--source",
+    "D:\\projects\\class_sum_NILM",
+    "--output-dir",
+    "D:\\projects\\class_sum_rTM_NILM\\temp\\class_sum_tmu"
+  ],
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "\nNormalizing features:   0%|          | 0/150 [00:00<?, ?it/s]\nNormalizing features: 100%|��������������������| 150/150 [00:00<00:00, 6625.03it/s]\n\nBooleanizing features:   0%|          | 0/150 [00:00<?, ?it/s]\nBooleanizing features: 100%|��������������������| 150/150 [00:00<00:00, 7281.36it/s]\n\nNormalizing features:   0%|          | 0/240 [00:00<?, ?it/s]\nNormalizing features: 100%|��������������������| 240/240 [00:00<00:00, 6278.78it/s]\n\nBooleanizing features:   0%|          | 0/240 [00:00<?, ?it/s]\nBooleanizing features: 100%|��������������������| 240/240 [00:00<00:00, 7024.26it/s]\n\nNormalizing features:   0%|          | 0/240 [00:00<?, ?it/s]\nNormalizing features: 100%|��������������������| 240/240 [00:00<00:00, 6523.70it/s]\n\nBooleanizing features:   0%|          | 0/240 [00:00<?, ?it/s]\nBooleanizing features: 100%|��������������������| 240/240 [00:00<00:00, 6725.55it/s]\n"
+}

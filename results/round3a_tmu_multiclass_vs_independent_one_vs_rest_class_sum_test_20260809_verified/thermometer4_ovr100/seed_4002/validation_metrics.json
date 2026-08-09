@@ -1,0 +1,5180 @@
+{
+  "S_present": {
+    "score_discrimination": {
+      "fridge": {
+        "present_vs_absent_auroc": 0.3834722222222222,
+        "present_vs_absent_auprc": 0.4465849650632304,
+        "present_vs_k0_auroc": 0.08458333333333333,
+        "present_vs_k0_auprc": 0.5260207455255279,
+        "k1_present_vs_absent_auroc": 1.0,
+        "k1_present_vs_absent_auprc": 1.0,
+        "k2_present_vs_absent_auroc": 0.02625,
+        "k2_present_vs_absent_auprc": 0.5084913156463537
+      },
+      "microwave": {
+        "present_vs_absent_auroc": 0.956875,
+        "present_vs_absent_auprc": 0.952918091471034,
+        "present_vs_k0_auroc": 0.9261111111111111,
+        "present_vs_k0_auprc": 0.9589479694502275,
+        "k1_present_vs_absent_auroc": 1.0,
+        "k1_present_vs_absent_auprc": 1.0,
+        "k2_present_vs_absent_auroc": 1.0,
+        "k2_present_vs_absent_auprc": 1.0
+      },
+      "dishwasher": {
+        "present_vs_absent_auroc": 0.9991666666666666,
+        "present_vs_absent_auprc": 0.998360655737705,
+        "present_vs_k0_auroc": 1.0,
+        "present_vs_k0_auprc": 1.0,
+        "k1_present_vs_absent_auroc": 1.0,
+        "k1_present_vs_absent_auprc": 1.0,
+        "k2_present_vs_absent_auroc": 0.99875,
+        "k2_present_vs_absent_auprc": 0.9988095238095237
+      }
+    },
+    "counterfactual": {
+      "overall": {
+        "n_groups": 60,
+        "E_iso": {
+          "mean": 8.083333333333334,
+          "median": 9.0,
+          "n_valid": 60,
+          "n_nan": 0
+        },
+        "E_pair": {
+          "mean": 1.85,
+          "median": 4.0,
+          "n_valid": 60,
+          "n_nan": 0
+        },
+        "E_triple": {
+          "mean": 1.2333333333333334,
+          "median": 4.0,
+          "n_valid": 60,
+          "n_nan": 0
+        },
+        "focus_pair_minus_iso": {
+          "mean": -6.233333333333333,
+          "median": -5.0,
+          "n_valid": 60,
+          "n_nan": 0
+        },
+        "focus_triple_minus_iso": {
+          "mean": -6.85,
+          "median": -7.0,
+          "n_valid": 60,
+          "n_nan": 0
+        },
+        "pair_retention_ratio": {
+          "mean": 0.7297347243399874,
+          "median": 0.8562753036437247,
+          "n_valid": 40,
+          "n_nan": 20
+        },
+        "triple_retention_ratio": {
+          "mean": 0.44613351465468176,
+          "median": 0.4083333333333333,
+          "n_valid": 40,
+          "n_nan": 20
+        },
+        "partner_pair_minus_iso": {
+          "mean": 7.0,
+          "median": 7.0,
+          "n_valid": 60,
+          "n_nan": 0
+        },
+        "third_triple_minus_pair": {
+          "mean": 4.683333333333334,
+          "median": 5.5,
+          "n_valid": 60,
+          "n_nan": 0
+        },
+        "E_pair_positive": {
+          "mean": 0.6666666666666666,
+          "median": 1.0,
+          "n_valid": 60,
+          "n_nan": 0
+        },
+        "E_triple_positive": {
+          "mean": 0.65,
+          "median": 1.0,
+          "n_valid": 60,
+          "n_nan": 0
+        },
+        "partner_delta_positive": {
+          "mean": 0.7166666666666667,
+          "median": 1.0,
+          "n_valid": 60,
+          "n_nan": 0
+        },
+        "third_delta_positive": {
+          "mean": 0.6333333333333333,
+          "median": 1.0,
+          "n_valid": 60,
+          "n_nan": 0
+        },
+        "pair_strict_all_positive": {
+          "mean": 0.31666666666666665,
+          "median": 0.0,
+          "n_valid": 60,
+          "n_nan": 0
+        },
+        "triple_strict_all_positive": {
+          "mean": 0.0,
+          "median": 0.0,
+          "n_valid": 60,
+          "n_nan": 0
+        },
+        "focus_triple_minus_pair": {
+          "mean": -0.6166666666666667,
+          "median": 0.0,
+          "n_valid": 60,
+          "n_nan": 0
+        }
+      },
+      "by_focus": {
+        "fridge": {
+          "n_groups": 20,
+          "E_iso": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "E_pair": {
+            "mean": -12.15,
+            "median": -13.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "E_triple": {
+            "mean": -8.45,
+            "median": -8.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "focus_pair_minus_iso": {
+            "mean": -12.15,
+            "median": -13.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "focus_triple_minus_iso": {
+            "mean": -8.45,
+            "median": -8.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "pair_retention_ratio": {
+            "mean": null,
+            "median": null,
+            "n_valid": 0,
+            "n_nan": 20
+          },
+          "triple_retention_ratio": {
+            "mean": null,
+            "median": null,
+            "n_valid": 0,
+            "n_nan": 20
+          },
+          "partner_pair_minus_iso": {
+            "mean": 13.0,
+            "median": 14.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "third_triple_minus_pair": {
+            "mean": 6.8,
+            "median": 7.5,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "E_pair_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "E_triple_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "partner_delta_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "third_delta_positive": {
+            "mean": 0.95,
+            "median": 1.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "pair_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "triple_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "focus_triple_minus_pair": {
+            "mean": 3.7,
+            "median": 3.0,
+            "n_valid": 20,
+            "n_nan": 0
+          }
+        },
+        "microwave": {
+          "n_groups": 20,
+          "E_iso": {
+            "mean": 10.75,
+            "median": 12.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "E_pair": {
+            "mean": 7.0,
+            "median": 5.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "E_triple": {
+            "mean": 3.55,
+            "median": 4.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "focus_pair_minus_iso": {
+            "mean": -3.75,
+            "median": -2.5,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "focus_triple_minus_iso": {
+            "mean": -7.2,
+            "median": -8.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "pair_retention_ratio": {
+            "mean": 0.6667807192807194,
+            "median": 0.6758241758241759,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "triple_retention_ratio": {
+            "mean": 0.2683832833832834,
+            "median": 0.3484848484848485,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "partner_pair_minus_iso": {
+            "mean": 3.5,
+            "median": 2.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "third_triple_minus_pair": {
+            "mean": 3.05,
+            "median": 0.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "E_pair_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "E_triple_positive": {
+            "mean": 0.95,
+            "median": 1.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "partner_delta_positive": {
+            "mean": 0.65,
+            "median": 1.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "third_delta_positive": {
+            "mean": 0.45,
+            "median": 0.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "pair_strict_all_positive": {
+            "mean": 0.5,
+            "median": 0.5,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "triple_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "focus_triple_minus_pair": {
+            "mean": -3.45,
+            "median": -2.0,
+            "n_valid": 20,
+            "n_nan": 0
+          }
+        },
+        "dishwasher": {
+          "n_groups": 20,
+          "E_iso": {
+            "mean": 13.5,
+            "median": 13.5,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "E_pair": {
+            "mean": 10.7,
+            "median": 9.5,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "E_triple": {
+            "mean": 8.6,
+            "median": 6.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "focus_pair_minus_iso": {
+            "mean": -2.8,
+            "median": -0.5,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "focus_triple_minus_iso": {
+            "mean": -4.9,
+            "median": -5.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "pair_retention_ratio": {
+            "mean": 0.7926887293992558,
+            "median": 0.8947368421052632,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "triple_retention_ratio": {
+            "mean": 0.62388374592608,
+            "median": 0.6515151515151515,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "partner_pair_minus_iso": {
+            "mean": 4.5,
+            "median": 3.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "third_triple_minus_pair": {
+            "mean": 4.2,
+            "median": 3.5,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "E_pair_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "E_triple_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "partner_delta_positive": {
+            "mean": 0.5,
+            "median": 0.5,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "third_delta_positive": {
+            "mean": 0.5,
+            "median": 0.5,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "pair_strict_all_positive": {
+            "mean": 0.45,
+            "median": 0.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "triple_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "focus_triple_minus_pair": {
+            "mean": -2.1,
+            "median": -0.5,
+            "n_valid": 20,
+            "n_nan": 0
+          }
+        }
+      },
+      "by_route": {
+        "dishwasher->fridge": {
+          "n_groups": 10,
+          "E_iso": {
+            "mean": 12.7,
+            "median": 11.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_pair": {
+            "mean": 12.7,
+            "median": 11.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_triple": {
+            "mean": 8.5,
+            "median": 7.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_pair_minus_iso": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_triple_minus_iso": {
+            "mean": -4.2,
+            "median": -4.5,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "pair_retention_ratio": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "triple_retention_ratio": {
+            "mean": 0.6623900330536486,
+            "median": 0.6904761904761905,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "partner_pair_minus_iso": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "third_triple_minus_pair": {
+            "mean": 8.4,
+            "median": 7.5,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_pair_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_triple_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "partner_delta_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "third_delta_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "pair_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "triple_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_triple_minus_pair": {
+            "mean": -4.2,
+            "median": -4.5,
+            "n_valid": 10,
+            "n_nan": 0
+          }
+        },
+        "dishwasher->microwave": {
+          "n_groups": 10,
+          "E_iso": {
+            "mean": 14.3,
+            "median": 15.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_pair": {
+            "mean": 8.7,
+            "median": 6.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_triple": {
+            "mean": 8.7,
+            "median": 6.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_pair_minus_iso": {
+            "mean": -5.6,
+            "median": -5.5,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_triple_minus_iso": {
+            "mean": -5.6,
+            "median": -5.5,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "pair_retention_ratio": {
+            "mean": 0.5853774587985116,
+            "median": 0.5454545454545454,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "triple_retention_ratio": {
+            "mean": 0.5853774587985116,
+            "median": 0.5454545454545454,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "partner_pair_minus_iso": {
+            "mean": 9.0,
+            "median": 9.5,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "third_triple_minus_pair": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_pair_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_triple_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "partner_delta_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "third_delta_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "pair_strict_all_positive": {
+            "mean": 0.9,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "triple_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_triple_minus_pair": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          }
+        },
+        "fridge->dishwasher": {
+          "n_groups": 10,
+          "E_iso": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_pair": {
+            "mean": -15.8,
+            "median": -16.5,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_triple": {
+            "mean": -10.1,
+            "median": -10.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_pair_minus_iso": {
+            "mean": -15.8,
+            "median": -16.5,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_triple_minus_iso": {
+            "mean": -10.1,
+            "median": -10.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "pair_retention_ratio": {
+            "mean": null,
+            "median": null,
+            "n_valid": 0,
+            "n_nan": 10
+          },
+          "triple_retention_ratio": {
+            "mean": null,
+            "median": null,
+            "n_valid": 0,
+            "n_nan": 10
+          },
+          "partner_pair_minus_iso": {
+            "mean": 17.5,
+            "median": 17.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "third_triple_minus_pair": {
+            "mean": 9.9,
+            "median": 11.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_pair_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_triple_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "partner_delta_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "third_delta_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "pair_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "triple_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_triple_minus_pair": {
+            "mean": 5.7,
+            "median": 7.0,
+            "n_valid": 10,
+            "n_nan": 0
+          }
+        },
+        "fridge->microwave": {
+          "n_groups": 10,
+          "E_iso": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_pair": {
+            "mean": -8.5,
+            "median": -6.5,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_triple": {
+            "mean": -6.8,
+            "median": -5.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_pair_minus_iso": {
+            "mean": -8.5,
+            "median": -6.5,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_triple_minus_iso": {
+            "mean": -6.8,
+            "median": -5.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "pair_retention_ratio": {
+            "mean": null,
+            "median": null,
+            "n_valid": 0,
+            "n_nan": 10
+          },
+          "triple_retention_ratio": {
+            "mean": null,
+            "median": null,
+            "n_valid": 0,
+            "n_nan": 10
+          },
+          "partner_pair_minus_iso": {
+            "mean": 8.5,
+            "median": 7.5,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "third_triple_minus_pair": {
+            "mean": 3.7,
+            "median": 2.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_pair_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_triple_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "partner_delta_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "third_delta_positive": {
+            "mean": 0.9,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "pair_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "triple_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_triple_minus_pair": {
+            "mean": 1.7,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          }
+        },
+        "microwave->dishwasher": {
+          "n_groups": 10,
+          "E_iso": {
+            "mean": 11.2,
+            "median": 12.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_pair": {
+            "mean": 3.8,
+            "median": 4.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_triple": {
+            "mean": 3.8,
+            "median": 4.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_pair_minus_iso": {
+            "mean": -7.4,
+            "median": -8.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_triple_minus_iso": {
+            "mean": -7.4,
+            "median": -8.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "pair_retention_ratio": {
+            "mean": 0.34125374625374627,
+            "median": 0.3333333333333333,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "triple_retention_ratio": {
+            "mean": 0.34125374625374627,
+            "median": 0.3333333333333333,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "partner_pair_minus_iso": {
+            "mean": 6.6,
+            "median": 7.5,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "third_triple_minus_pair": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_pair_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_triple_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "partner_delta_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "third_delta_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "pair_strict_all_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "triple_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_triple_minus_pair": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          }
+        },
+        "microwave->fridge": {
+          "n_groups": 10,
+          "E_iso": {
+            "mean": 10.3,
+            "median": 12.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_pair": {
+            "mean": 10.2,
+            "median": 12.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_triple": {
+            "mean": 3.3,
+            "median": 4.5,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_pair_minus_iso": {
+            "mean": -0.1,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_triple_minus_iso": {
+            "mean": -7.0,
+            "median": -7.5,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "pair_retention_ratio": {
+            "mean": 0.9923076923076923,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "triple_retention_ratio": {
+            "mean": 0.19551282051282054,
+            "median": 0.38461538461538464,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "partner_pair_minus_iso": {
+            "mean": 0.4,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "third_triple_minus_pair": {
+            "mean": 6.1,
+            "median": 8.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_pair_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_triple_positive": {
+            "mean": 0.9,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "partner_delta_positive": {
+            "mean": 0.3,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "third_delta_positive": {
+            "mean": 0.9,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "pair_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "triple_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_triple_minus_pair": {
+            "mean": -6.9,
+            "median": -7.0,
+            "n_valid": 10,
+            "n_nan": 0
+          }
+        }
+      }
+    },
+    "conditional_retention": {
+      "validity_rule": "retention ratios use groups with E_iso > 0 only",
+      "overall": {
+        "n_groups": 60,
+        "n_E_iso_positive": 40,
+        "P_E_pair_positive_given_E_iso_positive": 1.0,
+        "P_E_triple_positive_given_E_iso_positive": 0.975,
+        "pair_retention_E_iso_positive_only": {
+          "n": 40,
+          "mean": 0.7297347243399874,
+          "median": 0.8562753036437247,
+          "std": 0.2948088182608838,
+          "q1": 0.4,
+          "q3": 1.0,
+          "min": 0.2,
+          "max": 1.0
+        },
+        "triple_retention_E_iso_positive_only": {
+          "n": 40,
+          "mean": 0.44613351465468176,
+          "median": 0.4083333333333333,
+          "std": 0.3407099168875928,
+          "q1": 0.3333333333333333,
+          "q3": 0.6439393939393939,
+          "min": -1.3333333333333333,
+          "max": 0.8888888888888888
+        }
+      },
+      "by_device": {
+        "fridge": {
+          "n_groups": 20,
+          "n_E_iso_positive": 0,
+          "P_E_pair_positive_given_E_iso_positive": null,
+          "P_E_triple_positive_given_E_iso_positive": null,
+          "pair_retention_E_iso_positive_only": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "q1": null,
+            "q3": null,
+            "min": null,
+            "max": null
+          },
+          "triple_retention_E_iso_positive_only": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "q1": null,
+            "q3": null,
+            "min": null,
+            "max": null
+          }
+        },
+        "microwave": {
+          "n_groups": 20,
+          "n_E_iso_positive": 20,
+          "P_E_pair_positive_given_E_iso_positive": 1.0,
+          "P_E_triple_positive_given_E_iso_positive": 0.95,
+          "pair_retention_E_iso_positive_only": {
+            "n": 20,
+            "mean": 0.6667807192807194,
+            "median": 0.6758241758241759,
+            "std": 0.3289120346591886,
+            "q1": 0.3333333333333333,
+            "q3": 1.0,
+            "min": 0.2,
+            "max": 1.0
+          },
+          "triple_retention_E_iso_positive_only": {
+            "n": 20,
+            "mean": 0.2683832833832834,
+            "median": 0.3484848484848485,
+            "std": 0.37250308782234287,
+            "q1": 0.3333333333333333,
+            "q3": 0.38461538461538464,
+            "min": -1.3333333333333333,
+            "max": 0.4444444444444444
+          }
+        },
+        "dishwasher": {
+          "n_groups": 20,
+          "n_E_iso_positive": 20,
+          "P_E_pair_positive_given_E_iso_positive": 1.0,
+          "P_E_triple_positive_given_E_iso_positive": 1.0,
+          "pair_retention_E_iso_positive_only": {
+            "n": 20,
+            "mean": 0.7926887293992558,
+            "median": 0.8947368421052632,
+            "std": 0.24023933607780718,
+            "q1": 0.5909090909090909,
+            "q3": 1.0,
+            "min": 0.4,
+            "max": 1.0
+          },
+          "triple_retention_E_iso_positive_only": {
+            "n": 20,
+            "mean": 0.62388374592608,
+            "median": 0.6515151515151515,
+            "std": 0.17383226127462487,
+            "q1": 0.452020202020202,
+            "q3": 0.7894736842105263,
+            "min": 0.2857142857142857,
+            "max": 0.8888888888888888
+          }
+        }
+      },
+      "by_route": {
+        "dishwasher->fridge": {
+          "n_groups": 10,
+          "n_E_iso_positive": 10,
+          "P_E_pair_positive_given_E_iso_positive": 1.0,
+          "P_E_triple_positive_given_E_iso_positive": 1.0,
+          "pair_retention_E_iso_positive_only": {
+            "n": 10,
+            "mean": 1.0,
+            "median": 1.0,
+            "std": 0.0,
+            "q1": 1.0,
+            "q3": 1.0,
+            "min": 1.0,
+            "max": 1.0
+          },
+          "triple_retention_E_iso_positive_only": {
+            "n": 10,
+            "mean": 0.6623900330536486,
+            "median": 0.6904761904761905,
+            "std": 0.1673197252596844,
+            "q1": 0.6021739130434782,
+            "q3": 0.7763157894736842,
+            "min": 0.2857142857142857,
+            "max": 0.8888888888888888
+          }
+        },
+        "dishwasher->microwave": {
+          "n_groups": 10,
+          "n_E_iso_positive": 10,
+          "P_E_pair_positive_given_E_iso_positive": 1.0,
+          "P_E_triple_positive_given_E_iso_positive": 1.0,
+          "pair_retention_E_iso_positive_only": {
+            "n": 10,
+            "mean": 0.5853774587985116,
+            "median": 0.5454545454545454,
+            "std": 0.17167979310920992,
+            "q1": 0.4111111111111111,
+            "q3": 0.7796052631578947,
+            "min": 0.4,
+            "max": 0.7894736842105263
+          },
+          "triple_retention_E_iso_positive_only": {
+            "n": 10,
+            "mean": 0.5853774587985116,
+            "median": 0.5454545454545454,
+            "std": 0.17167979310920992,
+            "q1": 0.4111111111111111,
+            "q3": 0.7796052631578947,
+            "min": 0.4,
+            "max": 0.7894736842105263
+          }
+        },
+        "fridge->dishwasher": {
+          "n_groups": 10,
+          "n_E_iso_positive": 0,
+          "P_E_pair_positive_given_E_iso_positive": null,
+          "P_E_triple_positive_given_E_iso_positive": null,
+          "pair_retention_E_iso_positive_only": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "q1": null,
+            "q3": null,
+            "min": null,
+            "max": null
+          },
+          "triple_retention_E_iso_positive_only": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "q1": null,
+            "q3": null,
+            "min": null,
+            "max": null
+          }
+        },
+        "fridge->microwave": {
+          "n_groups": 10,
+          "n_E_iso_positive": 0,
+          "P_E_pair_positive_given_E_iso_positive": null,
+          "P_E_triple_positive_given_E_iso_positive": null,
+          "pair_retention_E_iso_positive_only": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "q1": null,
+            "q3": null,
+            "min": null,
+            "max": null
+          },
+          "triple_retention_E_iso_positive_only": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "q1": null,
+            "q3": null,
+            "min": null,
+            "max": null
+          }
+        },
+        "microwave->dishwasher": {
+          "n_groups": 10,
+          "n_E_iso_positive": 10,
+          "P_E_pair_positive_given_E_iso_positive": 1.0,
+          "P_E_triple_positive_given_E_iso_positive": 1.0,
+          "pair_retention_E_iso_positive_only": {
+            "n": 10,
+            "mean": 0.34125374625374627,
+            "median": 0.3333333333333333,
+            "std": 0.062434672838007826,
+            "q1": 0.3333333333333333,
+            "q3": 0.3793706293706294,
+            "min": 0.2,
+            "max": 0.42857142857142855
+          },
+          "triple_retention_E_iso_positive_only": {
+            "n": 10,
+            "mean": 0.34125374625374627,
+            "median": 0.3333333333333333,
+            "std": 0.062434672838007826,
+            "q1": 0.3333333333333333,
+            "q3": 0.3793706293706294,
+            "min": 0.2,
+            "max": 0.42857142857142855
+          }
+        },
+        "microwave->fridge": {
+          "n_groups": 10,
+          "n_E_iso_positive": 10,
+          "P_E_pair_positive_given_E_iso_positive": 1.0,
+          "P_E_triple_positive_given_E_iso_positive": 0.9,
+          "pair_retention_E_iso_positive_only": {
+            "n": 10,
+            "mean": 0.9923076923076923,
+            "median": 1.0,
+            "std": 0.02307692307692306,
+            "q1": 1.0,
+            "q3": 1.0,
+            "min": 0.9230769230769231,
+            "max": 1.0
+          },
+          "triple_retention_E_iso_positive_only": {
+            "n": 10,
+            "mean": 0.19551282051282054,
+            "median": 0.38461538461538464,
+            "std": 0.5128340899199859,
+            "q1": 0.3333333333333333,
+            "q3": 0.38461538461538464,
+            "min": -1.3333333333333333,
+            "max": 0.4444444444444444
+          }
+        }
+      }
+    },
+    "cross_talk": {
+      "isolated": {
+        "active_evidence": {
+          "n": 60,
+          "mean": 8.083333333333334,
+          "median": 9.0,
+          "std": 6.890311233093096,
+          "q1": 0.0,
+          "q3": 13.0,
+          "min": 0.0,
+          "max": 23.0
+        },
+        "inactive_evidence": {
+          "n": 120,
+          "mean": -4.533333333333333,
+          "median": -0.5,
+          "std": 7.720031663723206,
+          "q1": -9.25,
+          "q3": 0.0,
+          "min": -22.0,
+          "max": 9.0
+        },
+        "active_positive_rate": 0.6666666666666666,
+        "inactive_positive_rate": 0.15,
+        "active_minus_max_inactive": {
+          "n": 60,
+          "mean": 8.166666666666666,
+          "median": 6.0,
+          "std": 8.432411016758822,
+          "q1": 0.0,
+          "q3": 12.5,
+          "min": 0.0,
+          "max": 29.0
+        },
+        "selectivity_positive_rate": 0.6333333333333333
+      },
+      "pair": {
+        "active_evidence": {
+          "n": 120,
+          "mean": 2.283333333333333,
+          "median": 4.5,
+          "std": 11.70981307375238,
+          "q1": -6.0,
+          "q3": 12.0,
+          "min": -25.0,
+          "max": 25.0
+        },
+        "inactive_evidence": {
+          "n": 60,
+          "mean": -3.5833333333333335,
+          "median": -4.0,
+          "std": 7.416853930220159,
+          "q1": -10.0,
+          "q3": 1.25,
+          "min": -15.0,
+          "max": 11.0
+        },
+        "active_positive_rate": 0.6583333333333333,
+        "inactive_positive_rate": 0.3,
+        "active_minus_max_inactive": {
+          "n": 120,
+          "mean": 5.866666666666666,
+          "median": 6.0,
+          "std": 15.275215946827798,
+          "q1": -5.25,
+          "q3": 19.0,
+          "min": -25.0,
+          "max": 32.0
+        },
+        "selectivity_positive_rate": 0.6666666666666666
+      },
+      "triple": {
+        "active_evidence": {
+          "n": 180,
+          "mean": 1.3388888888888888,
+          "median": 3.0,
+          "std": 8.952444662330997,
+          "q1": -4.0,
+          "q3": 5.25,
+          "min": -16.0,
+          "max": 15.0
+        },
+        "inactive_evidence": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "std": null,
+          "q1": null,
+          "q3": null,
+          "min": null,
+          "max": null
+        },
+        "active_positive_rate": 0.6277777777777778,
+        "inactive_positive_rate": null,
+        "active_minus_max_inactive": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "std": null,
+          "q1": null,
+          "q3": null,
+          "min": null,
+          "max": null
+        },
+        "selectivity_positive_rate": null
+      }
+    },
+    "methods": {
+      "argmax_one_hot": {
+        "isolated_k1_argmax_accuracy": 0.95,
+        "per_device": {
+          "fridge": {
+            "precision": 0.3,
+            "recall": 0.225,
+            "f1": 0.2571428571428572,
+            "inactive_response_rate": 0.525
+          },
+          "microwave": {
+            "precision": 1.0,
+            "recall": 0.26666666666666666,
+            "f1": 0.4210526315789474,
+            "inactive_response_rate": 0.0
+          },
+          "dishwasher": {
+            "precision": 1.0,
+            "recall": 0.9833333333333333,
+            "f1": 0.9915966386554621,
+            "inactive_response_rate": 0.0
+          }
+        },
+        "macro_precision": 0.7666666666666666,
+        "macro_recall": 0.4916666666666667,
+        "macro_f1": 0.5565973757924222,
+        "micro_f1": 0.59,
+        "micro_precision": 0.7375,
+        "micro_recall": 0.49166666666666664,
+        "exact_match": 0.2375,
+        "concurrency_accuracy": 0.25,
+        "predicted_k_mae": 1.0,
+        "k0_fpr": 1.0,
+        "per_k": {
+          "0": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "1": {
+            "n": 60,
+            "exact_match": 0.95,
+            "precision": 0.95,
+            "recall": 0.95,
+            "f1": 0.9500000000000001,
+            "concurrency_accuracy": 1.0,
+            "predicted_k_mae": 0.0
+          },
+          "2": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "3": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.0
+          }
+        },
+        "per_k_averaging": "micro over the three appliance labels within each k",
+        "zero_division": 0,
+        "per_active_set": {
+          "none": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "fridge": {
+            "n": 20,
+            "exact_match": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "concurrency_accuracy": 1.0,
+            "predicted_k_mae": 0.0
+          },
+          "microwave": {
+            "n": 20,
+            "exact_match": 0.85,
+            "precision": 0.85,
+            "recall": 0.85,
+            "f1": 0.85,
+            "concurrency_accuracy": 1.0,
+            "predicted_k_mae": 0.0
+          },
+          "fridge+microwave": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "dishwasher": {
+            "n": 20,
+            "exact_match": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "concurrency_accuracy": 1.0,
+            "predicted_k_mae": 0.0
+          },
+          "fridge+dishwasher": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "microwave+dishwasher": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "fridge+microwave+dishwasher": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.0
+          }
+        },
+        "simultaneous_true_class_crossing": {
+          "2": 0.0,
+          "3": 0.0
+        },
+        "k0_predicted_k_distribution": {
+          "0": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "1": {
+            "n": 60,
+            "rate": 1.0
+          },
+          "2": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "3": {
+            "n": 0,
+            "rate": 0.0
+          }
+        }
+      },
+      "fixed_per_class": {
+        "isolated_k1_argmax_accuracy": 0.95,
+        "per_device": {
+          "fridge": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "inactive_response_rate": 1.0
+          },
+          "microwave": {
+            "precision": 0.9354838709677419,
+            "recall": 0.9666666666666667,
+            "f1": 0.9508196721311476,
+            "inactive_response_rate": 0.06666666666666667
+          },
+          "dishwasher": {
+            "precision": 0.9836065573770492,
+            "recall": 1.0,
+            "f1": 0.9917355371900827,
+            "inactive_response_rate": 0.016666666666666666
+          }
+        },
+        "macro_precision": 0.8063634761149304,
+        "macro_recall": 0.9888888888888889,
+        "macro_f1": 0.8697406253292991,
+        "micro_f1": 0.8416075650118203,
+        "micro_precision": 0.7325102880658436,
+        "micro_recall": 0.9888888888888889,
+        "exact_match": 0.4708333333333333,
+        "concurrency_accuracy": 0.4708333333333333,
+        "predicted_k_mae": 0.5583333333333333,
+        "k0_fpr": 1.0,
+        "per_k": {
+          "0": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.1166666666666667
+          },
+          "1": {
+            "n": 60,
+            "exact_match": 0.31666666666666665,
+            "precision": 0.594059405940594,
+            "recall": 1.0,
+            "f1": 0.7453416149068323,
+            "concurrency_accuracy": 0.31666666666666665,
+            "predicted_k_mae": 0.6833333333333333
+          },
+          "2": {
+            "n": 60,
+            "exact_match": 0.6333333333333333,
+            "precision": 0.8450704225352113,
+            "recall": 1.0,
+            "f1": 0.916030534351145,
+            "concurrency_accuracy": 0.6333333333333333,
+            "predicted_k_mae": 0.36666666666666664
+          },
+          "3": {
+            "n": 60,
+            "exact_match": 0.9333333333333333,
+            "precision": 1.0,
+            "recall": 0.9777777777777777,
+            "f1": 0.9887640449438202,
+            "concurrency_accuracy": 0.9333333333333333,
+            "predicted_k_mae": 0.06666666666666667
+          }
+        },
+        "per_k_averaging": "micro over the three appliance labels within each k",
+        "zero_division": 0,
+        "per_active_set": {
+          "none": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.1166666666666667
+          },
+          "fridge": {
+            "n": 20,
+            "exact_match": 0.95,
+            "precision": 0.9523809523809523,
+            "recall": 1.0,
+            "f1": 0.975609756097561,
+            "concurrency_accuracy": 0.95,
+            "predicted_k_mae": 0.05
+          },
+          "microwave": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "fridge+microwave": {
+            "n": 20,
+            "exact_match": 0.9,
+            "precision": 0.9523809523809523,
+            "recall": 1.0,
+            "f1": 0.975609756097561,
+            "concurrency_accuracy": 0.9,
+            "predicted_k_mae": 0.1
+          },
+          "dishwasher": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "fridge+dishwasher": {
+            "n": 20,
+            "exact_match": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "concurrency_accuracy": 1.0,
+            "predicted_k_mae": 0.0
+          },
+          "microwave+dishwasher": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "fridge+microwave+dishwasher": {
+            "n": 60,
+            "exact_match": 0.9333333333333333,
+            "precision": 1.0,
+            "recall": 0.9777777777777777,
+            "f1": 0.9887640449438202,
+            "concurrency_accuracy": 0.9333333333333333,
+            "predicted_k_mae": 0.06666666666666667
+          }
+        },
+        "simultaneous_true_class_crossing": {
+          "2": 1.0,
+          "3": 0.9333333333333333
+        },
+        "k0_predicted_k_distribution": {
+          "0": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "1": {
+            "n": 53,
+            "rate": 0.8833333333333333
+          },
+          "2": {
+            "n": 7,
+            "rate": 0.11666666666666667
+          },
+          "3": {
+            "n": 0,
+            "rate": 0.0
+          }
+        }
+      },
+      "dynamic_mvp": {
+        "isolated_k1_argmax_accuracy": 0.95,
+        "per_device": {
+          "fridge": {
+            "precision": 0.49079754601226994,
+            "recall": 0.6666666666666666,
+            "f1": 0.5653710247349824,
+            "inactive_response_rate": 0.6916666666666667
+          },
+          "microwave": {
+            "precision": 0.7058823529411765,
+            "recall": 1.0,
+            "f1": 0.8275862068965517,
+            "inactive_response_rate": 0.4166666666666667
+          },
+          "dishwasher": {
+            "precision": 0.7547169811320755,
+            "recall": 1.0,
+            "f1": 0.8602150537634409,
+            "inactive_response_rate": 0.325
+          }
+        },
+        "macro_precision": 0.6504656266951739,
+        "macro_recall": 0.8888888888888888,
+        "macro_f1": 0.7510574284649917,
+        "micro_f1": 0.7511737089201878,
+        "micro_precision": 0.6504065040650406,
+        "micro_recall": 0.8888888888888888,
+        "exact_match": 0.4166666666666667,
+        "concurrency_accuracy": 0.43333333333333335,
+        "predicted_k_mae": 0.85,
+        "k0_fpr": 1.0,
+        "per_k": {
+          "0": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.9833333333333334
+          },
+          "1": {
+            "n": 60,
+            "exact_match": 0.6666666666666666,
+            "precision": 0.6741573033707865,
+            "recall": 1.0,
+            "f1": 0.8053691275167786,
+            "concurrency_accuracy": 0.6666666666666666,
+            "predicted_k_mae": 0.48333333333333334
+          },
+          "2": {
+            "n": 60,
+            "exact_match": 0.03333333333333333,
+            "precision": 0.7735849056603774,
+            "recall": 0.6833333333333333,
+            "f1": 0.7256637168141593,
+            "concurrency_accuracy": 0.1,
+            "predicted_k_mae": 0.9
+          },
+          "3": {
+            "n": 60,
+            "exact_match": 0.9666666666666667,
+            "precision": 1.0,
+            "recall": 0.9888888888888889,
+            "f1": 0.9944134078212291,
+            "concurrency_accuracy": 0.9666666666666667,
+            "predicted_k_mae": 0.03333333333333333
+          }
+        },
+        "per_k_averaging": "micro over the three appliance labels within each k",
+        "zero_division": 0,
+        "per_active_set": {
+          "none": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.9833333333333334
+          },
+          "fridge": {
+            "n": 20,
+            "exact_match": 0.3,
+            "precision": 0.46511627906976744,
+            "recall": 1.0,
+            "f1": 0.6349206349206349,
+            "concurrency_accuracy": 0.3,
+            "predicted_k_mae": 1.15
+          },
+          "microwave": {
+            "n": 20,
+            "exact_match": 0.85,
+            "precision": 0.8695652173913043,
+            "recall": 1.0,
+            "f1": 0.9302325581395349,
+            "concurrency_accuracy": 0.85,
+            "predicted_k_mae": 0.15
+          },
+          "fridge+microwave": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.8333333333333334,
+            "recall": 0.5,
+            "f1": 0.625,
+            "concurrency_accuracy": 0.2,
+            "predicted_k_mae": 0.8
+          },
+          "dishwasher": {
+            "n": 20,
+            "exact_match": 0.85,
+            "precision": 0.8695652173913043,
+            "recall": 1.0,
+            "f1": 0.9302325581395349,
+            "concurrency_accuracy": 0.85,
+            "predicted_k_mae": 0.15
+          },
+          "fridge+dishwasher": {
+            "n": 20,
+            "exact_match": 0.1,
+            "precision": 1.0,
+            "recall": 0.55,
+            "f1": 0.7096774193548387,
+            "concurrency_accuracy": 0.1,
+            "predicted_k_mae": 0.9
+          },
+          "microwave+dishwasher": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "fridge+microwave+dishwasher": {
+            "n": 60,
+            "exact_match": 0.9666666666666667,
+            "precision": 1.0,
+            "recall": 0.9888888888888889,
+            "f1": 0.9944134078212291,
+            "concurrency_accuracy": 0.9666666666666667,
+            "predicted_k_mae": 0.03333333333333333
+          }
+        },
+        "simultaneous_true_class_crossing": {
+          "2": 0.36666666666666664,
+          "3": 0.9666666666666667
+        },
+        "k0_predicted_k_distribution": {
+          "0": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "1": {
+            "n": 24,
+            "rate": 0.4
+          },
+          "2": {
+            "n": 13,
+            "rate": 0.21666666666666667
+          },
+          "3": {
+            "n": 23,
+            "rate": 0.38333333333333336
+          }
+        }
+      },
+      "always_off": {
+        "isolated_k1_argmax_accuracy": 0.95,
+        "per_device": {
+          "fridge": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "inactive_response_rate": 0.0
+          },
+          "microwave": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "inactive_response_rate": 0.0
+          },
+          "dishwasher": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "inactive_response_rate": 0.0
+          }
+        },
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "macro_f1": 0.0,
+        "micro_f1": 0.0,
+        "micro_precision": 0.0,
+        "micro_recall": 0.0,
+        "exact_match": 0.25,
+        "concurrency_accuracy": 0.25,
+        "predicted_k_mae": 1.5,
+        "k0_fpr": 0.0,
+        "per_k": {
+          "0": {
+            "n": 60,
+            "exact_match": 1.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 1.0,
+            "predicted_k_mae": 0.0
+          },
+          "1": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "2": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.0
+          },
+          "3": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 3.0
+          }
+        },
+        "per_k_averaging": "micro over the three appliance labels within each k",
+        "zero_division": 0,
+        "per_active_set": {
+          "none": {
+            "n": 60,
+            "exact_match": 1.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 1.0,
+            "predicted_k_mae": 0.0
+          },
+          "fridge": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "microwave": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "fridge+microwave": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.0
+          },
+          "dishwasher": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "fridge+dishwasher": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.0
+          },
+          "microwave+dishwasher": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.0
+          },
+          "fridge+microwave+dishwasher": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 3.0
+          }
+        },
+        "simultaneous_true_class_crossing": {
+          "2": 0.0,
+          "3": 0.0
+        },
+        "k0_predicted_k_distribution": {
+          "0": {
+            "n": 60,
+            "rate": 1.0
+          },
+          "1": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "2": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "3": {
+            "n": 0,
+            "rate": 0.0
+          }
+        }
+      },
+      "always_on": {
+        "isolated_k1_argmax_accuracy": 0.95,
+        "per_device": {
+          "fridge": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "inactive_response_rate": 1.0
+          },
+          "microwave": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "inactive_response_rate": 1.0
+          },
+          "dishwasher": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "inactive_response_rate": 1.0
+          }
+        },
+        "macro_precision": 0.5,
+        "macro_recall": 1.0,
+        "macro_f1": 0.6666666666666666,
+        "micro_f1": 0.6666666666666666,
+        "micro_precision": 0.5,
+        "micro_recall": 1.0,
+        "exact_match": 0.25,
+        "concurrency_accuracy": 0.25,
+        "predicted_k_mae": 1.5,
+        "k0_fpr": 1.0,
+        "per_k": {
+          "0": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 3.0
+          },
+          "1": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1": 0.5,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.0
+          },
+          "2": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "3": {
+            "n": 60,
+            "exact_match": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "concurrency_accuracy": 1.0,
+            "predicted_k_mae": 0.0
+          }
+        },
+        "per_k_averaging": "micro over the three appliance labels within each k",
+        "zero_division": 0,
+        "per_active_set": {
+          "none": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 3.0
+          },
+          "fridge": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1": 0.5,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.0
+          },
+          "microwave": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1": 0.5,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.0
+          },
+          "fridge+microwave": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "dishwasher": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1": 0.5,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.0
+          },
+          "fridge+dishwasher": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "microwave+dishwasher": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "fridge+microwave+dishwasher": {
+            "n": 60,
+            "exact_match": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "concurrency_accuracy": 1.0,
+            "predicted_k_mae": 0.0
+          }
+        },
+        "simultaneous_true_class_crossing": {
+          "2": 1.0,
+          "3": 1.0
+        },
+        "k0_predicted_k_distribution": {
+          "0": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "1": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "2": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "3": {
+            "n": 60,
+            "rate": 1.0
+          }
+        }
+      },
+      "background_constrained": {
+        "isolated_k1_argmax_accuracy": 0.95,
+        "per_device": {
+          "fridge": {
+            "precision": 0.5,
+            "recall": 0.008333333333333333,
+            "f1": 0.01639344262295082,
+            "inactive_response_rate": 0.008333333333333333
+          },
+          "microwave": {
+            "precision": 0.9090909090909091,
+            "recall": 0.3333333333333333,
+            "f1": 0.4878048780487804,
+            "inactive_response_rate": 0.03333333333333333
+          },
+          "dishwasher": {
+            "precision": 0.9836065573770492,
+            "recall": 1.0,
+            "f1": 0.9917355371900827,
+            "inactive_response_rate": 0.016666666666666666
+          }
+        },
+        "macro_precision": 0.7975658221559861,
+        "macro_recall": 0.44722222222222224,
+        "macro_f1": 0.49864461928727133,
+        "micro_f1": 0.6098484848484849,
+        "micro_precision": 0.9583333333333334,
+        "micro_recall": 0.44722222222222224,
+        "exact_match": 0.4041666666666667,
+        "concurrency_accuracy": 0.4166666666666667,
+        "predicted_k_mae": 0.8333333333333334,
+        "k0_fpr": 0.06666666666666667,
+        "per_k": {
+          "0": {
+            "n": 60,
+            "exact_match": 0.9333333333333333,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.9333333333333333,
+            "predicted_k_mae": 0.06666666666666667
+          },
+          "1": {
+            "n": 60,
+            "exact_match": 0.6833333333333333,
+            "precision": 0.9761904761904762,
+            "recall": 0.6833333333333333,
+            "f1": 0.803921568627451,
+            "concurrency_accuracy": 0.7,
+            "predicted_k_mae": 0.3
+          },
+          "2": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.967741935483871,
+            "recall": 0.5,
+            "f1": 0.6593406593406593,
+            "concurrency_accuracy": 0.03333333333333333,
+            "predicted_k_mae": 0.9666666666666667
+          },
+          "3": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.0
+          }
+        },
+        "per_k_averaging": "micro over the three appliance labels within each k",
+        "zero_division": 0,
+        "per_active_set": {
+          "none": {
+            "n": 60,
+            "exact_match": 0.9333333333333333,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.9333333333333333,
+            "predicted_k_mae": 0.06666666666666667
+          },
+          "fridge": {
+            "n": 20,
+            "exact_match": 0.05,
+            "precision": 0.5,
+            "recall": 0.05,
+            "f1": 0.09090909090909091,
+            "concurrency_accuracy": 0.1,
+            "predicted_k_mae": 0.9
+          },
+          "microwave": {
+            "n": 20,
+            "exact_match": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "concurrency_accuracy": 1.0,
+            "predicted_k_mae": 0.0
+          },
+          "fridge+microwave": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.9090909090909091,
+            "recall": 0.5,
+            "f1": 0.6451612903225806,
+            "concurrency_accuracy": 0.1,
+            "predicted_k_mae": 0.9
+          },
+          "dishwasher": {
+            "n": 20,
+            "exact_match": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "concurrency_accuracy": 1.0,
+            "predicted_k_mae": 0.0
+          },
+          "fridge+dishwasher": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "microwave+dishwasher": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "fridge+microwave+dishwasher": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.0
+          }
+        },
+        "simultaneous_true_class_crossing": {
+          "2": 0.0,
+          "3": 0.0
+        },
+        "k0_predicted_k_distribution": {
+          "0": {
+            "n": 56,
+            "rate": 0.9333333333333333
+          },
+          "1": {
+            "n": 4,
+            "rate": 0.06666666666666667
+          },
+          "2": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "3": {
+            "n": 0,
+            "rate": 0.0
+          }
+        }
+      }
+    }
+  },
+  "margin": {
+    "score_discrimination": {
+      "fridge": {
+        "present_vs_absent_auroc": 0.38461805555555556,
+        "present_vs_absent_auprc": 0.44339388355082987,
+        "present_vs_k0_auroc": 0.07798611111111112,
+        "present_vs_k0_auprc": 0.5188361677722853,
+        "k1_present_vs_absent_auroc": 1.0,
+        "k1_present_vs_absent_auprc": 1.0,
+        "k2_present_vs_absent_auroc": 0.0,
+        "k2_present_vs_absent_auprc": 0.48907452733366835
+      },
+      "microwave": {
+        "present_vs_absent_auroc": 0.6131597222222221,
+        "present_vs_absent_auprc": 0.712681772101081,
+        "present_vs_k0_auroc": 0.4147222222222222,
+        "present_vs_k0_auprc": 0.7565794545332915,
+        "k1_present_vs_absent_auroc": 1.0,
+        "k1_present_vs_absent_auprc": 1.0,
+        "k2_present_vs_absent_auroc": 1.0,
+        "k2_present_vs_absent_auprc": 1.0
+      },
+      "dishwasher": {
+        "present_vs_absent_auroc": 1.0,
+        "present_vs_absent_auprc": 0.9999999999999999,
+        "present_vs_k0_auroc": 1.0,
+        "present_vs_k0_auprc": 0.9999999999999999,
+        "k1_present_vs_absent_auroc": 1.0,
+        "k1_present_vs_absent_auprc": 1.0,
+        "k2_present_vs_absent_auroc": 1.0,
+        "k2_present_vs_absent_auprc": 0.9999999999999999
+      }
+    },
+    "counterfactual": {
+      "overall": {
+        "n_groups": 60,
+        "E_iso": {
+          "mean": 15.533333333333333,
+          "median": 16.5,
+          "n_valid": 60,
+          "n_nan": 0
+        },
+        "E_pair": {
+          "mean": 2.15,
+          "median": 1.0,
+          "n_valid": 60,
+          "n_nan": 0
+        },
+        "E_triple": {
+          "mean": -0.7833333333333333,
+          "median": -1.0,
+          "n_valid": 60,
+          "n_nan": 0
+        },
+        "focus_pair_minus_iso": {
+          "mean": -13.383333333333333,
+          "median": -14.0,
+          "n_valid": 60,
+          "n_nan": 0
+        },
+        "focus_triple_minus_iso": {
+          "mean": -16.316666666666666,
+          "median": -17.5,
+          "n_valid": 60,
+          "n_nan": 0
+        },
+        "pair_retention_ratio": {
+          "mean": 0.5662091851119451,
+          "median": 0.733974358974359,
+          "n_valid": 40,
+          "n_nan": 20
+        },
+        "triple_retention_ratio": {
+          "mean": 0.013911000001669305,
+          "median": 0.08333333333333333,
+          "n_valid": 40,
+          "n_nan": 20
+        },
+        "partner_pair_minus_iso": {
+          "mean": 12.066666666666666,
+          "median": 10.0,
+          "n_valid": 60,
+          "n_nan": 0
+        },
+        "third_triple_minus_pair": {
+          "mean": 6.583333333333333,
+          "median": 7.0,
+          "n_valid": 60,
+          "n_nan": 0
+        },
+        "E_pair_positive": {
+          "mean": 0.5,
+          "median": 0.5,
+          "n_valid": 60,
+          "n_nan": 0
+        },
+        "E_triple_positive": {
+          "mean": 0.36666666666666664,
+          "median": 0.0,
+          "n_valid": 60,
+          "n_nan": 0
+        },
+        "partner_delta_positive": {
+          "mean": 0.7166666666666667,
+          "median": 1.0,
+          "n_valid": 60,
+          "n_nan": 0
+        },
+        "third_delta_positive": {
+          "mean": 0.6666666666666666,
+          "median": 1.0,
+          "n_valid": 60,
+          "n_nan": 0
+        },
+        "pair_strict_all_positive": {
+          "mean": 0.0,
+          "median": 0.0,
+          "n_valid": 60,
+          "n_nan": 0
+        },
+        "triple_strict_all_positive": {
+          "mean": 0.0,
+          "median": 0.0,
+          "n_valid": 60,
+          "n_nan": 0
+        },
+        "focus_triple_minus_pair": {
+          "mean": -2.933333333333333,
+          "median": 0.0,
+          "n_valid": 60,
+          "n_nan": 0
+        }
+      },
+      "by_focus": {
+        "fridge": {
+          "n_groups": 20,
+          "E_iso": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "E_pair": {
+            "mean": -21.4,
+            "median": -24.5,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "E_triple": {
+            "mean": -13.7,
+            "median": -12.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "focus_pair_minus_iso": {
+            "mean": -21.4,
+            "median": -24.5,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "focus_triple_minus_iso": {
+            "mean": -13.7,
+            "median": -12.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "pair_retention_ratio": {
+            "mean": null,
+            "median": null,
+            "n_valid": 0,
+            "n_nan": 20
+          },
+          "triple_retention_ratio": {
+            "mean": null,
+            "median": null,
+            "n_valid": 0,
+            "n_nan": 20
+          },
+          "partner_pair_minus_iso": {
+            "mean": 24.55,
+            "median": 26.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "third_triple_minus_pair": {
+            "mean": 9.75,
+            "median": 10.5,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "E_pair_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "E_triple_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "partner_delta_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "third_delta_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "pair_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "triple_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "focus_triple_minus_pair": {
+            "mean": 7.7,
+            "median": 6.0,
+            "n_valid": 20,
+            "n_nan": 0
+          }
+        },
+        "microwave": {
+          "n_groups": 20,
+          "E_iso": {
+            "mean": 19.65,
+            "median": 22.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "E_pair": {
+            "mean": 7.6,
+            "median": 1.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "E_triple": {
+            "mean": -3.6,
+            "median": -1.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "focus_pair_minus_iso": {
+            "mean": -12.05,
+            "median": -10.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "focus_triple_minus_iso": {
+            "mean": -23.25,
+            "median": -23.5,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "pair_retention_ratio": {
+            "mean": 0.3799081162502215,
+            "median": 0.3333333333333333,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "triple_retention_ratio": {
+            "mean": -0.5175415586131361,
+            "median": -0.045454545454545456,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "partner_pair_minus_iso": {
+            "mean": 5.3,
+            "median": 2.5,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "third_triple_minus_pair": {
+            "mean": 4.3,
+            "median": 0.5,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "E_pair_positive": {
+            "mean": 0.5,
+            "median": 0.5,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "E_triple_positive": {
+            "mean": 0.1,
+            "median": 0.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "partner_delta_positive": {
+            "mean": 0.65,
+            "median": 1.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "third_delta_positive": {
+            "mean": 0.5,
+            "median": 0.5,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "pair_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "triple_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "focus_triple_minus_pair": {
+            "mean": -11.2,
+            "median": -8.0,
+            "n_valid": 20,
+            "n_nan": 0
+          }
+        },
+        "dishwasher": {
+          "n_groups": 20,
+          "E_iso": {
+            "mean": 26.95,
+            "median": 25.5,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "E_pair": {
+            "mean": 20.25,
+            "median": 19.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "E_triple": {
+            "mean": 14.95,
+            "median": 13.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "focus_pair_minus_iso": {
+            "mean": -6.7,
+            "median": -1.5,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "focus_triple_minus_iso": {
+            "mean": -12.0,
+            "median": -14.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "pair_retention_ratio": {
+            "mean": 0.7525102539736687,
+            "median": 0.875,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "triple_retention_ratio": {
+            "mean": 0.5453635586164748,
+            "median": 0.5561714708056171,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "partner_pair_minus_iso": {
+            "mean": 6.35,
+            "median": 4.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "third_triple_minus_pair": {
+            "mean": 5.7,
+            "median": 4.5,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "E_pair_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "E_triple_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "partner_delta_positive": {
+            "mean": 0.5,
+            "median": 0.5,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "third_delta_positive": {
+            "mean": 0.5,
+            "median": 0.5,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "pair_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "triple_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 20,
+            "n_nan": 0
+          },
+          "focus_triple_minus_pair": {
+            "mean": -5.3,
+            "median": -1.0,
+            "n_valid": 20,
+            "n_nan": 0
+          }
+        }
+      },
+      "by_route": {
+        "dishwasher->fridge": {
+          "n_groups": 10,
+          "E_iso": {
+            "mean": 25.2,
+            "median": 22.5,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_pair": {
+            "mean": 25.2,
+            "median": 22.5,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_triple": {
+            "mean": 14.6,
+            "median": 13.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_pair_minus_iso": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_triple_minus_iso": {
+            "mean": -10.6,
+            "median": -13.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "pair_retention_ratio": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "triple_retention_ratio": {
+            "mean": 0.5857066092856125,
+            "median": 0.5934343434343434,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "partner_pair_minus_iso": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "third_triple_minus_pair": {
+            "mean": 11.4,
+            "median": 10.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_pair_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_triple_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "partner_delta_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "third_delta_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "pair_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "triple_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_triple_minus_pair": {
+            "mean": -10.6,
+            "median": -13.0,
+            "n_valid": 10,
+            "n_nan": 0
+          }
+        },
+        "dishwasher->microwave": {
+          "n_groups": 10,
+          "E_iso": {
+            "mean": 28.7,
+            "median": 30.5,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_pair": {
+            "mean": 15.3,
+            "median": 11.5,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_triple": {
+            "mean": 15.3,
+            "median": 11.5,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_pair_minus_iso": {
+            "mean": -13.4,
+            "median": -14.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_triple_minus_iso": {
+            "mean": -13.4,
+            "median": -14.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "pair_retention_ratio": {
+            "mean": 0.5050205079473373,
+            "median": 0.48041389504804144,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "triple_retention_ratio": {
+            "mean": 0.5050205079473373,
+            "median": 0.48041389504804144,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "partner_pair_minus_iso": {
+            "mean": 12.7,
+            "median": 13.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "third_triple_minus_pair": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_pair_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_triple_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "partner_delta_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "third_delta_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "pair_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "triple_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_triple_minus_pair": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          }
+        },
+        "fridge->dishwasher": {
+          "n_groups": 10,
+          "E_iso": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_pair": {
+            "mean": -26.8,
+            "median": -27.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_triple": {
+            "mean": -16.7,
+            "median": -16.5,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_pair_minus_iso": {
+            "mean": -26.8,
+            "median": -27.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_triple_minus_iso": {
+            "mean": -16.7,
+            "median": -16.5,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "pair_retention_ratio": {
+            "mean": null,
+            "median": null,
+            "n_valid": 0,
+            "n_nan": 10
+          },
+          "triple_retention_ratio": {
+            "mean": null,
+            "median": null,
+            "n_valid": 0,
+            "n_nan": 10
+          },
+          "partner_pair_minus_iso": {
+            "mean": 35.0,
+            "median": 36.5,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "third_triple_minus_pair": {
+            "mean": 13.8,
+            "median": 15.5,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_pair_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_triple_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "partner_delta_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "third_delta_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "pair_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "triple_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_triple_minus_pair": {
+            "mean": 10.1,
+            "median": 12.5,
+            "n_valid": 10,
+            "n_nan": 0
+          }
+        },
+        "fridge->microwave": {
+          "n_groups": 10,
+          "E_iso": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_pair": {
+            "mean": -16.0,
+            "median": -14.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_triple": {
+            "mean": -10.7,
+            "median": -7.5,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_pair_minus_iso": {
+            "mean": -16.0,
+            "median": -14.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_triple_minus_iso": {
+            "mean": -10.7,
+            "median": -7.5,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "pair_retention_ratio": {
+            "mean": null,
+            "median": null,
+            "n_valid": 0,
+            "n_nan": 10
+          },
+          "triple_retention_ratio": {
+            "mean": null,
+            "median": null,
+            "n_valid": 0,
+            "n_nan": 10
+          },
+          "partner_pair_minus_iso": {
+            "mean": 14.1,
+            "median": 11.5,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "third_triple_minus_pair": {
+            "mean": 5.7,
+            "median": 3.5,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_pair_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_triple_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "partner_delta_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "third_delta_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "pair_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "triple_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_triple_minus_pair": {
+            "mean": 5.3,
+            "median": 6.0,
+            "n_valid": 10,
+            "n_nan": 0
+          }
+        },
+        "microwave->dishwasher": {
+          "n_groups": 10,
+          "E_iso": {
+            "mean": 20.8,
+            "median": 21.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_pair": {
+            "mean": -3.0,
+            "median": -2.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_triple": {
+            "mean": -3.0,
+            "median": -2.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_pair_minus_iso": {
+            "mean": -23.8,
+            "median": -24.5,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_triple_minus_iso": {
+            "mean": -23.8,
+            "median": -24.5,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "pair_retention_ratio": {
+            "mean": -0.19851710083289031,
+            "median": -0.10167464114832536,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "triple_retention_ratio": {
+            "mean": -0.19851710083289031,
+            "median": -0.10167464114832536,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "partner_pair_minus_iso": {
+            "mean": 10.0,
+            "median": 11.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "third_triple_minus_pair": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_pair_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_triple_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "partner_delta_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "third_delta_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "pair_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "triple_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_triple_minus_pair": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          }
+        },
+        "microwave->fridge": {
+          "n_groups": 10,
+          "E_iso": {
+            "mean": 18.5,
+            "median": 22.5,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_pair": {
+            "mean": 18.2,
+            "median": 22.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_triple": {
+            "mean": -4.2,
+            "median": -1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_pair_minus_iso": {
+            "mean": -0.3,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_triple_minus_iso": {
+            "mean": -22.7,
+            "median": -23.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "pair_retention_ratio": {
+            "mean": 0.9583333333333333,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "triple_retention_ratio": {
+            "mean": -0.8365660163933821,
+            "median": -0.044466403162055336,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "partner_pair_minus_iso": {
+            "mean": 0.6,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "third_triple_minus_pair": {
+            "mean": 8.6,
+            "median": 10.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_pair_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "E_triple_positive": {
+            "mean": 0.2,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "partner_delta_positive": {
+            "mean": 0.3,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "third_delta_positive": {
+            "mean": 1.0,
+            "median": 1.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "pair_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "triple_strict_all_positive": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n_valid": 10,
+            "n_nan": 0
+          },
+          "focus_triple_minus_pair": {
+            "mean": -22.4,
+            "median": -23.0,
+            "n_valid": 10,
+            "n_nan": 0
+          }
+        }
+      }
+    },
+    "conditional_retention": {
+      "validity_rule": "retention ratios use groups with E_iso > 0 only",
+      "overall": {
+        "n_groups": 60,
+        "n_E_iso_positive": 40,
+        "P_E_pair_positive_given_E_iso_positive": 0.75,
+        "P_E_triple_positive_given_E_iso_positive": 0.55,
+        "pair_retention_E_iso_positive_only": {
+          "n": 40,
+          "mean": 0.5662091851119451,
+          "median": 0.733974358974359,
+          "std": 0.5048860678046134,
+          "q1": 0.22499999999999998,
+          "q3": 1.0,
+          "min": -0.6363636363636364,
+          "max": 1.0
+        },
+        "triple_retention_E_iso_positive_only": {
+          "n": 40,
+          "mean": 0.013911000001669305,
+          "median": 0.08333333333333333,
+          "std": 1.1518776611982255,
+          "q1": -0.045454545454545456,
+          "q3": 0.5463784183296378,
+          "min": -6.666666666666667,
+          "max": 0.875
+        }
+      },
+      "by_device": {
+        "fridge": {
+          "n_groups": 20,
+          "n_E_iso_positive": 0,
+          "P_E_pair_positive_given_E_iso_positive": null,
+          "P_E_triple_positive_given_E_iso_positive": null,
+          "pair_retention_E_iso_positive_only": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "q1": null,
+            "q3": null,
+            "min": null,
+            "max": null
+          },
+          "triple_retention_E_iso_positive_only": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "q1": null,
+            "q3": null,
+            "min": null,
+            "max": null
+          }
+        },
+        "microwave": {
+          "n_groups": 20,
+          "n_E_iso_positive": 20,
+          "P_E_pair_positive_given_E_iso_positive": 0.5,
+          "P_E_triple_positive_given_E_iso_positive": 0.1,
+          "pair_retention_E_iso_positive_only": {
+            "n": 20,
+            "mean": 0.3799081162502215,
+            "median": 0.3333333333333333,
+            "std": 0.602444190021445,
+            "q1": -0.0735645933014354,
+            "q3": 1.0,
+            "min": -0.6363636363636364,
+            "max": 1.0
+          },
+          "triple_retention_E_iso_positive_only": {
+            "n": 20,
+            "mean": -0.5175415586131361,
+            "median": -0.045454545454545456,
+            "std": 1.4316053401020055,
+            "q1": -0.4013157894736842,
+            "q3": -0.027777777777777776,
+            "min": -6.666666666666667,
+            "max": 0.041666666666666664
+          }
+        },
+        "dishwasher": {
+          "n_groups": 20,
+          "n_E_iso_positive": 20,
+          "P_E_pair_positive_given_E_iso_positive": 1.0,
+          "P_E_triple_positive_given_E_iso_positive": 1.0,
+          "pair_retention_E_iso_positive_only": {
+            "n": 20,
+            "mean": 0.7525102539736687,
+            "median": 0.875,
+            "std": 0.2783248180054615,
+            "q1": 0.50849963045085,
+            "q3": 1.0,
+            "min": 0.3,
+            "max": 1.0
+          },
+          "triple_retention_E_iso_positive_only": {
+            "n": 20,
+            "mean": 0.5453635586164748,
+            "median": 0.5561714708056171,
+            "std": 0.19815851939788875,
+            "q1": 0.37681159420289856,
+            "q3": 0.7044871794871794,
+            "min": 0.125,
+            "max": 0.875
+          }
+        }
+      },
+      "by_route": {
+        "dishwasher->fridge": {
+          "n_groups": 10,
+          "n_E_iso_positive": 10,
+          "P_E_pair_positive_given_E_iso_positive": 1.0,
+          "P_E_triple_positive_given_E_iso_positive": 1.0,
+          "pair_retention_E_iso_positive_only": {
+            "n": 10,
+            "mean": 1.0,
+            "median": 1.0,
+            "std": 0.0,
+            "q1": 1.0,
+            "q3": 1.0,
+            "min": 1.0,
+            "max": 1.0
+          },
+          "triple_retention_E_iso_positive_only": {
+            "n": 10,
+            "mean": 0.5857066092856125,
+            "median": 0.5934343434343434,
+            "std": 0.2070058315269192,
+            "q1": 0.5091463414634146,
+            "q3": 0.7355769230769231,
+            "min": 0.125,
+            "max": 0.875
+          }
+        },
+        "dishwasher->microwave": {
+          "n_groups": 10,
+          "n_E_iso_positive": 10,
+          "P_E_pair_positive_given_E_iso_positive": 1.0,
+          "P_E_triple_positive_given_E_iso_positive": 1.0,
+          "pair_retention_E_iso_positive_only": {
+            "n": 10,
+            "mean": 0.5050205079473373,
+            "median": 0.48041389504804144,
+            "std": 0.18007515058772108,
+            "q1": 0.3244047619047619,
+            "q3": 0.6916666666666667,
+            "min": 0.3,
+            "max": 0.75
+          },
+          "triple_retention_E_iso_positive_only": {
+            "n": 10,
+            "mean": 0.5050205079473373,
+            "median": 0.48041389504804144,
+            "std": 0.18007515058772108,
+            "q1": 0.3244047619047619,
+            "q3": 0.6916666666666667,
+            "min": 0.3,
+            "max": 0.75
+          }
+        },
+        "fridge->dishwasher": {
+          "n_groups": 10,
+          "n_E_iso_positive": 0,
+          "P_E_pair_positive_given_E_iso_positive": null,
+          "P_E_triple_positive_given_E_iso_positive": null,
+          "pair_retention_E_iso_positive_only": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "q1": null,
+            "q3": null,
+            "min": null,
+            "max": null
+          },
+          "triple_retention_E_iso_positive_only": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "q1": null,
+            "q3": null,
+            "min": null,
+            "max": null
+          }
+        },
+        "fridge->microwave": {
+          "n_groups": 10,
+          "n_E_iso_positive": 0,
+          "P_E_pair_positive_given_E_iso_positive": null,
+          "P_E_triple_positive_given_E_iso_positive": null,
+          "pair_retention_E_iso_positive_only": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "q1": null,
+            "q3": null,
+            "min": null,
+            "max": null
+          },
+          "triple_retention_E_iso_positive_only": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "q1": null,
+            "q3": null,
+            "min": null,
+            "max": null
+          }
+        },
+        "microwave->dishwasher": {
+          "n_groups": 10,
+          "n_E_iso_positive": 10,
+          "P_E_pair_positive_given_E_iso_positive": 0.0,
+          "P_E_triple_positive_given_E_iso_positive": 0.0,
+          "pair_retention_E_iso_positive_only": {
+            "n": 10,
+            "mean": -0.19851710083289031,
+            "median": -0.10167464114832536,
+            "std": 0.21600253753475943,
+            "q1": -0.3263157894736842,
+            "q3": -0.03777777777777778,
+            "min": -0.6363636363636364,
+            "max": 0.0
+          },
+          "triple_retention_E_iso_positive_only": {
+            "n": 10,
+            "mean": -0.19851710083289031,
+            "median": -0.10167464114832536,
+            "std": 0.21600253753475943,
+            "q1": -0.3263157894736842,
+            "q3": -0.03777777777777778,
+            "min": -0.6363636363636364,
+            "max": 0.0
+          }
+        },
+        "microwave->fridge": {
+          "n_groups": 10,
+          "n_E_iso_positive": 10,
+          "P_E_pair_positive_given_E_iso_positive": 1.0,
+          "P_E_triple_positive_given_E_iso_positive": 0.2,
+          "pair_retention_E_iso_positive_only": {
+            "n": 10,
+            "mean": 0.9583333333333333,
+            "median": 1.0,
+            "std": 0.10034662148993581,
+            "q1": 1.0,
+            "q3": 1.0,
+            "min": 0.6666666666666666,
+            "max": 1.0
+          },
+          "triple_retention_E_iso_positive_only": {
+            "n": 10,
+            "mean": -0.8365660163933821,
+            "median": -0.044466403162055336,
+            "std": 1.9618301134582834,
+            "q1": -0.5126050420168067,
+            "q3": -0.010416666666666666,
+            "min": -6.666666666666667,
+            "max": 0.041666666666666664
+          }
+        }
+      }
+    },
+    "cross_talk": {
+      "isolated": {
+        "active_evidence": {
+          "n": 60,
+          "mean": 15.533333333333333,
+          "median": 16.5,
+          "std": 13.452963324941544,
+          "q1": 0.0,
+          "q3": 24.25,
+          "min": 0.0,
+          "max": 41.0
+        },
+        "inactive_evidence": {
+          "n": 120,
+          "mean": -9.083333333333334,
+          "median": -2.0,
+          "std": 14.446212498629373,
+          "q1": -21.0,
+          "q3": 0.0,
+          "min": -39.0,
+          "max": 16.0
+        },
+        "active_positive_rate": 0.6666666666666666,
+        "inactive_positive_rate": 0.15833333333333333,
+        "active_minus_max_inactive": {
+          "n": 60,
+          "mean": 17.05,
+          "median": 10.0,
+          "std": 19.083522560924997,
+          "q1": 0.0,
+          "q3": 27.25,
+          "min": -1.0,
+          "max": 59.0
+        },
+        "selectivity_positive_rate": 0.65
+      },
+      "pair": {
+        "active_evidence": {
+          "n": 120,
+          "mean": 2.7416666666666667,
+          "median": 1.0,
+          "std": 21.550133732505905,
+          "q1": -12.5,
+          "q3": 22.0,
+          "min": -41.0,
+          "max": 47.0
+        },
+        "inactive_evidence": {
+          "n": 60,
+          "mean": -7.8,
+          "median": -11.5,
+          "std": 14.826552757356199,
+          "q1": -20.0,
+          "q3": 3.0,
+          "min": -31.0,
+          "max": 19.0
+        },
+        "active_positive_rate": 0.5,
+        "inactive_positive_rate": 0.3,
+        "active_minus_max_inactive": {
+          "n": 120,
+          "mean": 10.541666666666666,
+          "median": 9.0,
+          "std": 28.202805957721456,
+          "q1": -5.75,
+          "q3": 29.75,
+          "min": -50.0,
+          "max": 65.0
+        },
+        "selectivity_positive_rate": 0.6583333333333333
+      },
+      "triple": {
+        "active_evidence": {
+          "n": 180,
+          "mean": -0.6944444444444444,
+          "median": -3.0,
+          "std": 15.457503471785051,
+          "q1": -11.0,
+          "q3": 8.25,
+          "min": -26.0,
+          "max": 28.0
+        },
+        "inactive_evidence": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "std": null,
+          "q1": null,
+          "q3": null,
+          "min": null,
+          "max": null
+        },
+        "active_positive_rate": 0.35555555555555557,
+        "inactive_positive_rate": null,
+        "active_minus_max_inactive": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "std": null,
+          "q1": null,
+          "q3": null,
+          "min": null,
+          "max": null
+        },
+        "selectivity_positive_rate": null
+      }
+    },
+    "methods": {
+      "argmax_one_hot": {
+        "isolated_k1_argmax_accuracy": 0.95,
+        "per_device": {
+          "fridge": {
+            "precision": 0.29069767441860467,
+            "recall": 0.20833333333333334,
+            "f1": 0.24271844660194175,
+            "inactive_response_rate": 0.5083333333333333
+          },
+          "microwave": {
+            "precision": 1.0,
+            "recall": 0.275,
+            "f1": 0.4313725490196079,
+            "inactive_response_rate": 0.0
+          },
+          "dishwasher": {
+            "precision": 0.9752066115702479,
+            "recall": 0.9833333333333333,
+            "f1": 0.979253112033195,
+            "inactive_response_rate": 0.025
+          }
+        },
+        "macro_precision": 0.7553014286629508,
+        "macro_recall": 0.48888888888888893,
+        "macro_f1": 0.5511147025515816,
+        "micro_f1": 0.5866666666666667,
+        "micro_precision": 0.7333333333333333,
+        "micro_recall": 0.4888888888888889,
+        "exact_match": 0.2375,
+        "concurrency_accuracy": 0.25,
+        "predicted_k_mae": 1.0,
+        "k0_fpr": 1.0,
+        "per_k": {
+          "0": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "1": {
+            "n": 60,
+            "exact_match": 0.95,
+            "precision": 0.95,
+            "recall": 0.95,
+            "f1": 0.9500000000000001,
+            "concurrency_accuracy": 1.0,
+            "predicted_k_mae": 0.0
+          },
+          "2": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.9833333333333333,
+            "recall": 0.49166666666666664,
+            "f1": 0.6555555555555556,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "3": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.0
+          }
+        },
+        "per_k_averaging": "micro over the three appliance labels within each k",
+        "zero_division": 0,
+        "per_active_set": {
+          "none": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "fridge": {
+            "n": 20,
+            "exact_match": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "concurrency_accuracy": 1.0,
+            "predicted_k_mae": 0.0
+          },
+          "microwave": {
+            "n": 20,
+            "exact_match": 0.85,
+            "precision": 0.85,
+            "recall": 0.85,
+            "f1": 0.85,
+            "concurrency_accuracy": 1.0,
+            "predicted_k_mae": 0.0
+          },
+          "fridge+microwave": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.95,
+            "recall": 0.475,
+            "f1": 0.6333333333333334,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "dishwasher": {
+            "n": 20,
+            "exact_match": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "concurrency_accuracy": 1.0,
+            "predicted_k_mae": 0.0
+          },
+          "fridge+dishwasher": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "microwave+dishwasher": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "fridge+microwave+dishwasher": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.0
+          }
+        },
+        "simultaneous_true_class_crossing": {
+          "2": 0.0,
+          "3": 0.0
+        },
+        "k0_predicted_k_distribution": {
+          "0": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "1": {
+            "n": 60,
+            "rate": 1.0
+          },
+          "2": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "3": {
+            "n": 0,
+            "rate": 0.0
+          }
+        }
+      },
+      "fixed_per_class": {
+        "isolated_k1_argmax_accuracy": 0.95,
+        "per_device": {
+          "fridge": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "inactive_response_rate": 1.0
+          },
+          "microwave": {
+            "precision": 0.6,
+            "recall": 1.0,
+            "f1": 0.7499999999999999,
+            "inactive_response_rate": 0.6666666666666666
+          },
+          "dishwasher": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "inactive_response_rate": 0.0
+          }
+        },
+        "macro_precision": 0.7000000000000001,
+        "macro_recall": 1.0,
+        "macro_f1": 0.8055555555555555,
+        "micro_f1": 0.782608695652174,
+        "micro_precision": 0.6428571428571429,
+        "micro_recall": 1.0,
+        "exact_match": 0.4166666666666667,
+        "concurrency_accuracy": 0.4166666666666667,
+        "predicted_k_mae": 0.8333333333333334,
+        "k0_fpr": 1.0,
+        "per_k": {
+          "0": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.0
+          },
+          "1": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "2": {
+            "n": 60,
+            "exact_match": 0.6666666666666666,
+            "precision": 0.8571428571428571,
+            "recall": 1.0,
+            "f1": 0.923076923076923,
+            "concurrency_accuracy": 0.6666666666666666,
+            "predicted_k_mae": 0.3333333333333333
+          },
+          "3": {
+            "n": 60,
+            "exact_match": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "concurrency_accuracy": 1.0,
+            "predicted_k_mae": 0.0
+          }
+        },
+        "per_k_averaging": "micro over the three appliance labels within each k",
+        "zero_division": 0,
+        "per_active_set": {
+          "none": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.0
+          },
+          "fridge": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "microwave": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "fridge+microwave": {
+            "n": 20,
+            "exact_match": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "concurrency_accuracy": 1.0,
+            "predicted_k_mae": 0.0
+          },
+          "dishwasher": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "fridge+dishwasher": {
+            "n": 20,
+            "exact_match": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "concurrency_accuracy": 1.0,
+            "predicted_k_mae": 0.0
+          },
+          "microwave+dishwasher": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "fridge+microwave+dishwasher": {
+            "n": 60,
+            "exact_match": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "concurrency_accuracy": 1.0,
+            "predicted_k_mae": 0.0
+          }
+        },
+        "simultaneous_true_class_crossing": {
+          "2": 1.0,
+          "3": 1.0
+        },
+        "k0_predicted_k_distribution": {
+          "0": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "1": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "2": {
+            "n": 60,
+            "rate": 1.0
+          },
+          "3": {
+            "n": 0,
+            "rate": 0.0
+          }
+        }
+      },
+      "dynamic_mvp": {
+        "isolated_k1_argmax_accuracy": 0.95,
+        "per_device": {
+          "fridge": {
+            "precision": 0.5,
+            "recall": 0.675,
+            "f1": 0.574468085106383,
+            "inactive_response_rate": 0.675
+          },
+          "microwave": {
+            "precision": 0.6936416184971098,
+            "recall": 1.0,
+            "f1": 0.8191126279863481,
+            "inactive_response_rate": 0.44166666666666665
+          },
+          "dishwasher": {
+            "precision": 0.7317073170731707,
+            "recall": 1.0,
+            "f1": 0.8450704225352113,
+            "inactive_response_rate": 0.36666666666666664
+          }
+        },
+        "macro_precision": 0.6417829785234269,
+        "macro_recall": 0.8916666666666666,
+        "macro_f1": 0.7462170452093142,
+        "micro_f1": 0.7473806752037252,
+        "micro_precision": 0.6432865731462926,
+        "micro_recall": 0.8916666666666667,
+        "exact_match": 0.4166666666666667,
+        "concurrency_accuracy": 0.45,
+        "predicted_k_mae": 0.8375,
+        "k0_fpr": 1.0,
+        "per_k": {
+          "0": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.033333333333333
+          },
+          "1": {
+            "n": 60,
+            "exact_match": 0.65,
+            "precision": 0.6818181818181818,
+            "recall": 1.0,
+            "f1": 0.8108108108108109,
+            "concurrency_accuracy": 0.65,
+            "predicted_k_mae": 0.4666666666666667
+          },
+          "2": {
+            "n": 60,
+            "exact_match": 0.016666666666666666,
+            "precision": 0.7431192660550459,
+            "recall": 0.675,
+            "f1": 0.7074235807860263,
+            "concurrency_accuracy": 0.15,
+            "predicted_k_mae": 0.85
+          },
+          "3": {
+            "n": 60,
+            "exact_match": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "concurrency_accuracy": 1.0,
+            "predicted_k_mae": 0.0
+          }
+        },
+        "per_k_averaging": "micro over the three appliance labels within each k",
+        "zero_division": 0,
+        "per_active_set": {
+          "none": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.033333333333333
+          },
+          "fridge": {
+            "n": 20,
+            "exact_match": 0.25,
+            "precision": 0.47619047619047616,
+            "recall": 1.0,
+            "f1": 0.6451612903225806,
+            "concurrency_accuracy": 0.25,
+            "predicted_k_mae": 1.1
+          },
+          "microwave": {
+            "n": 20,
+            "exact_match": 0.75,
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1": 0.888888888888889,
+            "concurrency_accuracy": 0.75,
+            "predicted_k_mae": 0.25
+          },
+          "fridge+microwave": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.7142857142857143,
+            "recall": 0.5,
+            "f1": 0.588235294117647,
+            "concurrency_accuracy": 0.4,
+            "predicted_k_mae": 0.6
+          },
+          "dishwasher": {
+            "n": 20,
+            "exact_match": 0.95,
+            "precision": 0.9523809523809523,
+            "recall": 1.0,
+            "f1": 0.975609756097561,
+            "concurrency_accuracy": 0.95,
+            "predicted_k_mae": 0.05
+          },
+          "fridge+dishwasher": {
+            "n": 20,
+            "exact_match": 0.05,
+            "precision": 1.0,
+            "recall": 0.525,
+            "f1": 0.6885245901639345,
+            "concurrency_accuracy": 0.05,
+            "predicted_k_mae": 0.95
+          },
+          "microwave+dishwasher": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "fridge+microwave+dishwasher": {
+            "n": 60,
+            "exact_match": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "concurrency_accuracy": 1.0,
+            "predicted_k_mae": 0.0
+          }
+        },
+        "simultaneous_true_class_crossing": {
+          "2": 0.35,
+          "3": 1.0
+        },
+        "k0_predicted_k_distribution": {
+          "0": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "1": {
+            "n": 22,
+            "rate": 0.36666666666666664
+          },
+          "2": {
+            "n": 14,
+            "rate": 0.23333333333333334
+          },
+          "3": {
+            "n": 24,
+            "rate": 0.4
+          }
+        }
+      },
+      "always_off": {
+        "isolated_k1_argmax_accuracy": 0.95,
+        "per_device": {
+          "fridge": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "inactive_response_rate": 0.0
+          },
+          "microwave": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "inactive_response_rate": 0.0
+          },
+          "dishwasher": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "inactive_response_rate": 0.0
+          }
+        },
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "macro_f1": 0.0,
+        "micro_f1": 0.0,
+        "micro_precision": 0.0,
+        "micro_recall": 0.0,
+        "exact_match": 0.25,
+        "concurrency_accuracy": 0.25,
+        "predicted_k_mae": 1.5,
+        "k0_fpr": 0.0,
+        "per_k": {
+          "0": {
+            "n": 60,
+            "exact_match": 1.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 1.0,
+            "predicted_k_mae": 0.0
+          },
+          "1": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "2": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.0
+          },
+          "3": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 3.0
+          }
+        },
+        "per_k_averaging": "micro over the three appliance labels within each k",
+        "zero_division": 0,
+        "per_active_set": {
+          "none": {
+            "n": 60,
+            "exact_match": 1.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 1.0,
+            "predicted_k_mae": 0.0
+          },
+          "fridge": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "microwave": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "fridge+microwave": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.0
+          },
+          "dishwasher": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "fridge+dishwasher": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.0
+          },
+          "microwave+dishwasher": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.0
+          },
+          "fridge+microwave+dishwasher": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 3.0
+          }
+        },
+        "simultaneous_true_class_crossing": {
+          "2": 0.0,
+          "3": 0.0
+        },
+        "k0_predicted_k_distribution": {
+          "0": {
+            "n": 60,
+            "rate": 1.0
+          },
+          "1": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "2": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "3": {
+            "n": 0,
+            "rate": 0.0
+          }
+        }
+      },
+      "always_on": {
+        "isolated_k1_argmax_accuracy": 0.95,
+        "per_device": {
+          "fridge": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "inactive_response_rate": 1.0
+          },
+          "microwave": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "inactive_response_rate": 1.0
+          },
+          "dishwasher": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "inactive_response_rate": 1.0
+          }
+        },
+        "macro_precision": 0.5,
+        "macro_recall": 1.0,
+        "macro_f1": 0.6666666666666666,
+        "micro_f1": 0.6666666666666666,
+        "micro_precision": 0.5,
+        "micro_recall": 1.0,
+        "exact_match": 0.25,
+        "concurrency_accuracy": 0.25,
+        "predicted_k_mae": 1.5,
+        "k0_fpr": 1.0,
+        "per_k": {
+          "0": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 3.0
+          },
+          "1": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1": 0.5,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.0
+          },
+          "2": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "3": {
+            "n": 60,
+            "exact_match": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "concurrency_accuracy": 1.0,
+            "predicted_k_mae": 0.0
+          }
+        },
+        "per_k_averaging": "micro over the three appliance labels within each k",
+        "zero_division": 0,
+        "per_active_set": {
+          "none": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 3.0
+          },
+          "fridge": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1": 0.5,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.0
+          },
+          "microwave": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1": 0.5,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.0
+          },
+          "fridge+microwave": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "dishwasher": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1": 0.5,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.0
+          },
+          "fridge+dishwasher": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "microwave+dishwasher": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "fridge+microwave+dishwasher": {
+            "n": 60,
+            "exact_match": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "concurrency_accuracy": 1.0,
+            "predicted_k_mae": 0.0
+          }
+        },
+        "simultaneous_true_class_crossing": {
+          "2": 1.0,
+          "3": 1.0
+        },
+        "k0_predicted_k_distribution": {
+          "0": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "1": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "2": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "3": {
+            "n": 60,
+            "rate": 1.0
+          }
+        }
+      },
+      "background_constrained": {
+        "isolated_k1_argmax_accuracy": 0.95,
+        "per_device": {
+          "fridge": {
+            "precision": 0.2,
+            "recall": 0.008333333333333333,
+            "f1": 0.016,
+            "inactive_response_rate": 0.03333333333333333
+          },
+          "microwave": {
+            "precision": 0.8695652173913043,
+            "recall": 0.3333333333333333,
+            "f1": 0.48192771084337344,
+            "inactive_response_rate": 0.05
+          },
+          "dishwasher": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "inactive_response_rate": 0.0
+          }
+        },
+        "macro_precision": 0.6898550724637681,
+        "macro_recall": 0.44722222222222224,
+        "macro_f1": 0.49930923694779117,
+        "micro_f1": 0.6064030131826742,
+        "micro_precision": 0.9415204678362573,
+        "micro_recall": 0.44722222222222224,
+        "exact_match": 0.38333333333333336,
+        "concurrency_accuracy": 0.3875,
+        "predicted_k_mae": 0.8625,
+        "k0_fpr": 0.15,
+        "per_k": {
+          "0": {
+            "n": 60,
+            "exact_match": 0.85,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.85,
+            "predicted_k_mae": 0.15
+          },
+          "1": {
+            "n": 60,
+            "exact_match": 0.6833333333333333,
+            "precision": 0.9761904761904762,
+            "recall": 0.6833333333333333,
+            "f1": 0.803921568627451,
+            "concurrency_accuracy": 0.7,
+            "predicted_k_mae": 0.3
+          },
+          "2": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "3": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.0
+          }
+        },
+        "per_k_averaging": "micro over the three appliance labels within each k",
+        "zero_division": 0,
+        "per_active_set": {
+          "none": {
+            "n": 60,
+            "exact_match": 0.85,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.85,
+            "predicted_k_mae": 0.15
+          },
+          "fridge": {
+            "n": 20,
+            "exact_match": 0.05,
+            "precision": 0.5,
+            "recall": 0.05,
+            "f1": 0.09090909090909091,
+            "concurrency_accuracy": 0.1,
+            "predicted_k_mae": 0.9
+          },
+          "microwave": {
+            "n": 20,
+            "exact_match": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "concurrency_accuracy": 1.0,
+            "predicted_k_mae": 0.0
+          },
+          "fridge+microwave": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "dishwasher": {
+            "n": 20,
+            "exact_match": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "concurrency_accuracy": 1.0,
+            "predicted_k_mae": 0.0
+          },
+          "fridge+dishwasher": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "microwave+dishwasher": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "fridge+microwave+dishwasher": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.0
+          }
+        },
+        "simultaneous_true_class_crossing": {
+          "2": 0.0,
+          "3": 0.0
+        },
+        "k0_predicted_k_distribution": {
+          "0": {
+            "n": 51,
+            "rate": 0.85
+          },
+          "1": {
+            "n": 9,
+            "rate": 0.15
+          },
+          "2": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "3": {
+            "n": 0,
+            "rate": 0.0
+          }
+        }
+      },
+      "native_independent_binary": {
+        "isolated_k1_argmax_accuracy": 0.95,
+        "per_device": {
+          "fridge": {
+            "precision": 0.25,
+            "recall": 0.16666666666666666,
+            "f1": 0.2,
+            "inactive_response_rate": 0.5
+          },
+          "microwave": {
+            "precision": 1.0,
+            "recall": 0.24166666666666667,
+            "f1": 0.38926174496644295,
+            "inactive_response_rate": 0.0
+          },
+          "dishwasher": {
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526316,
+            "inactive_response_rate": 0.0
+          }
+        },
+        "macro_precision": 0.75,
+        "macro_recall": 0.4361111111111111,
+        "macro_f1": 0.5122100553396916,
+        "micro_f1": 0.5441941074523396,
+        "micro_precision": 0.7235023041474654,
+        "micro_recall": 0.4361111111111111,
+        "exact_match": 0.22916666666666666,
+        "concurrency_accuracy": 0.22916666666666666,
+        "predicted_k_mae": 1.0958333333333334,
+        "k0_fpr": 1.0,
+        "per_k": {
+          "0": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "1": {
+            "n": 60,
+            "exact_match": 0.9166666666666666,
+            "precision": 1.0,
+            "recall": 0.9166666666666666,
+            "f1": 0.9565217391304348,
+            "concurrency_accuracy": 0.9166666666666666,
+            "predicted_k_mae": 0.08333333333333333
+          },
+          "2": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.44166666666666665,
+            "f1": 0.6127167630057804,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.1166666666666667
+          },
+          "3": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.2722222222222222,
+            "f1": 0.4279475982532751,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.183333333333333
+          }
+        },
+        "per_k_averaging": "micro over the three appliance labels within each k",
+        "zero_division": 0,
+        "per_active_set": {
+          "none": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "fridge": {
+            "n": 20,
+            "exact_match": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "concurrency_accuracy": 1.0,
+            "predicted_k_mae": 0.0
+          },
+          "microwave": {
+            "n": 20,
+            "exact_match": 0.75,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571428571428571,
+            "concurrency_accuracy": 0.75,
+            "predicted_k_mae": 0.25
+          },
+          "fridge+microwave": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.35,
+            "f1": 0.5185185185185185,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.3
+          },
+          "dishwasher": {
+            "n": 20,
+            "exact_match": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "concurrency_accuracy": 1.0,
+            "predicted_k_mae": 0.0
+          },
+          "fridge+dishwasher": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "microwave+dishwasher": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.475,
+            "f1": 0.6440677966101694,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.05
+          },
+          "fridge+microwave+dishwasher": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.2722222222222222,
+            "f1": 0.4279475982532751,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.183333333333333
+          }
+        },
+        "simultaneous_true_class_crossing": {
+          "2": 0.0,
+          "3": 0.0
+        },
+        "k0_predicted_k_distribution": {
+          "0": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "1": {
+            "n": 60,
+            "rate": 1.0
+          },
+          "2": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "3": {
+            "n": 0,
+            "rate": 0.0
+          }
+        }
+      },
+      "margin_gt_zero": {
+        "isolated_k1_argmax_accuracy": 0.95,
+        "per_device": {
+          "fridge": {
+            "precision": 0.25,
+            "recall": 0.16666666666666666,
+            "f1": 0.2,
+            "inactive_response_rate": 0.5
+          },
+          "microwave": {
+            "precision": 1.0,
+            "recall": 0.24166666666666667,
+            "f1": 0.38926174496644295,
+            "inactive_response_rate": 0.0
+          },
+          "dishwasher": {
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526316,
+            "inactive_response_rate": 0.0
+          }
+        },
+        "macro_precision": 0.75,
+        "macro_recall": 0.4361111111111111,
+        "macro_f1": 0.5122100553396916,
+        "micro_f1": 0.5441941074523396,
+        "micro_precision": 0.7235023041474654,
+        "micro_recall": 0.4361111111111111,
+        "exact_match": 0.22916666666666666,
+        "concurrency_accuracy": 0.22916666666666666,
+        "predicted_k_mae": 1.0958333333333334,
+        "k0_fpr": 1.0,
+        "per_k": {
+          "0": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "1": {
+            "n": 60,
+            "exact_match": 0.9166666666666666,
+            "precision": 1.0,
+            "recall": 0.9166666666666666,
+            "f1": 0.9565217391304348,
+            "concurrency_accuracy": 0.9166666666666666,
+            "predicted_k_mae": 0.08333333333333333
+          },
+          "2": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.44166666666666665,
+            "f1": 0.6127167630057804,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.1166666666666667
+          },
+          "3": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.2722222222222222,
+            "f1": 0.4279475982532751,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.183333333333333
+          }
+        },
+        "per_k_averaging": "micro over the three appliance labels within each k",
+        "zero_division": 0,
+        "per_active_set": {
+          "none": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "fridge": {
+            "n": 20,
+            "exact_match": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "concurrency_accuracy": 1.0,
+            "predicted_k_mae": 0.0
+          },
+          "microwave": {
+            "n": 20,
+            "exact_match": 0.75,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571428571428571,
+            "concurrency_accuracy": 0.75,
+            "predicted_k_mae": 0.25
+          },
+          "fridge+microwave": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.35,
+            "f1": 0.5185185185185185,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.3
+          },
+          "dishwasher": {
+            "n": 20,
+            "exact_match": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "concurrency_accuracy": 1.0,
+            "predicted_k_mae": 0.0
+          },
+          "fridge+dishwasher": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.0
+          },
+          "microwave+dishwasher": {
+            "n": 20,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.475,
+            "f1": 0.6440677966101694,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 1.05
+          },
+          "fridge+microwave+dishwasher": {
+            "n": 60,
+            "exact_match": 0.0,
+            "precision": 1.0,
+            "recall": 0.2722222222222222,
+            "f1": 0.4279475982532751,
+            "concurrency_accuracy": 0.0,
+            "predicted_k_mae": 2.183333333333333
+          }
+        },
+        "simultaneous_true_class_crossing": {
+          "2": 0.0,
+          "3": 0.0
+        },
+        "k0_predicted_k_distribution": {
+          "0": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "1": {
+            "n": 60,
+            "rate": 1.0
+          },
+          "2": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "3": {
+            "n": 0,
+            "rate": 0.0
+          }
+        }
+      }
+    }
+  }
+}

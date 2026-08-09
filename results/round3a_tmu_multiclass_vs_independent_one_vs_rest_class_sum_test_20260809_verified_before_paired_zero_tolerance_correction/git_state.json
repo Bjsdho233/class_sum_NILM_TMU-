@@ -1,0 +1,39 @@
+{
+  "experiment_id": "round3a_tmu_multiclass_vs_independent_one_vs_rest_class_sum_test",
+  "experiment_name": "Round 3A — TMU multiclass versus independent one-vs-rest class-sum test",
+  "status_short": {
+    "command": [
+      "git",
+      "status",
+      "--short"
+    ],
+    "returncode": 0,
+    "stdout": "?? .gitignore\n?? .python-version\n?? README.md\n?? REDD/\n?? pyproject.toml\n?? results/\n?? run_tmu_class_sum_multiseed.py\n?? run_tmu_encoding_ablation.py\n?? run_tmu_objective_ablation.py\n?? scripts/\n?? simulator.py\n?? src/\n?? tests/\n?? uv.lock\n",
+    "stderr": ""
+  },
+  "diff_stat": {
+    "command": [
+      "git",
+      "diff",
+      "--stat"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "head": {
+    "command": [
+      "git",
+      "rev-parse",
+      "HEAD"
+    ],
+    "returncode": 128,
+    "stdout": "HEAD\n",
+    "stderr": "fatal: ambiguous argument 'HEAD': unknown revision or path not in the working tree.\nUse '--' to separate paths from revisions, like this:\n'git <command> [<revision>...] -- [<file>...]'\n"
+  },
+  "actions": {
+    "commit": false,
+    "push": false,
+    "pull_request": false
+  }
+}

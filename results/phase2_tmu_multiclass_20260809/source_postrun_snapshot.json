@@ -1,0 +1,22 @@
+{
+  "git_status": {
+    "command": [
+      "git",
+      "status",
+      "--short",
+      "--branch"
+    ],
+    "returncode": 0,
+    "stdout": "## main...origin/main\n M tsetlin/clause.py\n?? class_sum/\n?? class_sum_pipeline.py\n?? run_class_sum_mvp.py\n?? run_han_fixed_multiseed.py\n?? simulator.py\n?? tests/test_class_sum_pipeline.py\n?? tests/test_han_fixed_multiseed.py\n?? tests/test_simulator.py\n?? tests/test_tsetlin_consistency.py\n",
+    "stderr": ""
+  },
+  "relevant_sha256": {
+    "simulator.py": "ee7a213cf80aa01f4eb815b62c68d57aa77b579929b58e671bcdf17d08436d99",
+    "class_sum_pipeline.py": "bbe1e622074aa11597aad1aaad77e23aeae9ac6aeb1b67040b5d0aa1315192b6",
+    "run_class_sum_mvp.py": "a1cb4efd7f937a08e8c4df4a750012e341c888729e3db75cf04bd2d390e19186",
+    "tests/test_simulator.py": "34822a0447edeb773dd5bed32b527f1a96f783cce3cf278794ca10993378bdc9",
+    "tests/test_class_sum_pipeline.py": "4c21ca62eb8689bb922150edc3456cceee0f4804ce64a433d5d80491b887df6b",
+    "tsetlin/utils/booleanize.py": "c034f75551d5730584ab89de2c388eb917fda480e4891784bf9d624ccf09157c"
+  },
+  "drift_since_reference": {}
+}

@@ -1,0 +1,82 @@
+{
+  "encoding": "thermometer4_feature_matched",
+  "seed": 4001,
+  "formal_order": "thermometer4 before thermometer15",
+  "repeat_order": "thermometer4 after thermometer15",
+  "separate_processes": true,
+  "arrays": {
+    "validation_prediction": {
+      "equal": true,
+      "left": {
+        "sha256": "231e11d5767bbbabc50d06f6cb190e18d70bb7b24d6b3385b57b4ab3e557bac7",
+        "dtype": "<u4",
+        "shape": [
+          240
+        ]
+      },
+      "right": {
+        "sha256": "231e11d5767bbbabc50d06f6cb190e18d70bb7b24d6b3385b57b4ab3e557bac7",
+        "dtype": "<u4",
+        "shape": [
+          240
+        ]
+      }
+    },
+    "validation_class_sums": {
+      "equal": true,
+      "left": {
+        "sha256": "81e54e6f07d25a5d9aa4da7f12d2f114796f4e14db573610f817863e0660bee1",
+        "dtype": "<i4",
+        "shape": [
+          240,
+          3
+        ]
+      },
+      "right": {
+        "sha256": "81e54e6f07d25a5d9aa4da7f12d2f114796f4e14db573610f817863e0660bee1",
+        "dtype": "<i4",
+        "shape": [
+          240,
+          3
+        ]
+      }
+    },
+    "test_prediction": {
+      "equal": true,
+      "left": {
+        "sha256": "e01249eb847c3d22a91458837b21eb37f2a977f8e101fc4ff83cd1aa5cde8132",
+        "dtype": "<u4",
+        "shape": [
+          240
+        ]
+      },
+      "right": {
+        "sha256": "e01249eb847c3d22a91458837b21eb37f2a977f8e101fc4ff83cd1aa5cde8132",
+        "dtype": "<u4",
+        "shape": [
+          240
+        ]
+      }
+    },
+    "test_class_sums": {
+      "equal": true,
+      "left": {
+        "sha256": "4805e63b4151d2698657d530afd0a7eb0d27fd4cf4e1a165ae023ff67a1de14e",
+        "dtype": "<i4",
+        "shape": [
+          240,
+          3
+        ]
+      },
+      "right": {
+        "sha256": "4805e63b4151d2698657d530afd0a7eb0d27fd4cf4e1a165ae023ff67a1de14e",
+        "dtype": "<i4",
+        "shape": [
+          240,
+          3
+        ]
+      }
+    }
+  },
+  "passed": true
+}

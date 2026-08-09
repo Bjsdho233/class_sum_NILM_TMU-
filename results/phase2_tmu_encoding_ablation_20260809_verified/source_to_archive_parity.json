@@ -1,0 +1,934 @@
+{
+  "source": "D:\\projects\\class_sum_rTM_NILM\\temp\\class_sum_tmu_encoding_ablation",
+  "archive": "D:\\projects\\class_sum_rTM_NILM\\results\\phase2_tmu_encoding_ablation_20260809_verified",
+  "file_count": 231,
+  "bytes": 47776088,
+  "manifest_sha256": "83a988feed710ac4e9698f7f10a58256be88105ac4d2f127518a8fb0dd868884",
+  "all_files_equal": true,
+  "files": {
+    "baseline_audit.json": {
+      "size": 8926,
+      "sha256": "9aab855934c4a56706a8f780fe0c63bbd47f6b7d422ff2a6390e40ce8c6628c7"
+    },
+    "baseline_parity.json": {
+      "size": 16873,
+      "sha256": "f85f8391df7d0d590acd2d16f74328a20df3a02d423d5dbd60c380e8befc5064"
+    },
+    "binary4_reference/encoded_dataset.npz": {
+      "size": 23564,
+      "sha256": "debf0d3beedae60a0ae36942dcfd24fb555e7d982c47ce177124df8d7143e849"
+    },
+    "binary4_reference/encoder_config.json": {
+      "size": 1274,
+      "sha256": "5230a4734b28d56f989175185ecf2f6fae6093e6223342ede8f5bc77a7aa1ba3"
+    },
+    "binary4_reference/multiseed_summary.csv": {
+      "size": 346955,
+      "sha256": "256a26db6d5fc588d61e985276d837fd9c0dff47aad62bdc208b1b4841b738aa"
+    },
+    "binary4_reference/multiseed_summary.json": {
+      "size": 1481150,
+      "sha256": "a1ab1328cc4eb1029fa281137745bbfda114586176e27caa951c90ad415b72cd"
+    },
+    "binary4_reference/seed_4001/counterfactual_deltas.csv": {
+      "size": 13240,
+      "sha256": "000695a254c044f56ff2cec763bdc91b856d13a9719f1ee9108a0fff779fca8c"
+    },
+    "binary4_reference/seed_4001/encoder_config.json": {
+      "size": 1274,
+      "sha256": "5230a4734b28d56f989175185ecf2f6fae6093e6223342ede8f5bc77a7aa1ba3"
+    },
+    "binary4_reference/seed_4001/model.pkl": {
+      "size": 1046156,
+      "sha256": "2e7023eeb1b9cd39bf0794dcae765ccaacd4f6a31efb0bf4c0374aca69822100"
+    },
+    "binary4_reference/seed_4001/raw_class_sums.npz": {
+      "size": 2378,
+      "sha256": "79e35a238647f7f75a3cb52fb3759eafe1251509950ca6cc4398aba9dd745bd2"
+    },
+    "binary4_reference/seed_4001/run_config.json": {
+      "size": 1370,
+      "sha256": "ec89cb47c87e561e6a29434f737b746720de42f6043356c369ba874fe50cc065"
+    },
+    "binary4_reference/seed_4001/seed_result.json": {
+      "size": 103142,
+      "sha256": "1c8202010dc4c6ecf0545e2bba0bfb6b544c3a50d0554797f95b4de843b4aa21"
+    },
+    "binary4_reference/seed_4001/test_metrics.json": {
+      "size": 46621,
+      "sha256": "348af64a4b0680dd6d74d567551604ecdbd258edfc954f0e4eba4aa850ae1c99"
+    },
+    "binary4_reference/seed_4001/test_raw_class_sums.csv": {
+      "size": 25140,
+      "sha256": "5ba36ed5c64e9c59309fb017e2883142e6835b4a779d498be6f87ef31949730f"
+    },
+    "binary4_reference/seed_4001/thresholds.json": {
+      "size": 1003,
+      "sha256": "a731cb67184cea33e41513859e54c66004de063c4066c4e13132da24ec315b29"
+    },
+    "binary4_reference/seed_4001/training_history.csv": {
+      "size": 353,
+      "sha256": "ca5ffd1ba3eee289279dba68c90fe3b5d12190d212939bf2a3ad2eb9b31709a3"
+    },
+    "binary4_reference/seed_4001/validation_metrics.json": {
+      "size": 46261,
+      "sha256": "5db1185b8328c4e18eae9e39438725764d11a0f6004d19c14baadb4e5b320358"
+    },
+    "binary4_reference/seed_4001/validation_raw_class_sums.csv": {
+      "size": 27916,
+      "sha256": "3bf85aaf31e8d48b7401a46488bab548b0545681cadcedb5da9b5522e88e3de2"
+    },
+    "binary4_reference/seed_4002/counterfactual_deltas.csv": {
+      "size": 13489,
+      "sha256": "864ddda4c81a221421049bc12bbc96d252c7e4efc75e29933f84173bc1dc8956"
+    },
+    "binary4_reference/seed_4002/encoder_config.json": {
+      "size": 1274,
+      "sha256": "5230a4734b28d56f989175185ecf2f6fae6093e6223342ede8f5bc77a7aa1ba3"
+    },
+    "binary4_reference/seed_4002/model.pkl": {
+      "size": 1046155,
+      "sha256": "90cba0fc5200b77184a72a5da74fbd2f0355c06c430a7cb9a999ad9053f65d80"
+    },
+    "binary4_reference/seed_4002/raw_class_sums.npz": {
+      "size": 2296,
+      "sha256": "060a9fdb6926ad578f821372e2094b57dfba8f292ae8ea4121ea4113bb01f52a"
+    },
+    "binary4_reference/seed_4002/run_config.json": {
+      "size": 1370,
+      "sha256": "b9290cddd420e0ea66903e2cb78c0df12f1b57606acce03f2001a638302fdb60"
+    },
+    "binary4_reference/seed_4002/seed_result.json": {
+      "size": 103027,
+      "sha256": "63a29e749543d494d2a102041444ad12c7665c871a57b2d40400b5c079cc5038"
+    },
+    "binary4_reference/seed_4002/test_metrics.json": {
+      "size": 46569,
+      "sha256": "c8534c3b4da9a422e919cb0d5bc1fcc3631d4533e56c03b6a599d9f83b701866"
+    },
+    "binary4_reference/seed_4002/test_raw_class_sums.csv": {
+      "size": 25193,
+      "sha256": "3f831520c21a2b3f3ed179dd538ec386f422afccadaece47c91277648fbcdcd1"
+    },
+    "binary4_reference/seed_4002/thresholds.json": {
+      "size": 1004,
+      "sha256": "5ea68799e7a4df6c922f0fc4720b90a6484c766a9a45814bf8ecf6000b9fae74"
+    },
+    "binary4_reference/seed_4002/training_history.csv": {
+      "size": 322,
+      "sha256": "31d956c1e8f97d4936f1d0427e77d99bc8704977d996d9f8bb0baa5b7369adeb"
+    },
+    "binary4_reference/seed_4002/validation_metrics.json": {
+      "size": 46228,
+      "sha256": "e31b65d9464f9d51dce1e4dce200207779ac6eb3008c4e68405e3372ee08c22f"
+    },
+    "binary4_reference/seed_4002/validation_raw_class_sums.csv": {
+      "size": 27989,
+      "sha256": "e43eb5875da0500ffe5f14784b347180746c8683e250617169e5f19edb0afbfc"
+    },
+    "binary4_reference/seed_4003/counterfactual_deltas.csv": {
+      "size": 13172,
+      "sha256": "205b8d0608e9137a9662630e4fa5e623a3a897b012ac607b75568391ffeec6ea"
+    },
+    "binary4_reference/seed_4003/encoder_config.json": {
+      "size": 1274,
+      "sha256": "5230a4734b28d56f989175185ecf2f6fae6093e6223342ede8f5bc77a7aa1ba3"
+    },
+    "binary4_reference/seed_4003/model.pkl": {
+      "size": 1046156,
+      "sha256": "c04416888cc7094b8fba1940a5fe67c123990a60b186f65d6cee1209aca6e82c"
+    },
+    "binary4_reference/seed_4003/raw_class_sums.npz": {
+      "size": 2254,
+      "sha256": "d5bf5aaf30d2b8742f97913cf1408b5825273b8391c6dda1e26b47193f398364"
+    },
+    "binary4_reference/seed_4003/run_config.json": {
+      "size": 1370,
+      "sha256": "ab0b4aa68de2bb9df9d695a6acf75b1508a578530233361e30cfc47181f06400"
+    },
+    "binary4_reference/seed_4003/seed_result.json": {
+      "size": 103223,
+      "sha256": "78a831cf2b6809544801500a6e29b0e38ebdddd8e0a3b9ae56918f266d75e03c"
+    },
+    "binary4_reference/seed_4003/test_metrics.json": {
+      "size": 46601,
+      "sha256": "e95e620f34cf1d05e278e87cbbacae96bb8a56a236e8716241d674fdce673d38"
+    },
+    "binary4_reference/seed_4003/test_raw_class_sums.csv": {
+      "size": 25184,
+      "sha256": "960bc252062d6995e977fcc62e6d6ce92963f4a11aa7a80e30c55b6a7a8d0f5d"
+    },
+    "binary4_reference/seed_4003/thresholds.json": {
+      "size": 1004,
+      "sha256": "2815b082ce77f5006f3ee6efbe449fcbdc20e9951c861fda040767d9821035d4"
+    },
+    "binary4_reference/seed_4003/training_history.csv": {
+      "size": 305,
+      "sha256": "f7bebc1d2cb7eef8b5269de35285427f24b28de3a6b161145a44bbae860d6a2c"
+    },
+    "binary4_reference/seed_4003/validation_metrics.json": {
+      "size": 46410,
+      "sha256": "f0fb86a64bc51f177610057ea3eadf58438aea843293563148a45e3b3895f9c8"
+    },
+    "binary4_reference/seed_4003/validation_raw_class_sums.csv": {
+      "size": 28193,
+      "sha256": "d9d13c198f44438a0cda1d9f3d655b3bcfea36541fbe55ed5e926523f1db6c3b"
+    },
+    "binary4_reference/seed_4004/counterfactual_deltas.csv": {
+      "size": 13398,
+      "sha256": "e6dce1366ba0571c1f1524d0950084e064770cb232d210090374653b2d9b128e"
+    },
+    "binary4_reference/seed_4004/encoder_config.json": {
+      "size": 1274,
+      "sha256": "5230a4734b28d56f989175185ecf2f6fae6093e6223342ede8f5bc77a7aa1ba3"
+    },
+    "binary4_reference/seed_4004/model.pkl": {
+      "size": 1046155,
+      "sha256": "056acc9342dd3d529cdc42ff180693b155ad40c7ee3f7228b2b49e5cf692c52b"
+    },
+    "binary4_reference/seed_4004/raw_class_sums.npz": {
+      "size": 2230,
+      "sha256": "76df79dbd1b25b749f1d3972927580e49292c46a74123dda418ce72561f1e55a"
+    },
+    "binary4_reference/seed_4004/run_config.json": {
+      "size": 1370,
+      "sha256": "aa2b501785a2af549b77c0524eaef205ab3fea353f2a42e409449176cf0ff0f3"
+    },
+    "binary4_reference/seed_4004/seed_result.json": {
+      "size": 102744,
+      "sha256": "c70c76f4ea183329ab52958dc0e16062309379dc9abdd280b570d13de472fdc8"
+    },
+    "binary4_reference/seed_4004/test_metrics.json": {
+      "size": 46296,
+      "sha256": "62bd54c68cdadc56de55749386f7e7ece4ebb9a704ea3b65f2448cd5f9e5df54"
+    },
+    "binary4_reference/seed_4004/test_raw_class_sums.csv": {
+      "size": 25454,
+      "sha256": "a0c290dce8802d2f7314bf46dcb4be55de570b534e7dafa508e3bf6e6474c025"
+    },
+    "binary4_reference/seed_4004/thresholds.json": {
+      "size": 1004,
+      "sha256": "b406e085fff6582ead51ec5bf128f3d7636ee5863f72d9e5529c76f7541a8446"
+    },
+    "binary4_reference/seed_4004/training_history.csv": {
+      "size": 325,
+      "sha256": "83fe323bccc5d9d386f6f02afd1e00dd2669ca808ca2b7e1802b95491922fb2c"
+    },
+    "binary4_reference/seed_4004/validation_metrics.json": {
+      "size": 46216,
+      "sha256": "428f309bf16ee6ed77ba3f67aa274550a054c0fd55fc347107fbbae7e77a0ffc"
+    },
+    "binary4_reference/seed_4004/validation_raw_class_sums.csv": {
+      "size": 28262,
+      "sha256": "9547ac4280d54e493f312ad55e9ea239731d28f1cf0b400bcc8da7f148766ad4"
+    },
+    "binary4_reference/seed_4005/counterfactual_deltas.csv": {
+      "size": 13135,
+      "sha256": "4f309df257327d5620f651f7c0edd44811da31fad05a1db8b6bddde0dd7f5a75"
+    },
+    "binary4_reference/seed_4005/encoder_config.json": {
+      "size": 1274,
+      "sha256": "5230a4734b28d56f989175185ecf2f6fae6093e6223342ede8f5bc77a7aa1ba3"
+    },
+    "binary4_reference/seed_4005/model.pkl": {
+      "size": 1046156,
+      "sha256": "0939d30b61b868d29245fd4b930a9b0dc70af6bde088951ef0744fc8499d9fb4"
+    },
+    "binary4_reference/seed_4005/raw_class_sums.npz": {
+      "size": 2178,
+      "sha256": "72782855db54e4faa819c883f0d11a5fc888eaba689b46aa36d0a40a7bab1282"
+    },
+    "binary4_reference/seed_4005/run_config.json": {
+      "size": 1370,
+      "sha256": "0e4dc90b405aeccae9ae693bfcab0ac3c711256dd5bab18706581189675e94b1"
+    },
+    "binary4_reference/seed_4005/seed_result.json": {
+      "size": 103492,
+      "sha256": "ab410b2de66cbb0519b426e8bc8b866c949d4cb9db5c46fe48a734eda87fc49c"
+    },
+    "binary4_reference/seed_4005/test_metrics.json": {
+      "size": 46568,
+      "sha256": "e3713f40260ebffa561e22e63169af423b5ec27f028909b3a935950de0928507"
+    },
+    "binary4_reference/seed_4005/test_raw_class_sums.csv": {
+      "size": 25231,
+      "sha256": "f5f8ba5b1b0bc5e14ff96ddcfc68214ed12a0fc71b9fd51f52a4ee06759f068f"
+    },
+    "binary4_reference/seed_4005/thresholds.json": {
+      "size": 1003,
+      "sha256": "2163d2800cb1b2564fc3ace4226256138a37c9f07420a6b18dea2437e42152ef"
+    },
+    "binary4_reference/seed_4005/training_history.csv": {
+      "size": 335,
+      "sha256": "0e97fdc21feb46ddc45c4f11a3673692bc61dafe7dcfff2e7aa4fe264fbc700e"
+    },
+    "binary4_reference/seed_4005/validation_metrics.json": {
+      "size": 46683,
+      "sha256": "e6d6ceb1d64e01d564474320689c4cd34e682e9ac6ace44a8ad03ba5d810eeef"
+    },
+    "binary4_reference/seed_4005/validation_raw_class_sums.csv": {
+      "size": 28168,
+      "sha256": "47c471476f9ac9226724828662450a83a34ef601be7ab20bff17c2f966b32e94"
+    },
+    "binary4_reference/worker_process.json": {
+      "size": 1563,
+      "sha256": "ee3696a8cbbbfe8dc120e3036ac33c11f7848fe664b8de98b60d75e375c82cea"
+    },
+    "data_hashes.json": {
+      "size": 6101,
+      "sha256": "0f4171031c634b66a28b4664157aa8954b7050400eb22166ae0d11cbe96b4ecc"
+    },
+    "encoding_audit.json": {
+      "size": 10600,
+      "sha256": "81388f9b0d961d1004a867e4cb6ba50f98d69b4e3cbe0bcad128e50083ccf803"
+    },
+    "encoding_comparison_long.csv": {
+      "size": 2032307,
+      "sha256": "a6df6c69c5070c4e4df13243c71d945c0ed63feeb8766caeed842e09d8ba7e71"
+    },
+    "encoding_summary.csv": {
+      "size": 249048,
+      "sha256": "1160e308c38fcb8c090b64f607bee249d3a6473d01b3de59e006ce6bf7df946b"
+    },
+    "encoding_summary.json": {
+      "size": 1801904,
+      "sha256": "dd491a82c1a6b6007608d4e1c1758f4ec96aaf473d8539c2987cd79ecaaf9c7b"
+    },
+    "final_report.md": {
+      "size": 17698,
+      "sha256": "5efe1b19b244f817d85384769606398ff5d7a731f45acd2ab6ad7c98119fd7a9"
+    },
+    "independent_verification.json": {
+      "size": 11402,
+      "sha256": "fc87ef9e7f2640852c145ef44a6a2a1fe86bbafa2303d9a70d824f51db162e1e"
+    },
+    "mechanism_comparison.png": {
+      "size": 23811,
+      "sha256": "60744acabfe7066770a0f9c97deb2936377025a7761fe41fd54f72ba0e5c71b5"
+    },
+    "method_comparison.png": {
+      "size": 38926,
+      "sha256": "42630bea098570f6255922506ac89ad3d63e736022aaa8dcd27479effee17f33"
+    },
+    "paired_comparison.csv": {
+      "size": 2298706,
+      "sha256": "50773fc2ef77d3690df2b3cc1256605368a59c665864632ab170557004321e33"
+    },
+    "per_device_comparison.png": {
+      "size": 32080,
+      "sha256": "74a88eb81747d070cdbcc7e1ba0d035db9637819df560893782974b951f591aa"
+    },
+    "report_revision.json": {
+      "size": 575,
+      "sha256": "c3cce9d0caf735b8c7e8f06fe5213bf998751e51de90d2a82f13b12ec83e955e"
+    },
+    "rng_check/thermometer4_after_thermometer15/encoded_dataset.npz": {
+      "size": 12373,
+      "sha256": "a2bfd7f08b7de990dbe03444fb0909999a8c05118665e6ab1ff79a9a333f5c38"
+    },
+    "rng_check/thermometer4_after_thermometer15/encoder_config.json": {
+      "size": 1281,
+      "sha256": "01f80c9c218fa1296bda1fa01f4c52e3e99d2f5b2d64d8d7f88538dccb64fa45"
+    },
+    "rng_check/thermometer4_after_thermometer15/multiseed_summary.csv": {
+      "size": 258893,
+      "sha256": "c4f5eae3ff6561249cc6b7ea25c47b3b5ea11b9cea4880d8c4bc5783830fa3a3"
+    },
+    "rng_check/thermometer4_after_thermometer15/multiseed_summary.json": {
+      "size": 709384,
+      "sha256": "cd51906605dc5bc9c0b340fc9a7999110ad04a1be1f15122cfef0bd0708c7f07"
+    },
+    "rng_check/thermometer4_after_thermometer15/seed_4001/counterfactual_deltas.csv": {
+      "size": 13418,
+      "sha256": "3bdc36d58c20783a495b871cc73309f1221c0f3725203bd99a88e1b54f51011e"
+    },
+    "rng_check/thermometer4_after_thermometer15/seed_4001/encoder_config.json": {
+      "size": 1281,
+      "sha256": "01f80c9c218fa1296bda1fa01f4c52e3e99d2f5b2d64d8d7f88538dccb64fa45"
+    },
+    "rng_check/thermometer4_after_thermometer15/seed_4001/model.pkl": {
+      "size": 1046156,
+      "sha256": "d85ceeb85cf151b0e71b08a335522b8767ac107149251269cc40588261d0bd68"
+    },
+    "rng_check/thermometer4_after_thermometer15/seed_4001/raw_class_sums.npz": {
+      "size": 2162,
+      "sha256": "5fa4929286ae314652f184f60696d24875dd81df2ec6477f2fd79751d9338f87"
+    },
+    "rng_check/thermometer4_after_thermometer15/seed_4001/run_config.json": {
+      "size": 1370,
+      "sha256": "ec89cb47c87e561e6a29434f737b746720de42f6043356c369ba874fe50cc065"
+    },
+    "rng_check/thermometer4_after_thermometer15/seed_4001/seed_result.json": {
+      "size": 102409,
+      "sha256": "ee4948f721678b518d19094447b34ced2dd6fe0b85ab8be9a4fc934d49e00c2f"
+    },
+    "rng_check/thermometer4_after_thermometer15/seed_4001/test_metrics.json": {
+      "size": 46295,
+      "sha256": "53d9e5f4d392a05a0c9fafea7445100cf8f6bc7f77042920b35baa1ed2c753e1"
+    },
+    "rng_check/thermometer4_after_thermometer15/seed_4001/test_raw_class_sums.csv": {
+      "size": 25479,
+      "sha256": "cb65b8a6a1358103b79ac83449c2f38fdb0217ab60221c228fc1650bc5f6dcc0"
+    },
+    "rng_check/thermometer4_after_thermometer15/seed_4001/thresholds.json": {
+      "size": 1005,
+      "sha256": "5f211dfb7caee1ced313a7537c4b5a2fd5d4c5b610bd0562a6fd4e2059de7b54"
+    },
+    "rng_check/thermometer4_after_thermometer15/seed_4001/training_history.csv": {
+      "size": 307,
+      "sha256": "beaccd1051f2fe332b98fb2aaa25f8065944ec7553bacb0e890f04569fca2d93"
+    },
+    "rng_check/thermometer4_after_thermometer15/seed_4001/validation_metrics.json": {
+      "size": 45899,
+      "sha256": "932331777c82397321e3470f8ebe56138683639860f34d4bbe657c484ec93577"
+    },
+    "rng_check/thermometer4_after_thermometer15/seed_4001/validation_raw_class_sums.csv": {
+      "size": 28369,
+      "sha256": "843d4ab29c6a5a6ea5b0b49116ff7353550325369e8250937df68d0c848a8f98"
+    },
+    "rng_check/thermometer4_after_thermometer15/worker_process.json": {
+      "size": 1580,
+      "sha256": "267150d3f2d0c4e6d90a4677387721eb3b4a33bdd7fed48a2923778fdb4eb05e"
+    },
+    "rng_reproducibility.json": {
+      "size": 2022,
+      "sha256": "8be6ba7ad6bddd2da401bbba2e3823651f1127c7892235146b09781d4ec577d8"
+    },
+    "run_complete.json": {
+      "size": 279,
+      "sha256": "5ee33093737eb8a88428d6601530d0daf29443c43c9c1c0aac11d343dff1d7fa"
+    },
+    "shared_continuous_dataset.npz": {
+      "size": 1099603,
+      "sha256": "4d3ba606a575f3989da4f1ab943f363bfe557202fb17141299c7cd0e133f0da9"
+    },
+    "shared_continuous_metadata.json": {
+      "size": 228518,
+      "sha256": "7968b287bca0eee2a2bb15613c212600baba985d655d674ce8fd005e51588e82"
+    },
+    "test_verification.json": {
+      "size": 324,
+      "sha256": "20be8de15644e6d41f2cfdbbe5aa34a596db8791ee611be7853ce5d1370727a6"
+    },
+    "thermometer15_level_matched/encoded_dataset.npz": {
+      "size": 38675,
+      "sha256": "ab7cc5535f2c900418f87096b7f2e2a03fbc175e58652948ada0b3f6ac130649"
+    },
+    "thermometer15_level_matched/encoder_config.json": {
+      "size": 1285,
+      "sha256": "6156d28a96609330cfc5954d90f5397695e5edcbaa53c8787d6758171c87ef1f"
+    },
+    "thermometer15_level_matched/multiseed_summary.csv": {
+      "size": 342291,
+      "sha256": "844f326edc564f7eed4d50473dcb076ab8b60a4c9d12b728868059219fb4bf07"
+    },
+    "thermometer15_level_matched/multiseed_summary.json": {
+      "size": 1473532,
+      "sha256": "5a6d0a743a2634ae29a7063252314773066edd3989fa2236772f3ca74eeb976a"
+    },
+    "thermometer15_level_matched/seed_4001/counterfactual_deltas.csv": {
+      "size": 13463,
+      "sha256": "009eed0abb1be1afb9989a2576e66db09fbd54dbf013c9b3229722dcab224084"
+    },
+    "thermometer15_level_matched/seed_4001/encoder_config.json": {
+      "size": 1285,
+      "sha256": "6156d28a96609330cfc5954d90f5397695e5edcbaa53c8787d6758171c87ef1f"
+    },
+    "thermometer15_level_matched/seed_4001/model.pkl": {
+      "size": 3520217,
+      "sha256": "118aef75b94e57cb3c45fc9c4d0e2ba66b7678e0c21c7756f411d2c37f43c888"
+    },
+    "thermometer15_level_matched/seed_4001/raw_class_sums.npz": {
+      "size": 2184,
+      "sha256": "d4ea57e7934ab1b4232b4e8f25b9af82ed764b91eac62d2efd2fb5230e08c047"
+    },
+    "thermometer15_level_matched/seed_4001/run_config.json": {
+      "size": 1370,
+      "sha256": "6d94087544a394fea54dca9919a849b62c0c2c88ce4f665c6b7cce5b41b3fe62"
+    },
+    "thermometer15_level_matched/seed_4001/seed_result.json": {
+      "size": 103280,
+      "sha256": "464df47a290c6e2db10de45bd27e4edde6eebf9015fa59095d56df53d676fea4"
+    },
+    "thermometer15_level_matched/seed_4001/test_metrics.json": {
+      "size": 46552,
+      "sha256": "c1be659f996db6cc9c403ee5c6d3e03cdb3c90df43512cb3d3d01ed49dd7f617"
+    },
+    "thermometer15_level_matched/seed_4001/test_raw_class_sums.csv": {
+      "size": 25157,
+      "sha256": "84691684e5d734fc981c2951d0f24be3a55033f58f4d7a5ec3b80ae9374641b3"
+    },
+    "thermometer15_level_matched/seed_4001/thresholds.json": {
+      "size": 1002,
+      "sha256": "dd7828c4c0dbdab1097980cef64932ef5e0f0eb75d602d4652117c1e5879ada6"
+    },
+    "thermometer15_level_matched/seed_4001/training_history.csv": {
+      "size": 334,
+      "sha256": "394e3069a945db580d5a3ae7b3921a78757c2ba3f97c5aee59aa45071769dfc4"
+    },
+    "thermometer15_level_matched/seed_4001/validation_metrics.json": {
+      "size": 46489,
+      "sha256": "0bd5c6c880b2f7b7d790d09ff53f9c4eff45f64756fe44a6b9532c359588fd04"
+    },
+    "thermometer15_level_matched/seed_4001/validation_raw_class_sums.csv": {
+      "size": 28009,
+      "sha256": "390565dfc6d59c36adac8cdc651563ec031be5c2ff5699e640d878075eca14ea"
+    },
+    "thermometer15_level_matched/seed_4002/counterfactual_deltas.csv": {
+      "size": 12600,
+      "sha256": "a0dfa820265a1ac14db7adf009a5b6666faf3f97b3b17c2d39191d1bf7d76064"
+    },
+    "thermometer15_level_matched/seed_4002/encoder_config.json": {
+      "size": 1285,
+      "sha256": "6156d28a96609330cfc5954d90f5397695e5edcbaa53c8787d6758171c87ef1f"
+    },
+    "thermometer15_level_matched/seed_4002/model.pkl": {
+      "size": 3520218,
+      "sha256": "dc2978326351794361e8457b5b732cd54db4409ceeecc9ba9552ebb2550bcc41"
+    },
+    "thermometer15_level_matched/seed_4002/raw_class_sums.npz": {
+      "size": 2079,
+      "sha256": "56f3426e1fc0aff9b1dcee0b04234bc771b7ad14db2fa6ebb25d8ced6086ebac"
+    },
+    "thermometer15_level_matched/seed_4002/run_config.json": {
+      "size": 1370,
+      "sha256": "529b985b8be0d7dc39b3a9b884f3a2debe12b2e44dc211911ade6a2f0a305ad8"
+    },
+    "thermometer15_level_matched/seed_4002/seed_result.json": {
+      "size": 102009,
+      "sha256": "f75554784aed5ad3f7c955845fe76c1c6d92685136cbc107db33934d2ef63ce6"
+    },
+    "thermometer15_level_matched/seed_4002/test_metrics.json": {
+      "size": 46047,
+      "sha256": "44a33caa4fd33539a2063c399844d4121e363176cbe9c0ef355a62d47b8f7741"
+    },
+    "thermometer15_level_matched/seed_4002/test_raw_class_sums.csv": {
+      "size": 25120,
+      "sha256": "749ee61033c9b127d943eb70893aacdd8f1dc1b9639213fce9e8d61601715411"
+    },
+    "thermometer15_level_matched/seed_4002/thresholds.json": {
+      "size": 1002,
+      "sha256": "bab9279423f248aa20674afd92ab445eb911e56f1b48b2ef334f3872f240268f"
+    },
+    "thermometer15_level_matched/seed_4002/training_history.csv": {
+      "size": 318,
+      "sha256": "fb1f5352b26bd78757c75fc5a81505ed13d88522110a9b201b99568732932d8d"
+    },
+    "thermometer15_level_matched/seed_4002/validation_metrics.json": {
+      "size": 45741,
+      "sha256": "6fd91a79c19c65394cfa1cc514b797455cc96cbe3efa98966c988d4d5b66f2d2"
+    },
+    "thermometer15_level_matched/seed_4002/validation_raw_class_sums.csv": {
+      "size": 27898,
+      "sha256": "f149b5a35421fa8e1e9494952ac08a0467479babce9f8af367c0459ff1d23dd0"
+    },
+    "thermometer15_level_matched/seed_4003/counterfactual_deltas.csv": {
+      "size": 13042,
+      "sha256": "c2a3cf414c32d44210a9319a13b1784015ed95d318bf47f60db736fe8b6d35bb"
+    },
+    "thermometer15_level_matched/seed_4003/encoder_config.json": {
+      "size": 1285,
+      "sha256": "6156d28a96609330cfc5954d90f5397695e5edcbaa53c8787d6758171c87ef1f"
+    },
+    "thermometer15_level_matched/seed_4003/model.pkl": {
+      "size": 3520218,
+      "sha256": "ca455790261174522084628638b9953cd9834134ec8d6c4599f1a91c7aa1ebc6"
+    },
+    "thermometer15_level_matched/seed_4003/raw_class_sums.npz": {
+      "size": 2175,
+      "sha256": "ff42fcd9adcd2cab02314cade6a3800e2762ca3bd31833c8f53fee2c5492829a"
+    },
+    "thermometer15_level_matched/seed_4003/run_config.json": {
+      "size": 1370,
+      "sha256": "1672cb036c8c2865f0cd7159e1b7dfae74e98c495408928ee7cb1d13d7f0a54b"
+    },
+    "thermometer15_level_matched/seed_4003/seed_result.json": {
+      "size": 102354,
+      "sha256": "fffdc91e7f85036f7cd3c1bd1dfe3d0ad490eb98a60f08919fcbd496146f7749"
+    },
+    "thermometer15_level_matched/seed_4003/test_metrics.json": {
+      "size": 46223,
+      "sha256": "4e92b0ff531c40b22499bd6cf393ffa53625af62b5904e14a69db12edd4cd443"
+    },
+    "thermometer15_level_matched/seed_4003/test_raw_class_sums.csv": {
+      "size": 25026,
+      "sha256": "90bf9efe8cccccf0329ecc349824c4a5563a2717e2305d6cbc3bf5c66e4c4242"
+    },
+    "thermometer15_level_matched/seed_4003/thresholds.json": {
+      "size": 1003,
+      "sha256": "56f72f99241295fda77eac229ed34526fafc9a2eb2d5df0a9324f2debd6ec0b5"
+    },
+    "thermometer15_level_matched/seed_4003/training_history.csv": {
+      "size": 317,
+      "sha256": "b293664c1f384802e8216e6726063e43245c7adc34cdb762abd23d22bf2e8a62"
+    },
+    "thermometer15_level_matched/seed_4003/validation_metrics.json": {
+      "size": 45908,
+      "sha256": "c6c69459f5c5d51403d38e40433e10dc0b608583abaee6d048c20544b3574751"
+    },
+    "thermometer15_level_matched/seed_4003/validation_raw_class_sums.csv": {
+      "size": 28085,
+      "sha256": "da7ef25a34cb5d85a11629076c5353430631e23d0bf8561dda3711cf2ac4d319"
+    },
+    "thermometer15_level_matched/seed_4004/counterfactual_deltas.csv": {
+      "size": 12688,
+      "sha256": "d22e1e89023f1ee2b32918c42ce90cf118be59e967598fc6c74d0dbd58a8b23c"
+    },
+    "thermometer15_level_matched/seed_4004/encoder_config.json": {
+      "size": 1285,
+      "sha256": "6156d28a96609330cfc5954d90f5397695e5edcbaa53c8787d6758171c87ef1f"
+    },
+    "thermometer15_level_matched/seed_4004/model.pkl": {
+      "size": 3520218,
+      "sha256": "e0a4c3534f1eefe859ae8a00b2e5f5994f2ccfb04a2306d47679befe91e9e52f"
+    },
+    "thermometer15_level_matched/seed_4004/raw_class_sums.npz": {
+      "size": 2111,
+      "sha256": "946d4bbbd9baf766aa979bd43686509c6b1792ec7ed300a48717f3d8e27ab5a1"
+    },
+    "thermometer15_level_matched/seed_4004/run_config.json": {
+      "size": 1370,
+      "sha256": "ab3ffadd4051af6f428cd08b3685ce72c4eb549750d33116c220d7e58694abe8"
+    },
+    "thermometer15_level_matched/seed_4004/seed_result.json": {
+      "size": 102259,
+      "sha256": "6949e96da9d5c9a7247998e3bf36becf1cb499826dd166a3bea59ba15f1075c8"
+    },
+    "thermometer15_level_matched/seed_4004/test_metrics.json": {
+      "size": 46041,
+      "sha256": "e02877127d18cc65142d970698130dae0e016ed1081f5a354ae98303a928260e"
+    },
+    "thermometer15_level_matched/seed_4004/test_raw_class_sums.csv": {
+      "size": 25053,
+      "sha256": "4596a189bf2f2fc39bd268c9501c4b85ffd025daa19d0786b6d3c2f9ed649934"
+    },
+    "thermometer15_level_matched/seed_4004/thresholds.json": {
+      "size": 1003,
+      "sha256": "b03be67e2fe6200c6643d2a3cd16fd6ffe8e044a7d4561c962910b3d7821e42e"
+    },
+    "thermometer15_level_matched/seed_4004/training_history.csv": {
+      "size": 335,
+      "sha256": "ea764613bfd71b17eacf17078393e031d38ba5cbdc041c57ad84107d88905ea5"
+    },
+    "thermometer15_level_matched/seed_4004/validation_metrics.json": {
+      "size": 45978,
+      "sha256": "322b75d483e484ed1fd3fc855858793b3e05d284ef5c4bf3476ef30367625527"
+    },
+    "thermometer15_level_matched/seed_4004/validation_raw_class_sums.csv": {
+      "size": 27860,
+      "sha256": "c2ea7a146cd3502c346406905eb931ec7f5e1dfb0e90d0dfb4022077686c250e"
+    },
+    "thermometer15_level_matched/seed_4005/counterfactual_deltas.csv": {
+      "size": 12998,
+      "sha256": "8c80a0f3a5731b2d0d65cf62d95fad7d36fd96007f44d6ec977469c17ce792f4"
+    },
+    "thermometer15_level_matched/seed_4005/encoder_config.json": {
+      "size": 1285,
+      "sha256": "6156d28a96609330cfc5954d90f5397695e5edcbaa53c8787d6758171c87ef1f"
+    },
+    "thermometer15_level_matched/seed_4005/model.pkl": {
+      "size": 3520218,
+      "sha256": "c175df8824247cec4dd6395f98e57bb21e349d2c88fadc4af212596ec0636566"
+    },
+    "thermometer15_level_matched/seed_4005/raw_class_sums.npz": {
+      "size": 2113,
+      "sha256": "9d1d008f617ffbddde444e3234ded07facfa5ddd77dfe41ee6a73d60d2464dfb"
+    },
+    "thermometer15_level_matched/seed_4005/run_config.json": {
+      "size": 1370,
+      "sha256": "0105b1cc788a38f6b3bd2bffae604f0f3a44b0db74a90a176af296201faa32b8"
+    },
+    "thermometer15_level_matched/seed_4005/seed_result.json": {
+      "size": 102762,
+      "sha256": "12077ed921a867eedefd9451aa9fe4af1463fff8a73bc9604505f08d34343d3e"
+    },
+    "thermometer15_level_matched/seed_4005/test_metrics.json": {
+      "size": 46085,
+      "sha256": "68d928c2b026f96212414dc94bd3ecd6b783ff8e4f269c80e20802fe8ddac06a"
+    },
+    "thermometer15_level_matched/seed_4005/test_raw_class_sums.csv": {
+      "size": 25290,
+      "sha256": "86b255c12d3bd7b34ba541fcdfe56534b3310be7001e03321297300dddc1c832"
+    },
+    "thermometer15_level_matched/seed_4005/thresholds.json": {
+      "size": 1003,
+      "sha256": "0c2ddf52fcd5e7be091231585a91a0ff75f8b33958ad0b9df7b828097a4b1297"
+    },
+    "thermometer15_level_matched/seed_4005/training_history.csv": {
+      "size": 336,
+      "sha256": "8ad4af0fe3cf18df2704e04e580617c6d7193a3d85fbb319ad2b162069e828b9"
+    },
+    "thermometer15_level_matched/seed_4005/validation_metrics.json": {
+      "size": 46435,
+      "sha256": "5977ace1c2934b429875674fa3824eac771a5b9831735e8632c1e0e249f72089"
+    },
+    "thermometer15_level_matched/seed_4005/validation_raw_class_sums.csv": {
+      "size": 28092,
+      "sha256": "77479b58b9ac5f5b32994117addab892f216fe8c709ef18e578d6fa93873f0bc"
+    },
+    "thermometer15_level_matched/worker_process.json": {
+      "size": 1583,
+      "sha256": "0e6f6e73c32a760fa973658b1443ef42fcb75c810d3eca988f2faaccf41f3fbd"
+    },
+    "thermometer4_feature_matched/encoded_dataset.npz": {
+      "size": 12373,
+      "sha256": "a2bfd7f08b7de990dbe03444fb0909999a8c05118665e6ab1ff79a9a333f5c38"
+    },
+    "thermometer4_feature_matched/encoder_config.json": {
+      "size": 1281,
+      "sha256": "01f80c9c218fa1296bda1fa01f4c52e3e99d2f5b2d64d8d7f88538dccb64fa45"
+    },
+    "thermometer4_feature_matched/multiseed_summary.csv": {
+      "size": 333656,
+      "sha256": "b6178a9a0866e6b654742bec0b9fbac60d0046741dcec056447d49e5600a12ab"
+    },
+    "thermometer4_feature_matched/multiseed_summary.json": {
+      "size": 1458979,
+      "sha256": "5fe2a471cf9286587eb5bbc71388778522102ec7e9a3c87e5ab25c1b47e000f0"
+    },
+    "thermometer4_feature_matched/seed_4001/counterfactual_deltas.csv": {
+      "size": 13418,
+      "sha256": "3bdc36d58c20783a495b871cc73309f1221c0f3725203bd99a88e1b54f51011e"
+    },
+    "thermometer4_feature_matched/seed_4001/encoder_config.json": {
+      "size": 1281,
+      "sha256": "01f80c9c218fa1296bda1fa01f4c52e3e99d2f5b2d64d8d7f88538dccb64fa45"
+    },
+    "thermometer4_feature_matched/seed_4001/model.pkl": {
+      "size": 1046156,
+      "sha256": "3717ce8c587057f6f30064671c7fd69e3ad4c363cb75da3db0c30bdd43265905"
+    },
+    "thermometer4_feature_matched/seed_4001/raw_class_sums.npz": {
+      "size": 2162,
+      "sha256": "5fa4929286ae314652f184f60696d24875dd81df2ec6477f2fd79751d9338f87"
+    },
+    "thermometer4_feature_matched/seed_4001/run_config.json": {
+      "size": 1370,
+      "sha256": "ec89cb47c87e561e6a29434f737b746720de42f6043356c369ba874fe50cc065"
+    },
+    "thermometer4_feature_matched/seed_4001/seed_result.json": {
+      "size": 102413,
+      "sha256": "eb17f10db604a6ba8308fb9d48b1cfba112018d1ebda29ba33f75d54a45c8fc4"
+    },
+    "thermometer4_feature_matched/seed_4001/test_metrics.json": {
+      "size": 46295,
+      "sha256": "53d9e5f4d392a05a0c9fafea7445100cf8f6bc7f77042920b35baa1ed2c753e1"
+    },
+    "thermometer4_feature_matched/seed_4001/test_raw_class_sums.csv": {
+      "size": 25479,
+      "sha256": "cb65b8a6a1358103b79ac83449c2f38fdb0217ab60221c228fc1650bc5f6dcc0"
+    },
+    "thermometer4_feature_matched/seed_4001/thresholds.json": {
+      "size": 1005,
+      "sha256": "5f211dfb7caee1ced313a7537c4b5a2fd5d4c5b610bd0562a6fd4e2059de7b54"
+    },
+    "thermometer4_feature_matched/seed_4001/training_history.csv": {
+      "size": 310,
+      "sha256": "bcd65bb9ae42c33c03fd67adc308ea4399160eee24d3724f332ba85b7dbea803"
+    },
+    "thermometer4_feature_matched/seed_4001/validation_metrics.json": {
+      "size": 45899,
+      "sha256": "932331777c82397321e3470f8ebe56138683639860f34d4bbe657c484ec93577"
+    },
+    "thermometer4_feature_matched/seed_4001/validation_raw_class_sums.csv": {
+      "size": 28369,
+      "sha256": "843d4ab29c6a5a6ea5b0b49116ff7353550325369e8250937df68d0c848a8f98"
+    },
+    "thermometer4_feature_matched/seed_4002/counterfactual_deltas.csv": {
+      "size": 13160,
+      "sha256": "e678217db9f5eef577284d96226b06d67b9cf158f087839904018030129dfb02"
+    },
+    "thermometer4_feature_matched/seed_4002/encoder_config.json": {
+      "size": 1281,
+      "sha256": "01f80c9c218fa1296bda1fa01f4c52e3e99d2f5b2d64d8d7f88538dccb64fa45"
+    },
+    "thermometer4_feature_matched/seed_4002/model.pkl": {
+      "size": 1046155,
+      "sha256": "a976e44754ee2ea5d3544d4ac151aebd43b3eafdb2f7c57dffc8e909ab29c08f"
+    },
+    "thermometer4_feature_matched/seed_4002/raw_class_sums.npz": {
+      "size": 2112,
+      "sha256": "3d8e563e1dfe1a2c03770038308509a53e4ece405037bd1587c4ad6771cdc332"
+    },
+    "thermometer4_feature_matched/seed_4002/run_config.json": {
+      "size": 1370,
+      "sha256": "b9290cddd420e0ea66903e2cb78c0df12f1b57606acce03f2001a638302fdb60"
+    },
+    "thermometer4_feature_matched/seed_4002/seed_result.json": {
+      "size": 102377,
+      "sha256": "1a36b283cb3c93093066a64d9635cd2bddf32c5eaa34b835c49e2263044b27fc"
+    },
+    "thermometer4_feature_matched/seed_4002/test_metrics.json": {
+      "size": 46075,
+      "sha256": "5de97b5c4294cf625c4f8119642df7cde8be56cf6abd4da27fcd06b43df3d2fc"
+    },
+    "thermometer4_feature_matched/seed_4002/test_raw_class_sums.csv": {
+      "size": 25247,
+      "sha256": "4467a7cf30ee5a81dae35e762f32c64a77afb4e69ae2377b25a1370bc911f7ab"
+    },
+    "thermometer4_feature_matched/seed_4002/thresholds.json": {
+      "size": 1003,
+      "sha256": "fe61376b016091e5f049601b2fc4f60be80e5b8fb22ade04392186ae626a2876"
+    },
+    "thermometer4_feature_matched/seed_4002/training_history.csv": {
+      "size": 306,
+      "sha256": "1748f4337ea3b5507e2a81ef519ff313b2b73c4bddbfb6ae2dcee8a6de8d8ff8"
+    },
+    "thermometer4_feature_matched/seed_4002/validation_metrics.json": {
+      "size": 46089,
+      "sha256": "97055850c359efe16398d83435cb5a0510f7f4d2b085061c36452cdd0b920488"
+    },
+    "thermometer4_feature_matched/seed_4002/validation_raw_class_sums.csv": {
+      "size": 28198,
+      "sha256": "d7829b078c2b45566b057ec5bf20aadb1ff44f62250faf1034d01b112f89077c"
+    },
+    "thermometer4_feature_matched/seed_4003/counterfactual_deltas.csv": {
+      "size": 13381,
+      "sha256": "657038abb88b9f4f46ded0f4b7070309406c2ca9948b953117bf3276edc797f0"
+    },
+    "thermometer4_feature_matched/seed_4003/encoder_config.json": {
+      "size": 1281,
+      "sha256": "01f80c9c218fa1296bda1fa01f4c52e3e99d2f5b2d64d8d7f88538dccb64fa45"
+    },
+    "thermometer4_feature_matched/seed_4003/model.pkl": {
+      "size": 1046156,
+      "sha256": "edc97b51d105cb47acea47a91cfd33774456d6eaee0a56cf04ec682eba959b5a"
+    },
+    "thermometer4_feature_matched/seed_4003/raw_class_sums.npz": {
+      "size": 2147,
+      "sha256": "8fd2b7dfde773d982d2f85bd978a266f85b0c124295aeb5105505d5f345f6f2c"
+    },
+    "thermometer4_feature_matched/seed_4003/run_config.json": {
+      "size": 1370,
+      "sha256": "ab0b4aa68de2bb9df9d695a6acf75b1508a578530233361e30cfc47181f06400"
+    },
+    "thermometer4_feature_matched/seed_4003/seed_result.json": {
+      "size": 102485,
+      "sha256": "602aa77dc4e099cee2fd22fa4cd0569e4e9e812aed63cd6fb795dcc92edf96a5"
+    },
+    "thermometer4_feature_matched/seed_4003/test_metrics.json": {
+      "size": 46020,
+      "sha256": "4c866ed03d7748c1c69d3334060a535b5cf167cb1242dbddcc6e085bf6dd0708"
+    },
+    "thermometer4_feature_matched/seed_4003/test_raw_class_sums.csv": {
+      "size": 25452,
+      "sha256": "7adaf3dfe0fe4d531217110e633c7243e42328ad3b76d587da1fcafb92a2bfac"
+    },
+    "thermometer4_feature_matched/seed_4003/thresholds.json": {
+      "size": 1003,
+      "sha256": "1910a462d3e894fe297b16d76675f6af13784f9729b0821172867ab8152c0033"
+    },
+    "thermometer4_feature_matched/seed_4003/training_history.csv": {
+      "size": 336,
+      "sha256": "95f70dafff6ef1a6e021946c87dc2472f98a76ac127d80c52a5f652ee57388ed"
+    },
+    "thermometer4_feature_matched/seed_4003/validation_metrics.json": {
+      "size": 46222,
+      "sha256": "ecbacaddaac06f401f3fed8fbf4f311b1e4d6a3328c3de55805ed028a7d45277"
+    },
+    "thermometer4_feature_matched/seed_4003/validation_raw_class_sums.csv": {
+      "size": 28408,
+      "sha256": "05a8bc194214fdec9f3762c3db3ad323198d9c4bb57cf822b6b71d8bbc662039"
+    },
+    "thermometer4_feature_matched/seed_4004/counterfactual_deltas.csv": {
+      "size": 13386,
+      "sha256": "536de6bbc6c7e223defcdd6038e178854f2909fdb47154b0e868696a0582b36e"
+    },
+    "thermometer4_feature_matched/seed_4004/encoder_config.json": {
+      "size": 1281,
+      "sha256": "01f80c9c218fa1296bda1fa01f4c52e3e99d2f5b2d64d8d7f88538dccb64fa45"
+    },
+    "thermometer4_feature_matched/seed_4004/model.pkl": {
+      "size": 1046155,
+      "sha256": "836d5a462bb82548d52fa2adfd50ef0a03e4e7a57562bb3d9b9b8ade3cf521a1"
+    },
+    "thermometer4_feature_matched/seed_4004/raw_class_sums.npz": {
+      "size": 2138,
+      "sha256": "59b9fc4ba7ff80e4b805051820f54a872b9acc668f861d71b43b4e6fc3814896"
+    },
+    "thermometer4_feature_matched/seed_4004/run_config.json": {
+      "size": 1370,
+      "sha256": "aa2b501785a2af549b77c0524eaef205ab3fea353f2a42e409449176cf0ff0f3"
+    },
+    "thermometer4_feature_matched/seed_4004/seed_result.json": {
+      "size": 101943,
+      "sha256": "88eb1a51b664bcd00160719e0c200f17b99c5f423afcc413ae2e7dcd5b8acf85"
+    },
+    "thermometer4_feature_matched/seed_4004/test_metrics.json": {
+      "size": 46175,
+      "sha256": "6455055865a8c155c9b17147abd1c4427cf9ee9221ac26faa74f8a1d3cf14f6f"
+    },
+    "thermometer4_feature_matched/seed_4004/test_raw_class_sums.csv": {
+      "size": 25216,
+      "sha256": "84aaaa1ac4a4eb26cd6cee6d4f11adca829031840ece977384b174464dcb9c7d"
+    },
+    "thermometer4_feature_matched/seed_4004/thresholds.json": {
+      "size": 1003,
+      "sha256": "9df48ce7ffef5a8deef9affbf9046316d1fe47494749ef0c65d5638cfd5c5427"
+    },
+    "thermometer4_feature_matched/seed_4004/training_history.csv": {
+      "size": 322,
+      "sha256": "cabe4f4ac5c92f26a3e28f44ca59a287cfee0d67dcbb454678d399381f364086"
+    },
+    "thermometer4_feature_matched/seed_4004/validation_metrics.json": {
+      "size": 45539,
+      "sha256": "e60650d0aaadd34de2c99b80a01a78937c520bc9b31dd127896b792afd7bb2a9"
+    },
+    "thermometer4_feature_matched/seed_4004/validation_raw_class_sums.csv": {
+      "size": 28188,
+      "sha256": "0b9a6615008dcd39eca1a3f2723c3772d9573ada2edef4a59580b070b7c7dbfc"
+    },
+    "thermometer4_feature_matched/seed_4005/counterfactual_deltas.csv": {
+      "size": 13690,
+      "sha256": "9ad58f0fcae4ef3693d939e1e73e21716983b5881b5ab25a1e47553c9ca8505e"
+    },
+    "thermometer4_feature_matched/seed_4005/encoder_config.json": {
+      "size": 1281,
+      "sha256": "01f80c9c218fa1296bda1fa01f4c52e3e99d2f5b2d64d8d7f88538dccb64fa45"
+    },
+    "thermometer4_feature_matched/seed_4005/model.pkl": {
+      "size": 1046156,
+      "sha256": "68c9ed484a946a559199eebf4eb7f69f0908f6d4fd320db982fe23161ac04b77"
+    },
+    "thermometer4_feature_matched/seed_4005/raw_class_sums.npz": {
+      "size": 2134,
+      "sha256": "f8704ba589c21826ab62547a0278ab023af36fda78afd5a8b7d728351452e61c"
+    },
+    "thermometer4_feature_matched/seed_4005/run_config.json": {
+      "size": 1370,
+      "sha256": "0e4dc90b405aeccae9ae693bfcab0ac3c711256dd5bab18706581189675e94b1"
+    },
+    "thermometer4_feature_matched/seed_4005/seed_result.json": {
+      "size": 101887,
+      "sha256": "a58ae73e1e194ffbb9bcf81716e05813c5834cb1c8f99ea03d7f4e4b76135bc0"
+    },
+    "thermometer4_feature_matched/seed_4005/test_metrics.json": {
+      "size": 46036,
+      "sha256": "12a2fe23ffad36738eadcb09f57ac9003050dca89bf5e9e234b2c82428f111ec"
+    },
+    "thermometer4_feature_matched/seed_4005/test_raw_class_sums.csv": {
+      "size": 25328,
+      "sha256": "8ce2995e3e23e804ee8f04d7fbdc0fb841f74d9d0e2b106040a5019bc387f610"
+    },
+    "thermometer4_feature_matched/seed_4005/thresholds.json": {
+      "size": 1003,
+      "sha256": "75caa952b2248737a3fc8c2ecbe545e38d5a60c2aafa5042f944e5da940b860d"
+    },
+    "thermometer4_feature_matched/seed_4005/training_history.csv": {
+      "size": 307,
+      "sha256": "a31949b49a2843dc0b8c18b72a278ebd37a6830f21cc8405904559455046542d"
+    },
+    "thermometer4_feature_matched/seed_4005/validation_metrics.json": {
+      "size": 45638,
+      "sha256": "934c607d6ea054009bb97fddab76f8f6da630692c998be7f37e0c5104d94f40d"
+    },
+    "thermometer4_feature_matched/seed_4005/validation_raw_class_sums.csv": {
+      "size": 28181,
+      "sha256": "f347fd39c9ca60b0d80685fd2d460ab88fa9436ee9fb74ddc015ceb604a7a694"
+    },
+    "thermometer4_feature_matched/worker_process.json": {
+      "size": 1585,
+      "sha256": "b8198a0c8fb0f8e1ac8bfa39ff0110e40a2a38e4265516339b48fc5002cfa721"
+    }
+  }
+}

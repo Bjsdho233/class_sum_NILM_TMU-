@@ -1,0 +1,58 @@
+{
+  "selected_on": "validation only (overlap k=0/1/2/3 labels)",
+  "clauses_training_scope": "isolated train only; validation labels never update clauses",
+  "class_mapping": {
+    "fridge": 0,
+    "microwave": 1,
+    "dishwasher": 2
+  },
+  "fixed_per_class": {
+    "thresholds": [
+      -8,
+      -1,
+      0
+    ],
+    "comparison": ">="
+  },
+  "dynamic_mvp": {
+    "formula_name": "project_mvp_absent_mad_relative_margin",
+    "absent_median": [
+      -2.0,
+      -1.0,
+      -1.0
+    ],
+    "absent_mad": [
+      2.0,
+      1.0,
+      1.0
+    ],
+    "denominator": [
+      3.0,
+      2.0,
+      2.0
+    ],
+    "tau": -1.0,
+    "delta": 1.5,
+    "tau_candidates": [
+      -1.0,
+      0.0,
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      3.0,
+      4.0
+    ],
+    "delta_candidates": [
+      0.0,
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      3.0,
+      4.0,
+      6.0
+    ],
+    "comparison": "Z_c >= max(tau, max_j(Z_j) - delta)"
+  }
+}

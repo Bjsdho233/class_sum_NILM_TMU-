@@ -1,0 +1,32 @@
+{
+  "experiment_id": "round3a_tmu_multiclass_vs_independent_one_vs_rest_class_sum_test",
+  "experiment_name": "Round 3A — TMU multiclass versus independent one-vs-rest class-sum test",
+  "conditions": [
+    "binary4_multiclass100",
+    "thermometer4_multiclass100",
+    "binary4_ovr100",
+    "thermometer4_ovr100",
+    "binary4_ovr50_total_capacity_matched",
+    "thermometer4_ovr50_total_capacity_matched"
+  ],
+  "model_root_seeds": [
+    4001,
+    4002,
+    4003,
+    4004,
+    4005
+  ],
+  "six_conditions_five_seeds_complete": true,
+  "all_models_reload_equal": true,
+  "old_directories_unchanged": true,
+  "tests_passed": true,
+  "data_parity_passed": true,
+  "multiclass_parity_passed": true,
+  "rng_reproducibility_passed": true,
+  "total_wall_runtime_seconds": 47.70059499999843,
+  "forbidden_experiments_run": [],
+  "round3b_executed": false,
+  "resumed_after_terminal_interruption": true,
+  "reused_seed_scientific_files_unchanged": true,
+  "passed": true
+}

@@ -1,0 +1,20 @@
+{
+  "mode": "derived-report-only",
+  "training_repeated": false,
+  "frozen_file_count": 195,
+  "frozen_manifest_sha256": "1bc8d8b6990060cbea39c0f6db41ed95c1e3166d438439b2aa4592ca43bd56b1",
+  "derived_files": [
+    "encoding_comparison_long.csv",
+    "paired_comparison.csv",
+    "encoding_summary.csv",
+    "encoding_summary.json",
+    "mechanism_comparison.png",
+    "per_device_comparison.png",
+    "method_comparison.png",
+    "final_report.md"
+  ],
+  "report_additions": [
+    "isolated E_iso > 0 rates",
+    "route-level strict joint evidence"
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "baseline_parity": true,
+  "rng_reproducibility": true,
+  "baseline_files_unchanged": {
+    "data_hashes.json": true,
+    "multiseed_summary.json": true,
+    "multiseed_summary.csv": true,
+    "shared_phase2_dataset.npz": true,
+    "shared_phase2_metadata.json": true,
+    "seed_4001/raw_class_sums.npz": true,
+    "seed_4001/seed_result.json": true,
+    "seed_4001/run_config.json": true,
+    "seed_4001/training_history.csv": true,
+    "seed_4001/thresholds.json": true,
+    "seed_4001/validation_metrics.json": true,
+    "seed_4001/test_metrics.json": true,
+    "seed_4001/validation_raw_class_sums.csv": true,
+    "seed_4001/test_raw_class_sums.csv": true,
+    "seed_4001/counterfactual_deltas.csv": true,
+    "seed_4002/raw_class_sums.npz": true,
+    "seed_4002/seed_result.json": true,
+    "seed_4002/run_config.json": true,
+    "seed_4002/training_history.csv": true,
+    "seed_4002/thresholds.json": true,
+    "seed_4002/validation_metrics.json": true,
+    "seed_4002/test_metrics.json": true,
+    "seed_4002/validation_raw_class_sums.csv": true,
+    "seed_4002/test_raw_class_sums.csv": true,
+    "seed_4002/counterfactual_deltas.csv": true,
+    "seed_4003/raw_class_sums.npz": true,
+    "seed_4003/seed_result.json": true,
+    "seed_4003/run_config.json": true,
+    "seed_4003/training_history.csv": true,
+    "seed_4003/thresholds.json": true,
+    "seed_4003/validation_metrics.json": true,
+    "seed_4003/test_metrics.json": true,
+    "seed_4003/validation_raw_class_sums.csv": true,
+    "seed_4003/test_raw_class_sums.csv": true,
+    "seed_4003/counterfactual_deltas.csv": true,
+    "seed_4004/raw_class_sums.npz": true,
+    "seed_4004/seed_result.json": true,
+    "seed_4004/run_config.json": true,
+    "seed_4004/training_history.csv": true,
+    "seed_4004/thresholds.json": true,
+    "seed_4004/validation_metrics.json": true,
+    "seed_4004/test_metrics.json": true,
+    "seed_4004/validation_raw_class_sums.csv": true,
+    "seed_4004/test_raw_class_sums.csv": true,
+    "seed_4004/counterfactual_deltas.csv": true,
+    "seed_4005/raw_class_sums.npz": true,
+    "seed_4005/seed_result.json": true,
+    "seed_4005/run_config.json": true,
+    "seed_4005/training_history.csv": true,
+    "seed_4005/thresholds.json": true,
+    "seed_4005/validation_metrics.json": true,
+    "seed_4005/test_metrics.json": true,
+    "seed_4005/validation_raw_class_sums.csv": true,
+    "seed_4005/test_raw_class_sums.csv": true,
+    "seed_4005/counterfactual_deltas.csv": true
+  },
+  "encodings": {
+    "binary4_reference": {
+      "feature_width": 240,
+      "worker_runtime_seconds": 2.5402303000000757,
+      "seed_runtime_seconds": {
+        "4001": 0.48121590000027936,
+        "4002": 0.44981300000017654,
+        "4003": 0.4586495000003197,
+        "4004": 0.4733516000005693,
+        "4005": 0.4669109999995271
+      },
+      "encoded_arrays": {
+        "train": {
+          "shape": [
+            150,
+            240
+          ],
+          "dtype": "uint32",
+          "binary": true,
+          "valid": true
+        },
+        "validation": {
+          "shape": [
+            240,
+            240
+          ],
+          "dtype": "uint32",
+          "binary": true,
+          "valid": true
+        },
+        "test": {
+          "shape": [
+            240,
+            240
+          ],
+          "dtype": "uint32",
+          "binary": true,
+          "valid": true
+        }
+      },
+      "seeds": {
+        "4001": {
+          "raw_shape_dtype": true,
+          "isolated_argmax_equal": true,
+          "fixed_k0_fpr_equal": true,
+          "pair_strict_equal": true,
+          "triple_strict_equal": true,
+          "model_present": true,
+          "model_hash_equal": true,
+          "model_reload_equal": true,
+          "encoder_config_present": true
+        },
+        "4002": {
+          "raw_shape_dtype": true,
+          "isolated_argmax_equal": true,
+          "fixed_k0_fpr_equal": true,
+          "pair_strict_equal": true,
+          "triple_strict_equal": true,
+          "model_present": true,
+          "model_hash_equal": true,
+          "model_reload_equal": true,
+          "encoder_config_present": true
+        },
+        "4003": {
+          "raw_shape_dtype": true,
+          "isolated_argmax_equal": true,
+          "fixed_k0_fpr_equal": true,
+          "pair_strict_equal": true,
+          "triple_strict_equal": true,
+          "model_present": true,
+          "model_hash_equal": true,
+          "model_reload_equal": true,
+          "encoder_config_present": true
+        },
+        "4004": {
+          "raw_shape_dtype": true,
+          "isolated_argmax_equal": true,
+          "fixed_k0_fpr_equal": true,
+          "pair_strict_equal": true,
+          "triple_strict_equal": true,
+          "model_present": true,
+          "model_hash_equal": true,
+          "model_reload_equal": true,
+          "encoder_config_present": true
+        },
+        "4005": {
+          "raw_shape_dtype": true,
+          "isolated_argmax_equal": true,
+          "fixed_k0_fpr_equal": true,
+          "pair_strict_equal": true,
+          "triple_strict_equal": true,
+          "model_present": true,
+          "model_hash_equal": true,
+          "model_reload_equal": true,
+          "encoder_config_present": true
+        }
+      }
+    },
+    "thermometer4_feature_matched": {
+      "feature_width": 240,
+      "worker_runtime_seconds": 2.4449554000002536,
+      "seed_runtime_seconds": {
+        "4001": 0.45150460000058956,
+        "4002": 0.46773100000064005,
+        "4003": 0.45348159999957716,
+        "4004": 0.43784169999980804,
+        "4005": 0.4426346999998714
+      },
+      "encoded_arrays": {
+        "train": {
+          "shape": [
+            150,
+            240
+          ],
+          "dtype": "uint32",
+          "binary": true,
+          "valid": true
+        },
+        "validation": {
+          "shape": [
+            240,
+            240
+          ],
+          "dtype": "uint32",
+          "binary": true,
+          "valid": true
+        },
+        "test": {
+          "shape": [
+            240,
+            240
+          ],
+          "dtype": "uint32",
+          "binary": true,
+          "valid": true
+        }
+      },
+      "seeds": {
+        "4001": {
+          "raw_shape_dtype": true,
+          "isolated_argmax_equal": true,
+          "fixed_k0_fpr_equal": true,
+          "pair_strict_equal": true,
+          "triple_strict_equal": true,
+          "model_present": true,
+          "model_hash_equal": true,
+          "model_reload_equal": true,
+          "encoder_config_present": true
+        },
+        "4002": {
+          "raw_shape_dtype": true,
+          "isolated_argmax_equal": true,
+          "fixed_k0_fpr_equal": true,
+          "pair_strict_equal": true,
+          "triple_strict_equal": true,
+          "model_present": true,
+          "model_hash_equal": true,
+          "model_reload_equal": true,
+          "encoder_config_present": true
+        },
+        "4003": {
+          "raw_shape_dtype": true,
+          "isolated_argmax_equal": true,
+          "fixed_k0_fpr_equal": true,
+          "pair_strict_equal": true,
+          "triple_strict_equal": true,
+          "model_present": true,
+          "model_hash_equal": true,
+          "model_reload_equal": true,
+          "encoder_config_present": true
+        },
+        "4004": {
+          "raw_shape_dtype": true,
+          "isolated_argmax_equal": true,
+          "fixed_k0_fpr_equal": true,
+          "pair_strict_equal": true,
+          "triple_strict_equal": true,
+          "model_present": true,
+          "model_hash_equal": true,
+          "model_reload_equal": true,
+          "encoder_config_present": true
+        },
+        "4005": {
+          "raw_shape_dtype": true,
+          "isolated_argmax_equal": true,
+          "fixed_k0_fpr_equal": true,
+          "pair_strict_equal": true,
+          "triple_strict_equal": true,
+          "model_present": true,
+          "model_hash_equal": true,
+          "model_reload_equal": true,
+          "encoder_config_present": true
+        }
+      }
+    },
+    "thermometer15_level_matched": {
+      "feature_width": 900,
+      "worker_runtime_seconds": 3.5468809999993027,
+      "seed_runtime_seconds": {
+        "4001": 0.7152109999997265,
+        "4002": 0.7121086000006471,
+        "4003": 0.6392001000003802,
+        "4004": 0.6552615999999034,
+        "4005": 0.6188840999993772
+      },
+      "encoded_arrays": {
+        "train": {
+          "shape": [
+            150,
+            900
+          ],
+          "dtype": "uint32",
+          "binary": true,
+          "valid": true
+        },
+        "validation": {
+          "shape": [
+            240,
+            900
+          ],
+          "dtype": "uint32",
+          "binary": true,
+          "valid": true
+        },
+        "test": {
+          "shape": [
+            240,
+            900
+          ],
+          "dtype": "uint32",
+          "binary": true,
+          "valid": true
+        }
+      },
+      "seeds": {
+        "4001": {
+          "raw_shape_dtype": true,
+          "isolated_argmax_equal": true,
+          "fixed_k0_fpr_equal": true,
+          "pair_strict_equal": true,
+          "triple_strict_equal": true,
+          "model_present": true,
+          "model_hash_equal": true,
+          "model_reload_equal": true,
+          "encoder_config_present": true
+        },
+        "4002": {
+          "raw_shape_dtype": true,
+          "isolated_argmax_equal": true,
+          "fixed_k0_fpr_equal": true,
+          "pair_strict_equal": true,
+          "triple_strict_equal": true,
+          "model_present": true,
+          "model_hash_equal": true,
+          "model_reload_equal": true,
+          "encoder_config_present": true
+        },
+        "4003": {
+          "raw_shape_dtype": true,
+          "isolated_argmax_equal": true,
+          "fixed_k0_fpr_equal": true,
+          "pair_strict_equal": true,
+          "triple_strict_equal": true,
+          "model_present": true,
+          "model_hash_equal": true,
+          "model_reload_equal": true,
+          "encoder_config_present": true
+        },
+        "4004": {
+          "raw_shape_dtype": true,
+          "isolated_argmax_equal": true,
+          "fixed_k0_fpr_equal": true,
+          "pair_strict_equal": true,
+          "triple_strict_equal": true,
+          "model_present": true,
+          "model_hash_equal": true,
+          "model_reload_equal": true,
+          "encoder_config_present": true
+        },
+        "4005": {
+          "raw_shape_dtype": true,
+          "isolated_argmax_equal": true,
+          "fixed_k0_fpr_equal": true,
+          "pair_strict_equal": true,
+          "triple_strict_equal": true,
+          "model_present": true,
+          "model_hash_equal": true,
+          "model_reload_equal": true,
+          "encoder_config_present": true
+        }
+      }
+    }
+  },
+  "derived_report": {
+    "training_repeated": false,
+    "frozen_file_count_equal": true,
+    "frozen_manifest_equal": true,
+    "isolated_positive_rows_present": true,
+    "strict_route_table_present": true
+  },
+  "passed": true
+}

@@ -1,0 +1,50 @@
+{
+  "encoding": "thermometer4_feature_matched",
+  "standardization": "z=(x-train_mean)/train_std; zero std replaced by 1",
+  "normal_cdf": "source Abramowitz-Stegun erf approximation",
+  "statistics_scope": "isolated train only",
+  "flatten_order": "time-major; all bits of time 0, then time 1, ... time 59",
+  "dtype": "uint32",
+  "bit_values": [
+    0,
+    1
+  ],
+  "n_time_features": 60,
+  "bits_per_time_feature": 4,
+  "feature_count": 240,
+  "quantization": "q5=min(floor(CDF*5),4)",
+  "quantization_boundaries": [
+    0.2,
+    0.4,
+    0.6,
+    0.8
+  ],
+  "representation": "[q5>=1, q5>=2, q5>=3, q5>=4]",
+  "bit_order": "low threshold to high threshold",
+  "array_hashes": {
+    "X_train": {
+      "sha256": "72168b197456147e24e027720c6ba102d6f5be2cdd053be4b2d3644e3182c9f6",
+      "dtype": "<u4",
+      "shape": [
+        150,
+        240
+      ]
+    },
+    "X_validation": {
+      "sha256": "79d66027817ed3d917a53c9de0b461c54ee2a24aa6d858705a68c0b0b397dc98",
+      "dtype": "<u4",
+      "shape": [
+        240,
+        240
+      ]
+    },
+    "X_test": {
+      "sha256": "951ce337c805052d62acd0575b46b1084271f94a723834c9dd365d2571073b1c",
+      "dtype": "<u4",
+      "shape": [
+        240,
+        240
+      ]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "experiment_id": "round3a_tmu_multiclass_vs_independent_one_vs_rest_class_sum_test",
+  "experiment_name": "Round 3A — TMU multiclass versus independent one-vs-rest class-sum test",
+  "condition_id": "binary4_ovr100",
+  "condition_display_name": "Ordinary binary 4-bit encoding with three independent one-vs-rest TMs, 100 clauses per class",
+  "encoding": "binary4",
+  "architecture": "three_independent_one_vs_rest_binary_tms",
+  "number_of_clauses": 100,
+  "model_count": 3,
+  "total_class_clauses": 600,
+  "clauses_per_target_class": 100,
+  "training_rows_per_model_per_epoch": 150,
+  "training_rows_per_ensemble_per_epoch": 450,
+  "source": "new_independent_binary_training",
+  "root_seed": 4001,
+  "model_root_seeds": [
+    4001,
+    4002,
+    4003,
+    4004,
+    4005
+  ],
+  "child_seeds": {
+    "fridge": 3128901855,
+    "microwave": 599029896,
+    "dishwasher": 2139074655
+  },
+  "training_scope": "same 150 isolated windows for every detector; 50 target and 100 rest",
+  "background_training": false,
+  "overlap_training": false,
+  "test_used_for_selection": false
+}

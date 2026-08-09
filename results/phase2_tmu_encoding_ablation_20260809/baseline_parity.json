@@ -1,0 +1,638 @@
+{
+  "passed": true,
+  "arrays": {
+    "X_train": {
+      "equal": true,
+      "left": {
+        "sha256": "1acf9ae501ec34961b00c524aaa8780e5523ca1876d20b477b1d00f424783a34",
+        "dtype": "<u4",
+        "shape": [
+          150,
+          240
+        ]
+      },
+      "right": {
+        "sha256": "1acf9ae501ec34961b00c524aaa8780e5523ca1876d20b477b1d00f424783a34",
+        "dtype": "<u4",
+        "shape": [
+          150,
+          240
+        ]
+      }
+    },
+    "X_validation": {
+      "equal": true,
+      "left": {
+        "sha256": "b19e69c81dec50ffcf9c69d65a4e3594bba98ef9fc224a7fe4b966f2c0d523d1",
+        "dtype": "<u4",
+        "shape": [
+          240,
+          240
+        ]
+      },
+      "right": {
+        "sha256": "b19e69c81dec50ffcf9c69d65a4e3594bba98ef9fc224a7fe4b966f2c0d523d1",
+        "dtype": "<u4",
+        "shape": [
+          240,
+          240
+        ]
+      }
+    },
+    "X_test": {
+      "equal": true,
+      "left": {
+        "sha256": "317ddbf30bf9bcfe89caa884e5b8453eb5d17749d1ebc548a4ad1625c8686d1a",
+        "dtype": "<u4",
+        "shape": [
+          240,
+          240
+        ]
+      },
+      "right": {
+        "sha256": "317ddbf30bf9bcfe89caa884e5b8453eb5d17749d1ebc548a4ad1625c8686d1a",
+        "dtype": "<u4",
+        "shape": [
+          240,
+          240
+        ]
+      }
+    },
+    "train_continuous": {
+      "equal": true,
+      "left": {
+        "sha256": "208c0335a7eeca8eb109422ca558532da30bbb1ac6beebbe7b24f199195a3bdd",
+        "dtype": "<f8",
+        "shape": [
+          150,
+          60
+        ]
+      },
+      "right": {
+        "sha256": "208c0335a7eeca8eb109422ca558532da30bbb1ac6beebbe7b24f199195a3bdd",
+        "dtype": "<f8",
+        "shape": [
+          150,
+          60
+        ]
+      }
+    },
+    "validation_continuous": {
+      "equal": true,
+      "left": {
+        "sha256": "9b12bec4f5264d8ecba4c54b1153705b9ad36dd5cff5b269027d3e9c356846fe",
+        "dtype": "<f8",
+        "shape": [
+          240,
+          60
+        ]
+      },
+      "right": {
+        "sha256": "9b12bec4f5264d8ecba4c54b1153705b9ad36dd5cff5b269027d3e9c356846fe",
+        "dtype": "<f8",
+        "shape": [
+          240,
+          60
+        ]
+      }
+    },
+    "test_continuous": {
+      "equal": true,
+      "left": {
+        "sha256": "90d76ad5b502aa2de825be6203d4327e637ac121b524be69f819529c0ec3d7a4",
+        "dtype": "<f8",
+        "shape": [
+          240,
+          60
+        ]
+      },
+      "right": {
+        "sha256": "90d76ad5b502aa2de825be6203d4327e637ac121b524be69f819529c0ec3d7a4",
+        "dtype": "<f8",
+        "shape": [
+          240,
+          60
+        ]
+      }
+    },
+    "y_train": {
+      "equal": true,
+      "left": {
+        "sha256": "3a1f2d0b17bf87cf954574e4f00ea49f298f030829d06c9fa702194d83f9f706",
+        "dtype": "<u4",
+        "shape": [
+          150
+        ]
+      },
+      "right": {
+        "sha256": "3a1f2d0b17bf87cf954574e4f00ea49f298f030829d06c9fa702194d83f9f706",
+        "dtype": "<u4",
+        "shape": [
+          150
+        ]
+      }
+    },
+    "Y_train": {
+      "equal": true,
+      "left": {
+        "sha256": "21f62406367cad11d387a8e4204884746590c737f74144efa70beb7bdb23ee28",
+        "dtype": "<u4",
+        "shape": [
+          150,
+          3
+        ]
+      },
+      "right": {
+        "sha256": "21f62406367cad11d387a8e4204884746590c737f74144efa70beb7bdb23ee28",
+        "dtype": "<u4",
+        "shape": [
+          150,
+          3
+        ]
+      }
+    },
+    "Y_validation": {
+      "equal": true,
+      "left": {
+        "sha256": "17ac5cada0c16c3de31b5e5bf96117e63ed11f9c856eb97f459aebca2faf940d",
+        "dtype": "<u4",
+        "shape": [
+          240,
+          3
+        ]
+      },
+      "right": {
+        "sha256": "17ac5cada0c16c3de31b5e5bf96117e63ed11f9c856eb97f459aebca2faf940d",
+        "dtype": "<u4",
+        "shape": [
+          240,
+          3
+        ]
+      }
+    },
+    "Y_test": {
+      "equal": true,
+      "left": {
+        "sha256": "17ac5cada0c16c3de31b5e5bf96117e63ed11f9c856eb97f459aebca2faf940d",
+        "dtype": "<u4",
+        "shape": [
+          240,
+          3
+        ]
+      },
+      "right": {
+        "sha256": "17ac5cada0c16c3de31b5e5bf96117e63ed11f9c856eb97f459aebca2faf940d",
+        "dtype": "<u4",
+        "shape": [
+          240,
+          3
+        ]
+      }
+    },
+    "encoder_mean": {
+      "equal": true,
+      "left": {
+        "sha256": "a0e3cb56616a13838953e753667ad0aa3598b4646eb6e5b39bdb0f36e1fbead1",
+        "dtype": "<f8",
+        "shape": [
+          60
+        ]
+      },
+      "right": {
+        "sha256": "a0e3cb56616a13838953e753667ad0aa3598b4646eb6e5b39bdb0f36e1fbead1",
+        "dtype": "<f8",
+        "shape": [
+          60
+        ]
+      }
+    },
+    "encoder_std": {
+      "equal": true,
+      "left": {
+        "sha256": "50fa149b29bea8aee573b8b349cf7c133e21eb5051467f842903f8038fb24d4c",
+        "dtype": "<f8",
+        "shape": [
+          60
+        ]
+      },
+      "right": {
+        "sha256": "50fa149b29bea8aee573b8b349cf7c133e21eb5051467f842903f8038fb24d4c",
+        "dtype": "<f8",
+        "shape": [
+          60
+        ]
+      }
+    }
+  },
+  "seeds": {
+    "4001": {
+      "raw_arrays": {
+        "validation_prediction": {
+          "equal": true,
+          "left": {
+            "sha256": "6b385a4f18c091524bf3ccea7c27c8dafaf82d368f1c4ce7de26477ca35db05c",
+            "dtype": "<u4",
+            "shape": [
+              240
+            ]
+          },
+          "right": {
+            "sha256": "6b385a4f18c091524bf3ccea7c27c8dafaf82d368f1c4ce7de26477ca35db05c",
+            "dtype": "<u4",
+            "shape": [
+              240
+            ]
+          }
+        },
+        "validation_class_sums": {
+          "equal": true,
+          "left": {
+            "sha256": "75b8d1bbaaa02c2b6b791e17a034562daa86f7ab780b36df19697f484bab9051",
+            "dtype": "<i4",
+            "shape": [
+              240,
+              3
+            ]
+          },
+          "right": {
+            "sha256": "75b8d1bbaaa02c2b6b791e17a034562daa86f7ab780b36df19697f484bab9051",
+            "dtype": "<i4",
+            "shape": [
+              240,
+              3
+            ]
+          }
+        },
+        "test_prediction": {
+          "equal": true,
+          "left": {
+            "sha256": "8dae4326a6ea77cbce3779ec2a7c59298ce1961ff032aa15db54326d73ddaf54",
+            "dtype": "<u4",
+            "shape": [
+              240
+            ]
+          },
+          "right": {
+            "sha256": "8dae4326a6ea77cbce3779ec2a7c59298ce1961ff032aa15db54326d73ddaf54",
+            "dtype": "<u4",
+            "shape": [
+              240
+            ]
+          }
+        },
+        "test_class_sums": {
+          "equal": true,
+          "left": {
+            "sha256": "f216682b0d0e02343c0ecad49eca0de2cf6684c8c18c3f67260c8712d52aab21",
+            "dtype": "<i4",
+            "shape": [
+              240,
+              3
+            ]
+          },
+          "right": {
+            "sha256": "f216682b0d0e02343c0ecad49eca0de2cf6684c8c18c3f67260c8712d52aab21",
+            "dtype": "<i4",
+            "shape": [
+              240,
+              3
+            ]
+          }
+        }
+      },
+      "raw_arrays_equal": true,
+      "scientific_seed_result_equal": true
+    },
+    "4002": {
+      "raw_arrays": {
+        "validation_prediction": {
+          "equal": true,
+          "left": {
+            "sha256": "1cb5a5fcdd4edaaf339b54dcfd1f8f08df436eb25d6cc0c30c5c70d3866b15dd",
+            "dtype": "<u4",
+            "shape": [
+              240
+            ]
+          },
+          "right": {
+            "sha256": "1cb5a5fcdd4edaaf339b54dcfd1f8f08df436eb25d6cc0c30c5c70d3866b15dd",
+            "dtype": "<u4",
+            "shape": [
+              240
+            ]
+          }
+        },
+        "validation_class_sums": {
+          "equal": true,
+          "left": {
+            "sha256": "96a62562e6f234ad8f4850ccc1ff0176ab1464d207bfea472b0f4465b764a59c",
+            "dtype": "<i4",
+            "shape": [
+              240,
+              3
+            ]
+          },
+          "right": {
+            "sha256": "96a62562e6f234ad8f4850ccc1ff0176ab1464d207bfea472b0f4465b764a59c",
+            "dtype": "<i4",
+            "shape": [
+              240,
+              3
+            ]
+          }
+        },
+        "test_prediction": {
+          "equal": true,
+          "left": {
+            "sha256": "064011877383538150271bf787b668ebddd0326f15a09429c66c4d18a56c4c52",
+            "dtype": "<u4",
+            "shape": [
+              240
+            ]
+          },
+          "right": {
+            "sha256": "064011877383538150271bf787b668ebddd0326f15a09429c66c4d18a56c4c52",
+            "dtype": "<u4",
+            "shape": [
+              240
+            ]
+          }
+        },
+        "test_class_sums": {
+          "equal": true,
+          "left": {
+            "sha256": "6b0ad59732b589c6d3da5895494dcfb97b58a4fdeae8dfc8010794aceef0f43c",
+            "dtype": "<i4",
+            "shape": [
+              240,
+              3
+            ]
+          },
+          "right": {
+            "sha256": "6b0ad59732b589c6d3da5895494dcfb97b58a4fdeae8dfc8010794aceef0f43c",
+            "dtype": "<i4",
+            "shape": [
+              240,
+              3
+            ]
+          }
+        }
+      },
+      "raw_arrays_equal": true,
+      "scientific_seed_result_equal": true
+    },
+    "4003": {
+      "raw_arrays": {
+        "validation_prediction": {
+          "equal": true,
+          "left": {
+            "sha256": "617cece0dc1f49e45660866a0c1c4f0ab56021d8857dcee1bcc13ae17265c85c",
+            "dtype": "<u4",
+            "shape": [
+              240
+            ]
+          },
+          "right": {
+            "sha256": "617cece0dc1f49e45660866a0c1c4f0ab56021d8857dcee1bcc13ae17265c85c",
+            "dtype": "<u4",
+            "shape": [
+              240
+            ]
+          }
+        },
+        "validation_class_sums": {
+          "equal": true,
+          "left": {
+            "sha256": "20378a1fdffcbc50e3aec424273476b127171134e8093cadab8ad2231ca98d99",
+            "dtype": "<i4",
+            "shape": [
+              240,
+              3
+            ]
+          },
+          "right": {
+            "sha256": "20378a1fdffcbc50e3aec424273476b127171134e8093cadab8ad2231ca98d99",
+            "dtype": "<i4",
+            "shape": [
+              240,
+              3
+            ]
+          }
+        },
+        "test_prediction": {
+          "equal": true,
+          "left": {
+            "sha256": "883bd3f3b97e37e60b08ab75f9f7206740dcbfd7f4ae51a859a088da6db7e818",
+            "dtype": "<u4",
+            "shape": [
+              240
+            ]
+          },
+          "right": {
+            "sha256": "883bd3f3b97e37e60b08ab75f9f7206740dcbfd7f4ae51a859a088da6db7e818",
+            "dtype": "<u4",
+            "shape": [
+              240
+            ]
+          }
+        },
+        "test_class_sums": {
+          "equal": true,
+          "left": {
+            "sha256": "70dd5d4a2fd2f7f239e92b9152b3d4dab7b1a5651800ab1ae4d7bfd256bf8faf",
+            "dtype": "<i4",
+            "shape": [
+              240,
+              3
+            ]
+          },
+          "right": {
+            "sha256": "70dd5d4a2fd2f7f239e92b9152b3d4dab7b1a5651800ab1ae4d7bfd256bf8faf",
+            "dtype": "<i4",
+            "shape": [
+              240,
+              3
+            ]
+          }
+        }
+      },
+      "raw_arrays_equal": true,
+      "scientific_seed_result_equal": true
+    },
+    "4004": {
+      "raw_arrays": {
+        "validation_prediction": {
+          "equal": true,
+          "left": {
+            "sha256": "ef89e106512e107de726575d11be32ad37edf80b300f317e7d2f6af0c4b75714",
+            "dtype": "<u4",
+            "shape": [
+              240
+            ]
+          },
+          "right": {
+            "sha256": "ef89e106512e107de726575d11be32ad37edf80b300f317e7d2f6af0c4b75714",
+            "dtype": "<u4",
+            "shape": [
+              240
+            ]
+          }
+        },
+        "validation_class_sums": {
+          "equal": true,
+          "left": {
+            "sha256": "1bcc5a59a4123d9571a440b07284144c963ea60075575d001ee0d2b6481559e3",
+            "dtype": "<i4",
+            "shape": [
+              240,
+              3
+            ]
+          },
+          "right": {
+            "sha256": "1bcc5a59a4123d9571a440b07284144c963ea60075575d001ee0d2b6481559e3",
+            "dtype": "<i4",
+            "shape": [
+              240,
+              3
+            ]
+          }
+        },
+        "test_prediction": {
+          "equal": true,
+          "left": {
+            "sha256": "203a4b7a1035a6d321d6dd1bcdf95976087a8bb0ae65ecf7b06850485eee1774",
+            "dtype": "<u4",
+            "shape": [
+              240
+            ]
+          },
+          "right": {
+            "sha256": "203a4b7a1035a6d321d6dd1bcdf95976087a8bb0ae65ecf7b06850485eee1774",
+            "dtype": "<u4",
+            "shape": [
+              240
+            ]
+          }
+        },
+        "test_class_sums": {
+          "equal": true,
+          "left": {
+            "sha256": "09b6c0bb989706446c3d164504aa2de84b4511f6340b2f582fab4ce948ad6ff2",
+            "dtype": "<i4",
+            "shape": [
+              240,
+              3
+            ]
+          },
+          "right": {
+            "sha256": "09b6c0bb989706446c3d164504aa2de84b4511f6340b2f582fab4ce948ad6ff2",
+            "dtype": "<i4",
+            "shape": [
+              240,
+              3
+            ]
+          }
+        }
+      },
+      "raw_arrays_equal": true,
+      "scientific_seed_result_equal": true
+    },
+    "4005": {
+      "raw_arrays": {
+        "validation_prediction": {
+          "equal": true,
+          "left": {
+            "sha256": "2bc603ac2025a8a132c40cb455179af55365a171fde42f63ad7949bd31c208c9",
+            "dtype": "<u4",
+            "shape": [
+              240
+            ]
+          },
+          "right": {
+            "sha256": "2bc603ac2025a8a132c40cb455179af55365a171fde42f63ad7949bd31c208c9",
+            "dtype": "<u4",
+            "shape": [
+              240
+            ]
+          }
+        },
+        "validation_class_sums": {
+          "equal": true,
+          "left": {
+            "sha256": "254ca6447616c6b9f7a1082008bd327c8ee7e2fe41619a9d96ebb3c8ba81d79d",
+            "dtype": "<i4",
+            "shape": [
+              240,
+              3
+            ]
+          },
+          "right": {
+            "sha256": "254ca6447616c6b9f7a1082008bd327c8ee7e2fe41619a9d96ebb3c8ba81d79d",
+            "dtype": "<i4",
+            "shape": [
+              240,
+              3
+            ]
+          }
+        },
+        "test_prediction": {
+          "equal": true,
+          "left": {
+            "sha256": "2bda69ae589870691c73d4ea32ac21b12e5205defa75e3ed2a77d8324d7b7c82",
+            "dtype": "<u4",
+            "shape": [
+              240
+            ]
+          },
+          "right": {
+            "sha256": "2bda69ae589870691c73d4ea32ac21b12e5205defa75e3ed2a77d8324d7b7c82",
+            "dtype": "<u4",
+            "shape": [
+              240
+            ]
+          }
+        },
+        "test_class_sums": {
+          "equal": true,
+          "left": {
+            "sha256": "2721caa7b6d0248a29766b6c3741653ee9a18257a17e37c970f393a1b9f78040",
+            "dtype": "<i4",
+            "shape": [
+              240,
+              3
+            ]
+          },
+          "right": {
+            "sha256": "2721caa7b6d0248a29766b6c3741653ee9a18257a17e37c970f393a1b9f78040",
+            "dtype": "<i4",
+            "shape": [
+              240,
+              3
+            ]
+          }
+        }
+      },
+      "raw_arrays_equal": true,
+      "scientific_seed_result_equal": true
+    }
+  },
+  "recorded_hashes_match": {
+    "X_train": true,
+    "X_validation": true,
+    "X_test": true,
+    "train_continuous": true,
+    "validation_continuous": true,
+    "test_continuous": true,
+    "y_train": true,
+    "Y_train": true,
+    "Y_validation": true,
+    "Y_test": true,
+    "encoder_mean": true,
+    "encoder_std": true
+  },
+  "counterfactual_metadata_equal": true,
+  "summary_metrics_missing": [],
+  "summary_metrics_different": [],
+  "summary_json_equal": true,
+  "summary_csv_equal": true
+}

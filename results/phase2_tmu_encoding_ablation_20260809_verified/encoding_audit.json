@@ -1,0 +1,337 @@
+{
+  "experiment": "encoding-only",
+  "baseline_entrypoint": "run_tmu_class_sum_multiseed.py -> class_sum_rtm_nilm.experiment.main",
+  "data_entrypoint": "class_sum_rtm_nilm.data.create_prepared_data",
+  "encoder_entrypoint": "class_sum_rtm_nilm.data.transform_encoder",
+  "baseline_output": "D:\\projects\\class_sum_rTM_NILM\\temp\\class_sum_tmu",
+  "ablation_output": "D:\\projects\\class_sum_rTM_NILM\\temp\\class_sum_tmu_encoding_ablation",
+  "encodings": {
+    "binary4_reference": {
+      "encoding": "binary4_reference",
+      "standardization": "z=(x-train_mean)/train_std; zero std replaced by 1",
+      "normal_cdf": "source Abramowitz-Stegun erf approximation",
+      "statistics_scope": "isolated train only",
+      "flatten_order": "time-major; all bits of time 0, then time 1, ... time 59",
+      "dtype": "uint32",
+      "bit_values": [
+        0,
+        1
+      ],
+      "n_time_features": 60,
+      "bits_per_time_feature": 4,
+      "feature_count": 240,
+      "quantization": "q16=round(CDF*15), Python half-to-even",
+      "quantization_boundaries": "(k+0.5)/15; exact ties follow half-to-even",
+      "representation": "four ordinary binary bits",
+      "bit_order": "MSB to LSB: bit 3,2,1,0"
+    },
+    "thermometer4_feature_matched": {
+      "encoding": "thermometer4_feature_matched",
+      "standardization": "z=(x-train_mean)/train_std; zero std replaced by 1",
+      "normal_cdf": "source Abramowitz-Stegun erf approximation",
+      "statistics_scope": "isolated train only",
+      "flatten_order": "time-major; all bits of time 0, then time 1, ... time 59",
+      "dtype": "uint32",
+      "bit_values": [
+        0,
+        1
+      ],
+      "n_time_features": 60,
+      "bits_per_time_feature": 4,
+      "feature_count": 240,
+      "quantization": "q5=min(floor(CDF*5),4)",
+      "quantization_boundaries": [
+        0.2,
+        0.4,
+        0.6,
+        0.8
+      ],
+      "representation": "[q5>=1, q5>=2, q5>=3, q5>=4]",
+      "bit_order": "low threshold to high threshold"
+    },
+    "thermometer15_level_matched": {
+      "encoding": "thermometer15_level_matched",
+      "standardization": "z=(x-train_mean)/train_std; zero std replaced by 1",
+      "normal_cdf": "source Abramowitz-Stegun erf approximation",
+      "statistics_scope": "isolated train only",
+      "flatten_order": "time-major; all bits of time 0, then time 1, ... time 59",
+      "dtype": "uint32",
+      "bit_values": [
+        0,
+        1
+      ],
+      "n_time_features": 60,
+      "bits_per_time_feature": 15,
+      "feature_count": 900,
+      "quantization": "q16=round(CDF*15), Python half-to-even",
+      "quantization_boundaries": "same q16 as binary4_reference",
+      "representation": "[q16>=1, q16>=2, ..., q16>=15]",
+      "bit_order": "low threshold to high threshold"
+    }
+  },
+  "shared_data_hashes": {
+    "common_arrays": {
+      "encoder_mean": {
+        "sha256": "a0e3cb56616a13838953e753667ad0aa3598b4646eb6e5b39bdb0f36e1fbead1",
+        "dtype": "<f8",
+        "shape": [
+          60
+        ]
+      },
+      "encoder_std": {
+        "sha256": "50fa149b29bea8aee573b8b349cf7c133e21eb5051467f842903f8038fb24d4c",
+        "dtype": "<f8",
+        "shape": [
+          60
+        ]
+      },
+      "encoder_n_bit": {
+        "sha256": "d10479e4560803aaaba606082599915bbc1412becaffc39c2fcc79f5e3c021ed",
+        "dtype": "<i8",
+        "shape": []
+      },
+      "class_names": {
+        "sha256": "fdab866773173e3478af14ae57af2adb4553a2aa7313c37c97684f20c839e18d",
+        "dtype": "<U10",
+        "shape": [
+          3
+        ]
+      },
+      "train_raw_windows": {
+        "sha256": "7509904fe578db117f7c31f341d3d567514dcb76ad9a87111d64513053b1f7d7",
+        "dtype": "<f8",
+        "shape": [
+          150,
+          300
+        ]
+      },
+      "train_continuous": {
+        "sha256": "208c0335a7eeca8eb109422ca558532da30bbb1ac6beebbe7b24f199195a3bdd",
+        "dtype": "<f8",
+        "shape": [
+          150,
+          60
+        ]
+      },
+      "Y_train": {
+        "sha256": "21f62406367cad11d387a8e4204884746590c737f74144efa70beb7bdb23ee28",
+        "dtype": "<u4",
+        "shape": [
+          150,
+          3
+        ]
+      },
+      "class_ids_train": {
+        "sha256": "3a1f2d0b17bf87cf954574e4f00ea49f298f030829d06c9fa702194d83f9f706",
+        "dtype": "<u4",
+        "shape": [
+          150
+        ]
+      },
+      "validation_raw_windows": {
+        "sha256": "9d401cef2c2f4538f3669c2a7c1db2e67aadbf306022ef2f600eb2f21d7bbdfd",
+        "dtype": "<f8",
+        "shape": [
+          240,
+          300
+        ]
+      },
+      "validation_continuous": {
+        "sha256": "9b12bec4f5264d8ecba4c54b1153705b9ad36dd5cff5b269027d3e9c356846fe",
+        "dtype": "<f8",
+        "shape": [
+          240,
+          60
+        ]
+      },
+      "Y_validation": {
+        "sha256": "17ac5cada0c16c3de31b5e5bf96117e63ed11f9c856eb97f459aebca2faf940d",
+        "dtype": "<u4",
+        "shape": [
+          240,
+          3
+        ]
+      },
+      "class_ids_validation": {
+        "sha256": "cb16b7d4f8980e1923436ac7cf6278dcadfe2371bc7404f3c3213eefa1db11b6",
+        "dtype": "<u4",
+        "shape": [
+          240
+        ]
+      },
+      "test_raw_windows": {
+        "sha256": "460756b2de24424a4527358ce060d8b816fd381a4bb850de9dd04f9ba3a50fd1",
+        "dtype": "<f8",
+        "shape": [
+          240,
+          300
+        ]
+      },
+      "test_continuous": {
+        "sha256": "90d76ad5b502aa2de825be6203d4327e637ac121b524be69f819529c0ec3d7a4",
+        "dtype": "<f8",
+        "shape": [
+          240,
+          60
+        ]
+      },
+      "Y_test": {
+        "sha256": "17ac5cada0c16c3de31b5e5bf96117e63ed11f9c856eb97f459aebca2faf940d",
+        "dtype": "<u4",
+        "shape": [
+          240,
+          3
+        ]
+      },
+      "class_ids_test": {
+        "sha256": "cb16b7d4f8980e1923436ac7cf6278dcadfe2371bc7404f3c3213eefa1db11b6",
+        "dtype": "<u4",
+        "shape": [
+          240
+        ]
+      },
+      "y_train": {
+        "sha256": "3a1f2d0b17bf87cf954574e4f00ea49f298f030829d06c9fa702194d83f9f706",
+        "dtype": "<u4",
+        "shape": [
+          150
+        ]
+      }
+    },
+    "counterfactual_metadata_sha256": "c6a6b3a2cace9c5b8ee48b39a524ddc786a09859b1941831e9e9a8ab4be6d796",
+    "group_ids_sha256": {
+      "train": "e6f29ed5bce2fafbf11314d4292484d4eb0b9256603fd9c3b49184944a19b7f7",
+      "validation": "c1744613616eded4ca23d5545a489ea3d7241925f8cef026a63daef41228150e",
+      "test": "b3ead6dcf701b526e8d96e10f592a2cf6d756355dc297b2622aa0253e27c0fd1"
+    },
+    "active_sets_sha256": {
+      "train": "89a83530c01f00537cd1bbefda6669cd18a48a8651a30103d07be55182249e6f",
+      "validation": "98132c116466ac0d26b1b31c4c0cef2ea33bc773fb8afb7e00a6dd4fc590e350",
+      "test": "98132c116466ac0d26b1b31c4c0cef2ea33bc773fb8afb7e00a6dd4fc590e350"
+    },
+    "files": {
+      "shared_continuous_dataset.npz": "4d3ba606a575f3989da4f1ab943f363bfe557202fb17141299c7cd0e133f0da9",
+      "shared_continuous_metadata.json": "7968b287bca0eee2a2bb15613c212600baba985d655d674ce8fd005e51588e82"
+    },
+    "encoded_arrays": {
+      "binary4_reference": {
+        "X_train": {
+          "sha256": "1acf9ae501ec34961b00c524aaa8780e5523ca1876d20b477b1d00f424783a34",
+          "dtype": "<u4",
+          "shape": [
+            150,
+            240
+          ]
+        },
+        "X_validation": {
+          "sha256": "b19e69c81dec50ffcf9c69d65a4e3594bba98ef9fc224a7fe4b966f2c0d523d1",
+          "dtype": "<u4",
+          "shape": [
+            240,
+            240
+          ]
+        },
+        "X_test": {
+          "sha256": "317ddbf30bf9bcfe89caa884e5b8453eb5d17749d1ebc548a4ad1625c8686d1a",
+          "dtype": "<u4",
+          "shape": [
+            240,
+            240
+          ]
+        }
+      },
+      "thermometer4_feature_matched": {
+        "X_train": {
+          "sha256": "72168b197456147e24e027720c6ba102d6f5be2cdd053be4b2d3644e3182c9f6",
+          "dtype": "<u4",
+          "shape": [
+            150,
+            240
+          ]
+        },
+        "X_validation": {
+          "sha256": "79d66027817ed3d917a53c9de0b461c54ee2a24aa6d858705a68c0b0b397dc98",
+          "dtype": "<u4",
+          "shape": [
+            240,
+            240
+          ]
+        },
+        "X_test": {
+          "sha256": "951ce337c805052d62acd0575b46b1084271f94a723834c9dd365d2571073b1c",
+          "dtype": "<u4",
+          "shape": [
+            240,
+            240
+          ]
+        }
+      },
+      "thermometer15_level_matched": {
+        "X_train": {
+          "sha256": "f712ead4b8067c72170efbd4b2b30e23f0a92c2dad7d335f1ac64d4f5b5c2e5a",
+          "dtype": "<u4",
+          "shape": [
+            150,
+            900
+          ]
+        },
+        "X_validation": {
+          "sha256": "e9a45fe6335a7f25a59cf23729f77116abf4a72471452b5c2abd66638d30132c",
+          "dtype": "<u4",
+          "shape": [
+            240,
+            900
+          ]
+        },
+        "X_test": {
+          "sha256": "499727b2b7acb17227b46c99e616ba7d53aa12e57fbe14626bd970cf19dafe9b",
+          "dtype": "<u4",
+          "shape": [
+            240,
+            900
+          ]
+        }
+      }
+    }
+  },
+  "model": {
+    "T": 20,
+    "epochs": 10,
+    "feature_negation": true,
+    "model_seeds": [
+      4001,
+      4002,
+      4003,
+      4004,
+      4005
+    ],
+    "number_of_clauses": 100,
+    "platform": "CPU",
+    "s": 6.0,
+    "weighted_clauses": false,
+    "class": "tmu.models.classification.vanilla_classifier.TMClassifier",
+    "number_of_clauses_semantics": "per class",
+    "classes": 3
+  },
+  "environment": {
+    "python": "3.11.15",
+    "numpy": "1.26.4",
+    "tmu": "0.8.3"
+  },
+  "baseline_seed_protocol": "same process; seeds 4001..4005 complete sequentially",
+  "worker_protocol": "one independent Python process per encoding; five seeds sequential inside worker",
+  "inference": {
+    "clip_class_sum": false,
+    "return_class_sums": true
+  },
+  "baseline_parity_passed": true,
+  "rng_reproducibility_passed": true,
+  "shared_snapshot_unchanged_after_workers": true,
+  "interpretation_rules": {
+    "isolated_argmax_min_per_seed": 0.9,
+    "paired_positive_seeds_required": 4,
+    "triple_nonzero_seeds_required": 4,
+    "fridge_or_microwave_required": true,
+    "minimum_improved_routes": 2
+  }
+}

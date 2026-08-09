@@ -1,0 +1,45 @@
+{
+  "encoding": "binary4_reference",
+  "standardization": "z=(x-train_mean)/train_std; zero std replaced by 1",
+  "normal_cdf": "source Abramowitz-Stegun erf approximation",
+  "statistics_scope": "isolated train only",
+  "flatten_order": "time-major; all bits of time 0, then time 1, ... time 59",
+  "dtype": "uint32",
+  "bit_values": [
+    0,
+    1
+  ],
+  "n_time_features": 60,
+  "bits_per_time_feature": 4,
+  "feature_count": 240,
+  "quantization": "q16=round(CDF*15), Python half-to-even",
+  "quantization_boundaries": "(k+0.5)/15; exact ties follow half-to-even",
+  "representation": "four ordinary binary bits",
+  "bit_order": "MSB to LSB: bit 3,2,1,0",
+  "array_hashes": {
+    "X_train": {
+      "sha256": "1acf9ae501ec34961b00c524aaa8780e5523ca1876d20b477b1d00f424783a34",
+      "dtype": "<u4",
+      "shape": [
+        150,
+        240
+      ]
+    },
+    "X_validation": {
+      "sha256": "b19e69c81dec50ffcf9c69d65a4e3594bba98ef9fc224a7fe4b966f2c0d523d1",
+      "dtype": "<u4",
+      "shape": [
+        240,
+        240
+      ]
+    },
+    "X_test": {
+      "sha256": "317ddbf30bf9bcfe89caa884e5b8453eb5d17749d1ebc548a4ad1625c8686d1a",
+      "dtype": "<u4",
+      "shape": [
+        240,
+        240
+      ]
+    }
+  }
+}

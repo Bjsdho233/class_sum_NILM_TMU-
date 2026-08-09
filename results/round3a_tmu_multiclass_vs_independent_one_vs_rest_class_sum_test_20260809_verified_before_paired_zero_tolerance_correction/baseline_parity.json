@@ -1,0 +1,527 @@
+{
+  "experiment_id": "round3a_tmu_multiclass_vs_independent_one_vs_rest_class_sum_test",
+  "experiment_name": "Round 3A — TMU multiclass versus independent one-vs-rest class-sum test",
+  "conditions": {
+    "binary4": {
+      "display_name": "Ordinary binary 4-bit encoding with one three-class multiclass TM, 100 clauses per class",
+      "live_path": "D:\\projects\\class_sum_rTM_NILM\\temp\\class_sum_tmu_encoding_ablation\\binary4_reference",
+      "frozen_path": "D:\\projects\\class_sum_rTM_NILM\\results\\phase2_tmu_encoding_ablation_20260809_verified\\binary4_reference",
+      "all_condition_files_equal": true,
+      "file_count": 65,
+      "seed_arrays": {
+        "4001": {
+          "arrays": {
+            "validation_prediction": {
+              "equal": true,
+              "record": {
+                "sha256": "6b385a4f18c091524bf3ccea7c27c8dafaf82d368f1c4ce7de26477ca35db05c",
+                "dtype": "<u4",
+                "shape": [
+                  240
+                ]
+              }
+            },
+            "validation_class_sums": {
+              "equal": true,
+              "record": {
+                "sha256": "75b8d1bbaaa02c2b6b791e17a034562daa86f7ab780b36df19697f484bab9051",
+                "dtype": "<i4",
+                "shape": [
+                  240,
+                  3
+                ]
+              }
+            },
+            "test_prediction": {
+              "equal": true,
+              "record": {
+                "sha256": "8dae4326a6ea77cbce3779ec2a7c59298ce1961ff032aa15db54326d73ddaf54",
+                "dtype": "<u4",
+                "shape": [
+                  240
+                ]
+              }
+            },
+            "test_class_sums": {
+              "equal": true,
+              "record": {
+                "sha256": "f216682b0d0e02343c0ecad49eca0de2cf6684c8c18c3f67260c8712d52aab21",
+                "dtype": "<i4",
+                "shape": [
+                  240,
+                  3
+                ]
+              }
+            }
+          },
+          "native_argmax_equal": true,
+          "counterfactual_metrics_file_equal": true,
+          "seed_result_equal": true
+        },
+        "4002": {
+          "arrays": {
+            "validation_prediction": {
+              "equal": true,
+              "record": {
+                "sha256": "1cb5a5fcdd4edaaf339b54dcfd1f8f08df436eb25d6cc0c30c5c70d3866b15dd",
+                "dtype": "<u4",
+                "shape": [
+                  240
+                ]
+              }
+            },
+            "validation_class_sums": {
+              "equal": true,
+              "record": {
+                "sha256": "96a62562e6f234ad8f4850ccc1ff0176ab1464d207bfea472b0f4465b764a59c",
+                "dtype": "<i4",
+                "shape": [
+                  240,
+                  3
+                ]
+              }
+            },
+            "test_prediction": {
+              "equal": true,
+              "record": {
+                "sha256": "064011877383538150271bf787b668ebddd0326f15a09429c66c4d18a56c4c52",
+                "dtype": "<u4",
+                "shape": [
+                  240
+                ]
+              }
+            },
+            "test_class_sums": {
+              "equal": true,
+              "record": {
+                "sha256": "6b0ad59732b589c6d3da5895494dcfb97b58a4fdeae8dfc8010794aceef0f43c",
+                "dtype": "<i4",
+                "shape": [
+                  240,
+                  3
+                ]
+              }
+            }
+          },
+          "native_argmax_equal": true,
+          "counterfactual_metrics_file_equal": true,
+          "seed_result_equal": true
+        },
+        "4003": {
+          "arrays": {
+            "validation_prediction": {
+              "equal": true,
+              "record": {
+                "sha256": "617cece0dc1f49e45660866a0c1c4f0ab56021d8857dcee1bcc13ae17265c85c",
+                "dtype": "<u4",
+                "shape": [
+                  240
+                ]
+              }
+            },
+            "validation_class_sums": {
+              "equal": true,
+              "record": {
+                "sha256": "20378a1fdffcbc50e3aec424273476b127171134e8093cadab8ad2231ca98d99",
+                "dtype": "<i4",
+                "shape": [
+                  240,
+                  3
+                ]
+              }
+            },
+            "test_prediction": {
+              "equal": true,
+              "record": {
+                "sha256": "883bd3f3b97e37e60b08ab75f9f7206740dcbfd7f4ae51a859a088da6db7e818",
+                "dtype": "<u4",
+                "shape": [
+                  240
+                ]
+              }
+            },
+            "test_class_sums": {
+              "equal": true,
+              "record": {
+                "sha256": "70dd5d4a2fd2f7f239e92b9152b3d4dab7b1a5651800ab1ae4d7bfd256bf8faf",
+                "dtype": "<i4",
+                "shape": [
+                  240,
+                  3
+                ]
+              }
+            }
+          },
+          "native_argmax_equal": true,
+          "counterfactual_metrics_file_equal": true,
+          "seed_result_equal": true
+        },
+        "4004": {
+          "arrays": {
+            "validation_prediction": {
+              "equal": true,
+              "record": {
+                "sha256": "ef89e106512e107de726575d11be32ad37edf80b300f317e7d2f6af0c4b75714",
+                "dtype": "<u4",
+                "shape": [
+                  240
+                ]
+              }
+            },
+            "validation_class_sums": {
+              "equal": true,
+              "record": {
+                "sha256": "1bcc5a59a4123d9571a440b07284144c963ea60075575d001ee0d2b6481559e3",
+                "dtype": "<i4",
+                "shape": [
+                  240,
+                  3
+                ]
+              }
+            },
+            "test_prediction": {
+              "equal": true,
+              "record": {
+                "sha256": "203a4b7a1035a6d321d6dd1bcdf95976087a8bb0ae65ecf7b06850485eee1774",
+                "dtype": "<u4",
+                "shape": [
+                  240
+                ]
+              }
+            },
+            "test_class_sums": {
+              "equal": true,
+              "record": {
+                "sha256": "09b6c0bb989706446c3d164504aa2de84b4511f6340b2f582fab4ce948ad6ff2",
+                "dtype": "<i4",
+                "shape": [
+                  240,
+                  3
+                ]
+              }
+            }
+          },
+          "native_argmax_equal": true,
+          "counterfactual_metrics_file_equal": true,
+          "seed_result_equal": true
+        },
+        "4005": {
+          "arrays": {
+            "validation_prediction": {
+              "equal": true,
+              "record": {
+                "sha256": "2bc603ac2025a8a132c40cb455179af55365a171fde42f63ad7949bd31c208c9",
+                "dtype": "<u4",
+                "shape": [
+                  240
+                ]
+              }
+            },
+            "validation_class_sums": {
+              "equal": true,
+              "record": {
+                "sha256": "254ca6447616c6b9f7a1082008bd327c8ee7e2fe41619a9d96ebb3c8ba81d79d",
+                "dtype": "<i4",
+                "shape": [
+                  240,
+                  3
+                ]
+              }
+            },
+            "test_prediction": {
+              "equal": true,
+              "record": {
+                "sha256": "2bda69ae589870691c73d4ea32ac21b12e5205defa75e3ed2a77d8324d7b7c82",
+                "dtype": "<u4",
+                "shape": [
+                  240
+                ]
+              }
+            },
+            "test_class_sums": {
+              "equal": true,
+              "record": {
+                "sha256": "2721caa7b6d0248a29766b6c3741653ee9a18257a17e37c970f393a1b9f78040",
+                "dtype": "<i4",
+                "shape": [
+                  240,
+                  3
+                ]
+              }
+            }
+          },
+          "native_argmax_equal": true,
+          "counterfactual_metrics_file_equal": true,
+          "seed_result_equal": true
+        }
+      },
+      "summary_json_equal": true,
+      "summary_csv_equal": true
+    },
+    "thermometer4": {
+      "display_name": "Thermometer 4-bit feature-matched encoding with one three-class multiclass TM, 100 clauses per class",
+      "live_path": "D:\\projects\\class_sum_rTM_NILM\\temp\\class_sum_tmu_encoding_ablation\\thermometer4_feature_matched",
+      "frozen_path": "D:\\projects\\class_sum_rTM_NILM\\results\\phase2_tmu_encoding_ablation_20260809_verified\\thermometer4_feature_matched",
+      "all_condition_files_equal": true,
+      "file_count": 65,
+      "seed_arrays": {
+        "4001": {
+          "arrays": {
+            "validation_prediction": {
+              "equal": true,
+              "record": {
+                "sha256": "231e11d5767bbbabc50d06f6cb190e18d70bb7b24d6b3385b57b4ab3e557bac7",
+                "dtype": "<u4",
+                "shape": [
+                  240
+                ]
+              }
+            },
+            "validation_class_sums": {
+              "equal": true,
+              "record": {
+                "sha256": "81e54e6f07d25a5d9aa4da7f12d2f114796f4e14db573610f817863e0660bee1",
+                "dtype": "<i4",
+                "shape": [
+                  240,
+                  3
+                ]
+              }
+            },
+            "test_prediction": {
+              "equal": true,
+              "record": {
+                "sha256": "e01249eb847c3d22a91458837b21eb37f2a977f8e101fc4ff83cd1aa5cde8132",
+                "dtype": "<u4",
+                "shape": [
+                  240
+                ]
+              }
+            },
+            "test_class_sums": {
+              "equal": true,
+              "record": {
+                "sha256": "4805e63b4151d2698657d530afd0a7eb0d27fd4cf4e1a165ae023ff67a1de14e",
+                "dtype": "<i4",
+                "shape": [
+                  240,
+                  3
+                ]
+              }
+            }
+          },
+          "native_argmax_equal": true,
+          "counterfactual_metrics_file_equal": true,
+          "seed_result_equal": true
+        },
+        "4002": {
+          "arrays": {
+            "validation_prediction": {
+              "equal": true,
+              "record": {
+                "sha256": "6acbedaaf27acb7ccb2063b02d43e242ac8a275fd7e7d7e2460e716759742f51",
+                "dtype": "<u4",
+                "shape": [
+                  240
+                ]
+              }
+            },
+            "validation_class_sums": {
+              "equal": true,
+              "record": {
+                "sha256": "38fc2d1e5e69123ec3c391d0c31f88ea39f71b95de8aed70dd1f867eed04067f",
+                "dtype": "<i4",
+                "shape": [
+                  240,
+                  3
+                ]
+              }
+            },
+            "test_prediction": {
+              "equal": true,
+              "record": {
+                "sha256": "3dfa30361a126f7831d02e2d1785a0a3e19551615afcd9fdcc3ccbcae50eb333",
+                "dtype": "<u4",
+                "shape": [
+                  240
+                ]
+              }
+            },
+            "test_class_sums": {
+              "equal": true,
+              "record": {
+                "sha256": "ca81117043e303b77565972d3926dc60c28750bab7ff80f83f987ffbe3247e31",
+                "dtype": "<i4",
+                "shape": [
+                  240,
+                  3
+                ]
+              }
+            }
+          },
+          "native_argmax_equal": true,
+          "counterfactual_metrics_file_equal": true,
+          "seed_result_equal": true
+        },
+        "4003": {
+          "arrays": {
+            "validation_prediction": {
+              "equal": true,
+              "record": {
+                "sha256": "bbef83e333da7d4d24467c3bbeca721eefe9774a5f2044b74188dbda84192730",
+                "dtype": "<u4",
+                "shape": [
+                  240
+                ]
+              }
+            },
+            "validation_class_sums": {
+              "equal": true,
+              "record": {
+                "sha256": "308e2072afef6ecfe67fe50c88de8f9464a5853755f49234a9d932200c5a48f3",
+                "dtype": "<i4",
+                "shape": [
+                  240,
+                  3
+                ]
+              }
+            },
+            "test_prediction": {
+              "equal": true,
+              "record": {
+                "sha256": "3aae95e314bc1a28a84942a08daeb41af36c0f7ce23d36559b2c19b19fe94cc4",
+                "dtype": "<u4",
+                "shape": [
+                  240
+                ]
+              }
+            },
+            "test_class_sums": {
+              "equal": true,
+              "record": {
+                "sha256": "82c96a789c2025fc447df7dd209656a4c5a3c365761713292590322ca30f1a20",
+                "dtype": "<i4",
+                "shape": [
+                  240,
+                  3
+                ]
+              }
+            }
+          },
+          "native_argmax_equal": true,
+          "counterfactual_metrics_file_equal": true,
+          "seed_result_equal": true
+        },
+        "4004": {
+          "arrays": {
+            "validation_prediction": {
+              "equal": true,
+              "record": {
+                "sha256": "57d2c43d399d36b58b645c4399a8bfeaaedd311b937de163dcba374158264fc1",
+                "dtype": "<u4",
+                "shape": [
+                  240
+                ]
+              }
+            },
+            "validation_class_sums": {
+              "equal": true,
+              "record": {
+                "sha256": "0cb6cd3fdf2e17b02fffbbfd97c9b2ed039f633313e4c43b1e81b54e959e1be8",
+                "dtype": "<i4",
+                "shape": [
+                  240,
+                  3
+                ]
+              }
+            },
+            "test_prediction": {
+              "equal": true,
+              "record": {
+                "sha256": "91467a685f5bf016874bba93afc3fc194548ba569d48792fcf01c605856f70b0",
+                "dtype": "<u4",
+                "shape": [
+                  240
+                ]
+              }
+            },
+            "test_class_sums": {
+              "equal": true,
+              "record": {
+                "sha256": "fc7720c38609ff586eb2a2763b71555cd90e04ad20b0a534855ee5a18b464c6f",
+                "dtype": "<i4",
+                "shape": [
+                  240,
+                  3
+                ]
+              }
+            }
+          },
+          "native_argmax_equal": true,
+          "counterfactual_metrics_file_equal": true,
+          "seed_result_equal": true
+        },
+        "4005": {
+          "arrays": {
+            "validation_prediction": {
+              "equal": true,
+              "record": {
+                "sha256": "bbef83e333da7d4d24467c3bbeca721eefe9774a5f2044b74188dbda84192730",
+                "dtype": "<u4",
+                "shape": [
+                  240
+                ]
+              }
+            },
+            "validation_class_sums": {
+              "equal": true,
+              "record": {
+                "sha256": "2e62b3ba9e9b0fecdec1904c3b2f479b9de4de482746661343d67b0f29b107dc",
+                "dtype": "<i4",
+                "shape": [
+                  240,
+                  3
+                ]
+              }
+            },
+            "test_prediction": {
+              "equal": true,
+              "record": {
+                "sha256": "c35a97efa17539ce8cccf43e0f6ae0edec5b4adc48cf4386574dca8b13ae5f05",
+                "dtype": "<u4",
+                "shape": [
+                  240
+                ]
+              }
+            },
+            "test_class_sums": {
+              "equal": true,
+              "record": {
+                "sha256": "37d05ddf6cb8558989a397e77eeb6ccff15501c63c077fcf68cf2c2ccab8b234",
+                "dtype": "<i4",
+                "shape": [
+                  240,
+                  3
+                ]
+              }
+            }
+          },
+          "native_argmax_equal": true,
+          "counterfactual_metrics_file_equal": true,
+          "seed_result_equal": true
+        }
+      },
+      "summary_json_equal": true,
+      "summary_csv_equal": true
+    }
+  },
+  "binary4_equals_original_multiclass_baseline": {
+    "4001": true,
+    "4002": true,
+    "4003": true,
+    "4004": true,
+    "4005": true
+  },
+  "prior_encoding_ablation_gate_passed": true,
+  "passed": true
+}

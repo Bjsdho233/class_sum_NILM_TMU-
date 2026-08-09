@@ -1,0 +1,9 @@
+{
+  "command": "uv run python -B -m unittest discover -s tests -p test_*.py -v",
+  "tests_run": 23,
+  "failures": 0,
+  "errors": 0,
+  "status": "OK",
+  "runtime_seconds": 2.057,
+  "pycuda_warning": "expected; CPU fallback succeeded"
+}

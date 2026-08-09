@@ -1,0 +1,91 @@
+{
+  "S_present": {
+    "legacy": {
+      "selected_on": "validation only (overlap k=0/1/2/3 labels)",
+      "clauses_training_scope": "isolated train only; validation labels never update clauses",
+      "class_mapping": {
+        "fridge": 0,
+        "microwave": 1,
+        "dishwasher": 2
+      },
+      "fixed_per_class": {
+        "thresholds": [
+          -12,
+          0,
+          0
+        ],
+        "comparison": ">="
+      },
+      "dynamic_mvp": {
+        "formula_name": "project_mvp_absent_mad_relative_margin",
+        "absent_median": [
+          -0.5,
+          -4.0,
+          -7.0
+        ],
+        "absent_mad": [
+          5.5,
+          2.0,
+          4.0
+        ],
+        "denominator": [
+          6.5,
+          3.0,
+          5.0
+        ],
+        "tau": 1.0,
+        "delta": 0.5,
+        "tau_candidates": [
+          -1.0,
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0,
+          3.0,
+          4.0
+        ],
+        "delta_candidates": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0,
+          3.0,
+          4.0,
+          6.0
+        ],
+        "comparison": "Z_c >= max(tau, max_j(Z_j) - delta)"
+      }
+    },
+    "background_constrained": {
+      "selected_on": "validation only",
+      "constraint": "per-device absent FPR <= 0.05",
+      "objective": "maximize recall; lowest threshold breaks recall ties",
+      "max_absent_fpr": 0.05,
+      "thresholds": [
+        11,
+        0,
+        -1
+      ],
+      "comparison": ">=",
+      "per_device": {
+        "fridge": {
+          "threshold": 11,
+          "validation_absent_fpr": 0.008333333333333333,
+          "validation_recall": 0.008333333333333333
+        },
+        "microwave": {
+          "threshold": 0,
+          "validation_absent_fpr": 0.008333333333333333,
+          "validation_recall": 1.0
+        },
+        "dishwasher": {
+          "threshold": -1,
+          "validation_absent_fpr": 0.05,
+          "validation_recall": 1.0
+        }
+      }
+    }
+  }
+}

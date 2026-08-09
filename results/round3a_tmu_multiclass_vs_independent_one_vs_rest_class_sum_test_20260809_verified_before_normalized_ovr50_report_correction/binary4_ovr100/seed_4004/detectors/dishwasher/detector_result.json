@@ -1,0 +1,305 @@
+{
+  "experiment_id": "round3a_tmu_multiclass_vs_independent_one_vs_rest_class_sum_test",
+  "experiment_name": "Round 3A — TMU multiclass versus independent one-vs-rest class-sum test",
+  "condition_id": "binary4_ovr100",
+  "condition_display_name": "Ordinary binary 4-bit encoding with three independent one-vs-rest TMs, 100 clauses per class",
+  "root_seed": 4004,
+  "device": "dishwasher",
+  "device_id": 2,
+  "child_seed": 2608344546,
+  "class_mapping": {
+    "absent_or_rest": 0,
+    "target_present": 1
+  },
+  "training_label_counts": {
+    "0": 100,
+    "1": 50
+  },
+  "training_rows_per_epoch": 150,
+  "epochs": 10,
+  "runtime_seconds": 0.32959419999860984,
+  "final_train_accuracy": 1.0,
+  "validation_k1_target_vs_other_margin_auroc": 1.0,
+  "validation_k1_target_vs_other_S_present_auroc": 1.0,
+  "implementation_gate_margin_auroc_at_least_0_95": true,
+  "raw_score_semantics": {
+    "class_0": "S_absent",
+    "class_1": "S_present",
+    "primary_mechanism_score": "S_present",
+    "secondary_decision_score": "margin=S_present-S_absent",
+    "raw_class_sum_range": [
+      -50,
+      50
+    ],
+    "margin_range": [
+      -100,
+      100
+    ],
+    "tie_prediction": "class 0 absent",
+    "clip_class_sum": false
+  },
+  "model_artifact": {
+    "file": "model.pkl",
+    "bytes": 702969,
+    "sha256": "63d54cd824375ce205eb9f6b71b40b9943e76845e1196c58c36576dd3c143a03",
+    "reload_raw_class_sums_equal": true,
+    "reload_checks": {
+      "test": {
+        "rows": 240,
+        "native_prediction_equal": true,
+        "raw_class_sums_equal": true
+      },
+      "validation": {
+        "rows": 240,
+        "native_prediction_equal": true,
+        "raw_class_sums_equal": true
+      }
+    }
+  },
+  "data_record": {
+    "frozen_dir": "D:\\projects\\class_sum_rTM_NILM\\results\\phase2_tmu_encoding_ablation_20260809_verified",
+    "common_file_sha256": "4d3ba606a575f3989da4f1ab943f363bfe557202fb17141299c7cd0e133f0da9",
+    "metadata_file_sha256": "7968b287bca0eee2a2bb15613c212600baba985d655d674ce8fd005e51588e82",
+    "encoded_file_sha256": "debf0d3beedae60a0ae36942dcfd24fb555e7d982c47ce177124df8d7143e849",
+    "common_arrays": {
+      "encoder_mean": {
+        "sha256": "a0e3cb56616a13838953e753667ad0aa3598b4646eb6e5b39bdb0f36e1fbead1",
+        "dtype": "<f8",
+        "shape": [
+          60
+        ]
+      },
+      "encoder_std": {
+        "sha256": "50fa149b29bea8aee573b8b349cf7c133e21eb5051467f842903f8038fb24d4c",
+        "dtype": "<f8",
+        "shape": [
+          60
+        ]
+      },
+      "encoder_n_bit": {
+        "sha256": "d10479e4560803aaaba606082599915bbc1412becaffc39c2fcc79f5e3c021ed",
+        "dtype": "<i8",
+        "shape": []
+      },
+      "class_names": {
+        "sha256": "fdab866773173e3478af14ae57af2adb4553a2aa7313c37c97684f20c839e18d",
+        "dtype": "<U10",
+        "shape": [
+          3
+        ]
+      },
+      "train_raw_windows": {
+        "sha256": "7509904fe578db117f7c31f341d3d567514dcb76ad9a87111d64513053b1f7d7",
+        "dtype": "<f8",
+        "shape": [
+          150,
+          300
+        ]
+      },
+      "train_continuous": {
+        "sha256": "208c0335a7eeca8eb109422ca558532da30bbb1ac6beebbe7b24f199195a3bdd",
+        "dtype": "<f8",
+        "shape": [
+          150,
+          60
+        ]
+      },
+      "Y_train": {
+        "sha256": "21f62406367cad11d387a8e4204884746590c737f74144efa70beb7bdb23ee28",
+        "dtype": "<u4",
+        "shape": [
+          150,
+          3
+        ]
+      },
+      "class_ids_train": {
+        "sha256": "3a1f2d0b17bf87cf954574e4f00ea49f298f030829d06c9fa702194d83f9f706",
+        "dtype": "<u4",
+        "shape": [
+          150
+        ]
+      },
+      "validation_raw_windows": {
+        "sha256": "9d401cef2c2f4538f3669c2a7c1db2e67aadbf306022ef2f600eb2f21d7bbdfd",
+        "dtype": "<f8",
+        "shape": [
+          240,
+          300
+        ]
+      },
+      "validation_continuous": {
+        "sha256": "9b12bec4f5264d8ecba4c54b1153705b9ad36dd5cff5b269027d3e9c356846fe",
+        "dtype": "<f8",
+        "shape": [
+          240,
+          60
+        ]
+      },
+      "Y_validation": {
+        "sha256": "17ac5cada0c16c3de31b5e5bf96117e63ed11f9c856eb97f459aebca2faf940d",
+        "dtype": "<u4",
+        "shape": [
+          240,
+          3
+        ]
+      },
+      "class_ids_validation": {
+        "sha256": "cb16b7d4f8980e1923436ac7cf6278dcadfe2371bc7404f3c3213eefa1db11b6",
+        "dtype": "<u4",
+        "shape": [
+          240
+        ]
+      },
+      "test_raw_windows": {
+        "sha256": "460756b2de24424a4527358ce060d8b816fd381a4bb850de9dd04f9ba3a50fd1",
+        "dtype": "<f8",
+        "shape": [
+          240,
+          300
+        ]
+      },
+      "test_continuous": {
+        "sha256": "90d76ad5b502aa2de825be6203d4327e637ac121b524be69f819529c0ec3d7a4",
+        "dtype": "<f8",
+        "shape": [
+          240,
+          60
+        ]
+      },
+      "Y_test": {
+        "sha256": "17ac5cada0c16c3de31b5e5bf96117e63ed11f9c856eb97f459aebca2faf940d",
+        "dtype": "<u4",
+        "shape": [
+          240,
+          3
+        ]
+      },
+      "class_ids_test": {
+        "sha256": "cb16b7d4f8980e1923436ac7cf6278dcadfe2371bc7404f3c3213eefa1db11b6",
+        "dtype": "<u4",
+        "shape": [
+          240
+        ]
+      },
+      "y_train": {
+        "sha256": "3a1f2d0b17bf87cf954574e4f00ea49f298f030829d06c9fa702194d83f9f706",
+        "dtype": "<u4",
+        "shape": [
+          150
+        ]
+      }
+    },
+    "encoded_arrays": {
+      "X_train": {
+        "sha256": "1acf9ae501ec34961b00c524aaa8780e5523ca1876d20b477b1d00f424783a34",
+        "dtype": "<u4",
+        "shape": [
+          150,
+          240
+        ]
+      },
+      "X_validation": {
+        "sha256": "b19e69c81dec50ffcf9c69d65a4e3594bba98ef9fc224a7fe4b966f2c0d523d1",
+        "dtype": "<u4",
+        "shape": [
+          240,
+          240
+        ]
+      },
+      "X_test": {
+        "sha256": "317ddbf30bf9bcfe89caa884e5b8453eb5d17749d1ebc548a4ad1625c8686d1a",
+        "dtype": "<u4",
+        "shape": [
+          240,
+          240
+        ]
+      }
+    },
+    "counterfactual_metadata_sha256": "c6a6b3a2cace9c5b8ee48b39a524ddc786a09859b1941831e9e9a8ab4be6d796",
+    "group_ids_sha256": {
+      "train": "e6f29ed5bce2fafbf11314d4292484d4eb0b9256603fd9c3b49184944a19b7f7",
+      "validation": "c1744613616eded4ca23d5545a489ea3d7241925f8cef026a63daef41228150e",
+      "test": "b3ead6dcf701b526e8d96e10f592a2cf6d756355dc297b2622aa0253e27c0fd1"
+    },
+    "active_sets_sha256": {
+      "train": "89a83530c01f00537cd1bbefda6669cd18a48a8651a30103d07be55182249e6f",
+      "validation": "98132c116466ac0d26b1b31c4c0cef2ea33bc773fb8afb7e00a6dd4fc590e350",
+      "test": "98132c116466ac0d26b1b31c4c0cef2ea33bc773fb8afb7e00a6dd4fc590e350"
+    }
+  },
+  "raw_scores_file_sha256": "26320794064fade696e994858e7556a40209a6b383155acd652a85a2324ccd70",
+  "array_hashes": {
+    "validation_native_prediction": {
+      "sha256": "6dd99f155cdc860bac609475a684e1d5eeaa1eaa69f0638945dbb892880c07e5",
+      "dtype": "<u4",
+      "shape": [
+        240
+      ]
+    },
+    "validation_class_sums": {
+      "sha256": "a7eaa7684d585278fd29342da1dc6f26a37fcf493041f7ef58d7122480accef7",
+      "dtype": "<i4",
+      "shape": [
+        240,
+        2
+      ]
+    },
+    "validation_S_absent": {
+      "sha256": "27306eea620abe05c8dc994ca0d7ee5d441962d1c5af2f73fefc2e8740ddae8e",
+      "dtype": "<i4",
+      "shape": [
+        240
+      ]
+    },
+    "validation_S_present": {
+      "sha256": "0ce6683e40a32234dc35fb2509a9d9369d98d40a0528dc0763c04356c988ae20",
+      "dtype": "<i4",
+      "shape": [
+        240
+      ]
+    },
+    "validation_margin": {
+      "sha256": "7c670fcd6d8f3ed6fcfff4952ee1d8a50b810d25fff6643c94a249c99b426a4f",
+      "dtype": "<i4",
+      "shape": [
+        240
+      ]
+    },
+    "test_native_prediction": {
+      "sha256": "a3f61cfb240ca653a2e982e9a7f372347495324a58f5b4c05bf456137bcfa574",
+      "dtype": "<u4",
+      "shape": [
+        240
+      ]
+    },
+    "test_class_sums": {
+      "sha256": "d3849db7aff7c628165751b72d480304e4621661db60eb82a748ab953a635b40",
+      "dtype": "<i4",
+      "shape": [
+        240,
+        2
+      ]
+    },
+    "test_S_absent": {
+      "sha256": "7d74e809610c8f7748b86f30b85a2c6f68cd787f1cbcf5c6177b6163202e639b",
+      "dtype": "<i4",
+      "shape": [
+        240
+      ]
+    },
+    "test_S_present": {
+      "sha256": "d36940eb6d8a18026f2d10f3e9b74563013a183bb1dd7e23295e769458d3bb8d",
+      "dtype": "<i4",
+      "shape": [
+        240
+      ]
+    },
+    "test_margin": {
+      "sha256": "d07759d9d43d6e0da52bc2445730aa04c9eb76183cca7aed456a05c2086dda32",
+      "dtype": "<i4",
+      "shape": [
+        240
+      ]
+    }
+  }
+}

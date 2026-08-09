@@ -1,0 +1,3879 @@
+{
+  "experiment_id": "round3a_tmu_multiclass_vs_independent_one_vs_rest_class_sum_test",
+  "experiment_name": "Round 3A — TMU multiclass versus independent one-vs-rest class-sum test",
+  "source": "D:\\projects\\class_sum_rTM_NILM\\temp\\round3a_tmu_multiclass_vs_independent_one_vs_rest_class_sum_test_20260809",
+  "archive": "D:\\projects\\class_sum_rTM_NILM\\results\\round3a_tmu_multiclass_vs_independent_one_vs_rest_class_sum_test_20260809_verified",
+  "source_file_count": 967,
+  "all_source_files_copied_with_equal_sha256": true,
+  "source_files": {
+    "baseline_parity.json": {
+      "size": 17008,
+      "sha256": "9dc2f3eee0598f86bf4fea1d956a1388f31c79257bd9e3a87ec94573df7d4ef8"
+    },
+    "binary4_multiclass100/condition_config.json": {
+      "size": 820,
+      "sha256": "deaf259fb45b8a11e42a9b26902401453db872823661d737a25b67b7770ff221"
+    },
+    "binary4_multiclass100/condition_summary.csv": {
+      "size": 550279,
+      "sha256": "7e3fab8f87c589725a63f9aad4400aac8852b91b18c18aa26f3a9762fff1c7e2"
+    },
+    "binary4_multiclass100/condition_summary.json": {
+      "size": 2195560,
+      "sha256": "22fbb163db9dd9df57c3adf9138842752c8e1139452671d3d5941089e4086e1f"
+    },
+    "binary4_multiclass100/seed_4001/assembled_score_rows.csv": {
+      "size": 43247,
+      "sha256": "916cd76d6eec1d1f04ae231a9b9c62bca6be5259c592401ac6cd878f9288c124"
+    },
+    "binary4_multiclass100/seed_4001/assembled_scores.npz": {
+      "size": 2386,
+      "sha256": "637d18e3a7e4e29291281d24cf94c71ee52e6c0fad14ec073660427423f50c49"
+    },
+    "binary4_multiclass100/seed_4001/condition_config.json": {
+      "size": 1010,
+      "sha256": "7054c5963c2d70fa05a65da74d4c314a6041bcea5866eda00baa4f184c6a18b2"
+    },
+    "binary4_multiclass100/seed_4001/counterfactual_raw_rows.csv": {
+      "size": 20189,
+      "sha256": "8c7f15af69b836d95560f1e4d3182db3d6fbee975a6eadbb08b6219575dd88b4"
+    },
+    "binary4_multiclass100/seed_4001/frozen_raw_class_sums.npz": {
+      "size": 2378,
+      "sha256": "79e35a238647f7f75a3cb52fb3759eafe1251509950ca6cc4398aba9dd745bd2"
+    },
+    "binary4_multiclass100/seed_4001/inactive_device_cross_talk.csv": {
+      "size": 100639,
+      "sha256": "8c0ac4f609ae8b85a12d64de0814bb76b55b5e887418e5fc04e4ecef64c3c8cf"
+    },
+    "binary4_multiclass100/seed_4001/model.pkl": {
+      "size": 1046156,
+      "sha256": "2e7023eeb1b9cd39bf0794dcae765ccaacd4f6a31efb0bf4c0374aca69822100"
+    },
+    "binary4_multiclass100/seed_4001/paired_comparison.csv": {
+      "size": 6776686,
+      "sha256": "38d61e6fd588734cf9878980b3c6aaae7a6806d3a1dd2e9fbf09bf2b68bf7f7d"
+    },
+    "binary4_multiclass100/seed_4001/predictions.npz": {
+      "size": 4274,
+      "sha256": "93e0aa3600d86e04893cdb579a3570ba657e8575bcc150e37aa4e449f3311a91"
+    },
+    "binary4_multiclass100/seed_4001/seed_result.json": {
+      "size": 163129,
+      "sha256": "249992e3296c92675b27b77e967c2b33a68df24e7039d26fd7f43a8a3e6a6bfd"
+    },
+    "binary4_multiclass100/seed_4001/test_metrics.json": {
+      "size": 69836,
+      "sha256": "c74e850b39611c235eda7983474852a7b7a5c96d72c7928457002b92fd31c06e"
+    },
+    "binary4_multiclass100/seed_4001/thresholds.json": {
+      "size": 2130,
+      "sha256": "3f0e2230f7aebfc4b9d8a356dccfb6765592486c0c4647de701d92493ad04b46"
+    },
+    "binary4_multiclass100/seed_4001/validation_metrics.json": {
+      "size": 69611,
+      "sha256": "b8745d3e87d81b32e8a498971cd223cbe30a73e240e7109b2ac884df230f7f2e"
+    },
+    "binary4_multiclass100/seed_4002/assembled_score_rows.csv": {
+      "size": 43296,
+      "sha256": "2eea5e104a427132ade2b23668285c050555e7d6289147177c8b388caa00175f"
+    },
+    "binary4_multiclass100/seed_4002/assembled_scores.npz": {
+      "size": 2304,
+      "sha256": "329e319f1dec359407a5b1bda5db314b332ed4fa2f2c1d7f60349dd9edc92053"
+    },
+    "binary4_multiclass100/seed_4002/condition_config.json": {
+      "size": 1010,
+      "sha256": "929aaa146d94c29d6a23f3f6af01cc834bb3f126fc2b98f1de77a3059ad62bd8"
+    },
+    "binary4_multiclass100/seed_4002/counterfactual_raw_rows.csv": {
+      "size": 20376,
+      "sha256": "4b6119c9ff9de882475b3c4455de08ee7b8652989f1b73c8796027992b2a3cb3"
+    },
+    "binary4_multiclass100/seed_4002/frozen_raw_class_sums.npz": {
+      "size": 2296,
+      "sha256": "060a9fdb6926ad578f821372e2094b57dfba8f292ae8ea4121ea4113bb01f52a"
+    },
+    "binary4_multiclass100/seed_4002/inactive_device_cross_talk.csv": {
+      "size": 100443,
+      "sha256": "aa158615e3972f5e05573f33dc108590d932df72cc3c4d9b18451eb402a4e84c"
+    },
+    "binary4_multiclass100/seed_4002/model.pkl": {
+      "size": 1046155,
+      "sha256": "90cba0fc5200b77184a72a5da74fbd2f0355c06c430a7cb9a999ad9053f65d80"
+    },
+    "binary4_multiclass100/seed_4002/paired_comparison.csv": {
+      "size": 6773601,
+      "sha256": "5098166918df0f80c192c955da229fc676cd439a0f0ee7d6295dbf6f63e1fa97"
+    },
+    "binary4_multiclass100/seed_4002/predictions.npz": {
+      "size": 4125,
+      "sha256": "45feb5d3898feadaf36e422d1a3c4ac66bea582ebbe8a24e4bb15569e07cc39b"
+    },
+    "binary4_multiclass100/seed_4002/seed_result.json": {
+      "size": 163271,
+      "sha256": "01985197565672db53b8866e341dd4f50cd76bbe2e347e13b00aea043f2af6f7"
+    },
+    "binary4_multiclass100/seed_4002/test_metrics.json": {
+      "size": 70053,
+      "sha256": "724816eda6c44cbc84e220369bede3fe9ddf111a0dd1c759d039fba17f87c2eb"
+    },
+    "binary4_multiclass100/seed_4002/thresholds.json": {
+      "size": 2112,
+      "sha256": "440202900e965b0762b9c41e5d83226044be2abbf12c66eafb61ef223fe1d027"
+    },
+    "binary4_multiclass100/seed_4002/validation_metrics.json": {
+      "size": 69556,
+      "sha256": "d938129df66af6d6a90c61470daf30f526d0c79a3aa06afa86a70032f0961df7"
+    },
+    "binary4_multiclass100/seed_4003/assembled_score_rows.csv": {
+      "size": 43334,
+      "sha256": "cae4ad235940c928b99fec08082ab4a3042ae8b049b34ca4d14957eb8971722d"
+    },
+    "binary4_multiclass100/seed_4003/assembled_scores.npz": {
+      "size": 2262,
+      "sha256": "5067885076d7d0678112ef1adfa0d3e44ef924bee4c907d31012213d9fb223fa"
+    },
+    "binary4_multiclass100/seed_4003/condition_config.json": {
+      "size": 1010,
+      "sha256": "3c35a83de41e1a158f7abf657e06479f766aea8123d34b11f4ac7b27f52e3b4d"
+    },
+    "binary4_multiclass100/seed_4003/counterfactual_raw_rows.csv": {
+      "size": 20043,
+      "sha256": "2c62c653a4bab9eab6d7c25ab70a717bbc31ebd5fb7d15ad56e47198e1c9e6ad"
+    },
+    "binary4_multiclass100/seed_4003/frozen_raw_class_sums.npz": {
+      "size": 2254,
+      "sha256": "d5bf5aaf30d2b8742f97913cf1408b5825273b8391c6dda1e26b47193f398364"
+    },
+    "binary4_multiclass100/seed_4003/inactive_device_cross_talk.csv": {
+      "size": 100674,
+      "sha256": "6ae304478c82afe232db58b4761dc21452f9575a7a46985601a57b91638d9722"
+    },
+    "binary4_multiclass100/seed_4003/model.pkl": {
+      "size": 1046156,
+      "sha256": "c04416888cc7094b8fba1940a5fe67c123990a60b186f65d6cee1209aca6e82c"
+    },
+    "binary4_multiclass100/seed_4003/paired_comparison.csv": {
+      "size": 6768334,
+      "sha256": "64e3c9c391bf9d4c82adeab710b5c070fa728cbe4f7165422c310022150e3742"
+    },
+    "binary4_multiclass100/seed_4003/predictions.npz": {
+      "size": 4217,
+      "sha256": "083297fee76c3058e5333297414471a7025f3d6fd261eb75d4f452ce5c8cb106"
+    },
+    "binary4_multiclass100/seed_4003/seed_result.json": {
+      "size": 162827,
+      "sha256": "9f7c075c8e72ecfbdf2fb8285ae5cd0573eb8e7f2656956f70b616c5f4b58cee"
+    },
+    "binary4_multiclass100/seed_4003/test_metrics.json": {
+      "size": 69668,
+      "sha256": "7f864c3802ab8a3a4d2cd4270cf4fe17be55d4999608a5ca04b288a9a5de9576"
+    },
+    "binary4_multiclass100/seed_4003/thresholds.json": {
+      "size": 2080,
+      "sha256": "39ffbd96b4dc27eab413945e8856e02b7f10f38d46f3491ec55a26da9a3eaa50"
+    },
+    "binary4_multiclass100/seed_4003/validation_metrics.json": {
+      "size": 69514,
+      "sha256": "0e6fdeea2e199859c8869703e4f901e4273750b026ee06f186eb4b0049dc1586"
+    },
+    "binary4_multiclass100/seed_4004/assembled_score_rows.csv": {
+      "size": 43478,
+      "sha256": "b029678e214bcf3be88c7b06cd02286addffb82395141999d8870ce5c24ba018"
+    },
+    "binary4_multiclass100/seed_4004/assembled_scores.npz": {
+      "size": 2238,
+      "sha256": "db28efff3fdc1775505ad33abb0fb2c4715ac490ca3dcb67ff1d49fc9f04365f"
+    },
+    "binary4_multiclass100/seed_4004/condition_config.json": {
+      "size": 1010,
+      "sha256": "73c6acb45406cfa289567915b733e4a5ecbe6062d1ee8ab16b5a8ebad3eea570"
+    },
+    "binary4_multiclass100/seed_4004/counterfactual_raw_rows.csv": {
+      "size": 20365,
+      "sha256": "0f6e84120c4fcbcda33dffbb8eb7123c625dcdb47ffac6fdbdd7e25879a3d52e"
+    },
+    "binary4_multiclass100/seed_4004/frozen_raw_class_sums.npz": {
+      "size": 2230,
+      "sha256": "76df79dbd1b25b749f1d3972927580e49292c46a74123dda418ce72561f1e55a"
+    },
+    "binary4_multiclass100/seed_4004/inactive_device_cross_talk.csv": {
+      "size": 100677,
+      "sha256": "69103037f813bcdea7f9369bd370a550b48fa386dedcc3088f670b2357c2ceab"
+    },
+    "binary4_multiclass100/seed_4004/model.pkl": {
+      "size": 1046155,
+      "sha256": "056acc9342dd3d529cdc42ff180693b155ad40c7ee3f7228b2b49e5cf692c52b"
+    },
+    "binary4_multiclass100/seed_4004/paired_comparison.csv": {
+      "size": 6774130,
+      "sha256": "8f45b3054ef883371712fe4dbc2396fd3b49293319a6b78b0f68d7b98259ff28"
+    },
+    "binary4_multiclass100/seed_4004/predictions.npz": {
+      "size": 4015,
+      "sha256": "759cacde60edeabf43f4c7c7c8606c84083a984769bbf76cea3067efeb0efa64"
+    },
+    "binary4_multiclass100/seed_4004/seed_result.json": {
+      "size": 162494,
+      "sha256": "550bd2f787e7d917fa17502b4b3de2b42a772b2c6ad65716bfabb0f0e098d2ff"
+    },
+    "binary4_multiclass100/seed_4004/test_metrics.json": {
+      "size": 69570,
+      "sha256": "2e218dc1898b3689e936147d5b1ce674cddea572b2eb570b2068ea698128b396"
+    },
+    "binary4_multiclass100/seed_4004/thresholds.json": {
+      "size": 2096,
+      "sha256": "9380ffdbbc06caf563b9223ab3081eb8293379c48bf962c7ff6654ac538cd06a"
+    },
+    "binary4_multiclass100/seed_4004/validation_metrics.json": {
+      "size": 69280,
+      "sha256": "ba82e8d462ca8fcd4156cc9894f1378503ab3d4a4468b07198af2b2b64438dd5"
+    },
+    "binary4_multiclass100/seed_4005/assembled_score_rows.csv": {
+      "size": 43407,
+      "sha256": "84993e8a91d55a540974a877777e4d0450f9adb6cf5619250ad8f783c8f27f26"
+    },
+    "binary4_multiclass100/seed_4005/assembled_scores.npz": {
+      "size": 2186,
+      "sha256": "03dc52356e2be8a7efc44adae3149aff8aeee4a96b8a7b5d8d5828acfbd40d1e"
+    },
+    "binary4_multiclass100/seed_4005/condition_config.json": {
+      "size": 1010,
+      "sha256": "f48421d9dea2c77fae65d7a95f036b7f9f7473ce5c7942503502c8c4a218f492"
+    },
+    "binary4_multiclass100/seed_4005/counterfactual_raw_rows.csv": {
+      "size": 20031,
+      "sha256": "76407bfcca6576f6db120a6a55f8b0fe57d1cabb71439b2eb01d678844d9b484"
+    },
+    "binary4_multiclass100/seed_4005/frozen_raw_class_sums.npz": {
+      "size": 2178,
+      "sha256": "72782855db54e4faa819c883f0d11a5fc888eaba689b46aa36d0a40a7bab1282"
+    },
+    "binary4_multiclass100/seed_4005/inactive_device_cross_talk.csv": {
+      "size": 100556,
+      "sha256": "fccacdc6b270e40b904eaa10cf784c6aebec4c52f7e78e8a39b38d2cf7b4bd91"
+    },
+    "binary4_multiclass100/seed_4005/model.pkl": {
+      "size": 1046156,
+      "sha256": "0939d30b61b868d29245fd4b930a9b0dc70af6bde088951ef0744fc8499d9fb4"
+    },
+    "binary4_multiclass100/seed_4005/paired_comparison.csv": {
+      "size": 6780876,
+      "sha256": "4ac0b71494b9a0655ade347b594fb22544bb9c1dc12412ade63d33aaad5d1b8d"
+    },
+    "binary4_multiclass100/seed_4005/predictions.npz": {
+      "size": 4100,
+      "sha256": "cecbd0b53d2179e2624f25c25e74bb01260e1f77e37c865899db1227a55012a6"
+    },
+    "binary4_multiclass100/seed_4005/seed_result.json": {
+      "size": 163653,
+      "sha256": "65cb41b4e58b49a087d9d43a669d30258bf0376e1a3f6c77fe866a0d0813514d"
+    },
+    "binary4_multiclass100/seed_4005/test_metrics.json": {
+      "size": 69832,
+      "sha256": "598c9f5f8ce504dbedc1b335cd84b98333c92702c10b10914f39cb8bb16d3176"
+    },
+    "binary4_multiclass100/seed_4005/thresholds.json": {
+      "size": 2099,
+      "sha256": "2669daf619538481648aa16fb88325fd0eb6ea10d017dd04d7d17109bc47e5d1"
+    },
+    "binary4_multiclass100/seed_4005/validation_metrics.json": {
+      "size": 70172,
+      "sha256": "b25feb1412f8f18243a6f89f355c0713bf04f4771bf25279042ba04fe106707c"
+    },
+    "binary4_ovr100/condition_config.json": {
+      "size": 1394,
+      "sha256": "b87b15528b6abf7f16fcebf385e79eea568e1b128410a8cb8d7a6f173b72fb4b"
+    },
+    "binary4_ovr100/condition_summary.csv": {
+      "size": 1180900,
+      "sha256": "5ead667753028719737affff3f0a49c165d4bab0161695cd0e765c22ad88c38b"
+    },
+    "binary4_ovr100/condition_summary.json": {
+      "size": 4706555,
+      "sha256": "c4a1e0345d3fb30fdbd5d1510d4e35613898d617f756a851060e9b04859be237"
+    },
+    "binary4_ovr100/seed_4001/assembled_score_rows.csv": {
+      "size": 52010,
+      "sha256": "9e9851b7f2d7416b53ed5388e931af207562f56d1af7aeb6d693f119d330ad45"
+    },
+    "binary4_ovr100/seed_4001/assembled_scores.npz": {
+      "size": 8172,
+      "sha256": "c0baad692e8bea9943f0a56872a33828c71fe513a6bc4d4ac7c9adf14c9ef00c"
+    },
+    "binary4_ovr100/seed_4001/condition_config.json": {
+      "size": 1113,
+      "sha256": "7ee4c8078429f043c812ed710e44de78e3870e710f1645dbad42045b86921608"
+    },
+    "binary4_ovr100/seed_4001/counterfactual_raw_rows.csv": {
+      "size": 39816,
+      "sha256": "5f8d0633ae85bb568be5c02c165b2444bc7a8b5a6cd59a3566a6c675563874be"
+    },
+    "binary4_ovr100/seed_4001/detectors/dishwasher/detector_config.json": {
+      "size": 930,
+      "sha256": "d52440c97901dca0a7631bddc91efc75b87ba380293273d13b13de9008a76453"
+    },
+    "binary4_ovr100/seed_4001/detectors/dishwasher/detector_result.json": {
+      "size": 8978,
+      "sha256": "a6b08d41558489c2d2d007e9f5c843eaaa3dc6b66d915f8638c0c8f3fc8d9101"
+    },
+    "binary4_ovr100/seed_4001/detectors/dishwasher/model.pkl": {
+      "size": 702957,
+      "sha256": "a0bf1ab1d093ce157c92e3cf1c6c28a7d15254babb9d565aa17ee0e0da239a76"
+    },
+    "binary4_ovr100/seed_4001/detectors/dishwasher/raw_scores.npz": {
+      "size": 4747,
+      "sha256": "86aa41e262466a29ae4e24f13a0ce0962e060c48590bc013ff6990199e04d18e"
+    },
+    "binary4_ovr100/seed_4001/detectors/dishwasher/test_raw_scores.csv": {
+      "size": 19344,
+      "sha256": "ed6451bf26e969af872bb0b54d40722fd3f11854b212c15e609331118846bec1"
+    },
+    "binary4_ovr100/seed_4001/detectors/dishwasher/training_history.csv": {
+      "size": 308,
+      "sha256": "a1028893c71971156f337c371f7a3e82d1cdc35d6fde5b4fa1c5a5a87db25650"
+    },
+    "binary4_ovr100/seed_4001/detectors/dishwasher/validation_raw_scores.csv": {
+      "size": 22179,
+      "sha256": "cdbb05dcf474e1e778e48e14563ab0f035a4ca2c02370a9503e35e9fa8139c6f"
+    },
+    "binary4_ovr100/seed_4001/detectors/dishwasher/worker_process.json": {
+      "size": 10912,
+      "sha256": "ecb95c6d24dbbe77e6c5b10e3e89801ae983f5f86b19bd0b2d6949680c3cfed8"
+    },
+    "binary4_ovr100/seed_4001/detectors/fridge/detector_config.json": {
+      "size": 926,
+      "sha256": "e15929b911f4a10152ea5252136910242305c84c34d446bbbc70c8c7d2c3e1b7"
+    },
+    "binary4_ovr100/seed_4001/detectors/fridge/detector_result.json": {
+      "size": 8989,
+      "sha256": "ec7280c5eb42a53dc737c559d58014dfba354bfc6d0471590566cef75e76593a"
+    },
+    "binary4_ovr100/seed_4001/detectors/fridge/model.pkl": {
+      "size": 702969,
+      "sha256": "0cc16722ce3ef7d45761ed199c1a5c70597933d309f73060854753c8f2ed903b"
+    },
+    "binary4_ovr100/seed_4001/detectors/fridge/raw_scores.npz": {
+      "size": 4301,
+      "sha256": "54d0fc3a33e856e3460c2e658c6d876ebcc2e99e9ccb4984e18e07c1f2346107"
+    },
+    "binary4_ovr100/seed_4001/detectors/fridge/test_raw_scores.csv": {
+      "size": 19243,
+      "sha256": "a908638c34b63b8b5331cd2e34d18987f7bc24fd02cbea6feec9f92005839780"
+    },
+    "binary4_ovr100/seed_4001/detectors/fridge/training_history.csv": {
+      "size": 320,
+      "sha256": "05125045bc1564f2dc24cedd446834f7005fb6d672a17c3b3757552c81ea02ed"
+    },
+    "binary4_ovr100/seed_4001/detectors/fridge/validation_raw_scores.csv": {
+      "size": 22040,
+      "sha256": "ffdc09bd3e76ad852a7a2a55e54e8f55a44dd1c2fa0a803446c119b31006386b"
+    },
+    "binary4_ovr100/seed_4001/detectors/fridge/worker_process.json": {
+      "size": 10915,
+      "sha256": "026eb8dd020240c2f1f7f50404384644a0904ac0dc9c6e6a9347996e62e1669d"
+    },
+    "binary4_ovr100/seed_4001/detectors/microwave/detector_config.json": {
+      "size": 928,
+      "sha256": "dc70ce284c129025e49c1628548f23e16d36be0331ef74551779104b630bed1f"
+    },
+    "binary4_ovr100/seed_4001/detectors/microwave/detector_result.json": {
+      "size": 8983,
+      "sha256": "5784d073fead4ca9fd711558d14b78eb1169e6353f050cc5a4749c66840a0a58"
+    },
+    "binary4_ovr100/seed_4001/detectors/microwave/model.pkl": {
+      "size": 702957,
+      "sha256": "fadedab94d823ac152a7c2c557ffae849749d3af2194170de579500b6c3d5dcd"
+    },
+    "binary4_ovr100/seed_4001/detectors/microwave/raw_scores.npz": {
+      "size": 4271,
+      "sha256": "608134e4259efa9fac6a11d11d800b75f91631de6dd733c7267f1c493bf95c7e"
+    },
+    "binary4_ovr100/seed_4001/detectors/microwave/test_raw_scores.csv": {
+      "size": 19338,
+      "sha256": "19751ac4a79df3a19091af1518f0d28d801c10bd0a225758b414ea54077ae092"
+    },
+    "binary4_ovr100/seed_4001/detectors/microwave/training_history.csv": {
+      "size": 322,
+      "sha256": "ff78133c704245de265dd4e0f477081c3728a84bbab69a118fc6f29d619de5d6"
+    },
+    "binary4_ovr100/seed_4001/detectors/microwave/validation_raw_scores.csv": {
+      "size": 22080,
+      "sha256": "30eb0055bf8a428ac472669bc5b99f3abde54f822ae9eebd767c26a5b514fa69"
+    },
+    "binary4_ovr100/seed_4001/detectors/microwave/worker_process.json": {
+      "size": 10915,
+      "sha256": "19a05edf3b249693dbdc56b9c571784fb474186542715c9d1fcd9a55dfcc661a"
+    },
+    "binary4_ovr100/seed_4001/inactive_device_cross_talk.csv": {
+      "size": 197692,
+      "sha256": "9e7aacd2779d505ee5e2aa5cd24041cf4cef3197e09e4269ea8779672542ab95"
+    },
+    "binary4_ovr100/seed_4001/paired_comparison.csv": {
+      "size": 5984124,
+      "sha256": "5f65c3f9f0095690049c15059e8716bd88fce9f327a61dbeb59c581e8b3da926"
+    },
+    "binary4_ovr100/seed_4001/predictions.npz": {
+      "size": 9926,
+      "sha256": "0b378a4f3d9c88e18711ac471eaeaf219873ef65fb40f81d202afaf99511b129"
+    },
+    "binary4_ovr100/seed_4001/seed_result.json": {
+      "size": 349300,
+      "sha256": "4967fbcca4a31f8fa443d412634a56f18fcb070487a2d6b848f9e287743c7a80"
+    },
+    "binary4_ovr100/seed_4001/test_metrics.json": {
+      "size": 150683,
+      "sha256": "c93f64d2665994842fb4d899cdaa29dca307f30239b90e419a95073c955e09ad"
+    },
+    "binary4_ovr100/seed_4001/thresholds.json": {
+      "size": 4165,
+      "sha256": "5453305933ef7cdb50cb845c29288392e805c41361cfac48e81671817294b8b6"
+    },
+    "binary4_ovr100/seed_4001/validation_metrics.json": {
+      "size": 149543,
+      "sha256": "6bd632ceadbed916f6ef98001f5ca4de3e14be0d949a48383258772c7eaa7031"
+    },
+    "binary4_ovr100/seed_4002/assembled_score_rows.csv": {
+      "size": 52325,
+      "sha256": "d548c7de1c0fa4d4186a88992a0d0b04bb5f02a10b4d2d2977692daf104e1536"
+    },
+    "binary4_ovr100/seed_4002/assembled_scores.npz": {
+      "size": 8230,
+      "sha256": "64d57302b26f8603fa4a16d407a3fe072689d94755a3575393370d99d2288d5a"
+    },
+    "binary4_ovr100/seed_4002/condition_config.json": {
+      "size": 1114,
+      "sha256": "d11b487dc8708e7653c10b3d870e85e96f2955cdfcd19670ceb71cac7663e216"
+    },
+    "binary4_ovr100/seed_4002/counterfactual_raw_rows.csv": {
+      "size": 39806,
+      "sha256": "da3ffa6493eccf46c487c9a140eaa57f0a194b4316466a25c84dbd3485a43f4f"
+    },
+    "binary4_ovr100/seed_4002/detectors/dishwasher/detector_config.json": {
+      "size": 930,
+      "sha256": "2fddc9845aaac013e1d2ae8137056e78209fa3b34a6fa0ac27ef55a538039c71"
+    },
+    "binary4_ovr100/seed_4002/detectors/dishwasher/detector_result.json": {
+      "size": 8978,
+      "sha256": "1674528a3a061c47434df3cb3b266ad2c3860fbe17a18c95bf71318635d04818"
+    },
+    "binary4_ovr100/seed_4002/detectors/dishwasher/model.pkl": {
+      "size": 702969,
+      "sha256": "48b4c82df8de12e1a4ad4e07feea53ddd50377743649f4fff3fe79db00629f45"
+    },
+    "binary4_ovr100/seed_4002/detectors/dishwasher/raw_scores.npz": {
+      "size": 4773,
+      "sha256": "ea766382f64edb43c79c448e3fb98e2d4704997eb9710fd9ae03c2fc70f4d08f"
+    },
+    "binary4_ovr100/seed_4002/detectors/dishwasher/test_raw_scores.csv": {
+      "size": 19371,
+      "sha256": "f9de04c8f63795ddfbbd89ab3eb54ff4cc8dad710f8fdb69bc48426fa5edd779"
+    },
+    "binary4_ovr100/seed_4002/detectors/dishwasher/training_history.csv": {
+      "size": 323,
+      "sha256": "7f0ceff5330891352b613e3ae47775525a76352db842c42b18ec72f8167a4dbe"
+    },
+    "binary4_ovr100/seed_4002/detectors/dishwasher/validation_raw_scores.csv": {
+      "size": 22231,
+      "sha256": "fd15674577f09df442f8d52da584d7a57c5fa4f01cad3a45d4edf6e99451c637"
+    },
+    "binary4_ovr100/seed_4002/detectors/dishwasher/worker_process.json": {
+      "size": 10912,
+      "sha256": "488afbd0fea472cd761fd6146db9e2cfc3109cedd3aa322f2feca687c26652ff"
+    },
+    "binary4_ovr100/seed_4002/detectors/fridge/detector_config.json": {
+      "size": 926,
+      "sha256": "7aeeab48ad7bbf0a838ce70b0d42f13910e461b6ccc36fb5920eb755bceb5706"
+    },
+    "binary4_ovr100/seed_4002/detectors/fridge/detector_result.json": {
+      "size": 8974,
+      "sha256": "9d6513e7c6c4f8ebd4623b41520312bcc78900ca59c3f1f0f32d76b252b594fd"
+    },
+    "binary4_ovr100/seed_4002/detectors/fridge/model.pkl": {
+      "size": 702969,
+      "sha256": "1c47650cc2d3553a59461e516f65aa61008b29ce13c7188419a233ce3e122269"
+    },
+    "binary4_ovr100/seed_4002/detectors/fridge/raw_scores.npz": {
+      "size": 4458,
+      "sha256": "b049bc17b74dfb7c6f857a64698c7eecd21e1d63e03581792b9564bd04ec3a69"
+    },
+    "binary4_ovr100/seed_4002/detectors/fridge/test_raw_scores.csv": {
+      "size": 19375,
+      "sha256": "3c40badf6e20f63d8a692c4ab63aadf67778760a12969a4d9e31ade78abb754b"
+    },
+    "binary4_ovr100/seed_4002/detectors/fridge/training_history.csv": {
+      "size": 319,
+      "sha256": "093a2250fcec8c240db19079c66cba21fb8dbd75116af8249b7bbe445b81ea10"
+    },
+    "binary4_ovr100/seed_4002/detectors/fridge/validation_raw_scores.csv": {
+      "size": 22202,
+      "sha256": "eb0d43f86a2e209b201249ff0c7b1d8cf97548958277743b8798452f72746938"
+    },
+    "binary4_ovr100/seed_4002/detectors/fridge/worker_process.json": {
+      "size": 10900,
+      "sha256": "c55232d586454678eb6405dfaa4cf2b99db7cf64509e02bfbe9ac8cfe070d996"
+    },
+    "binary4_ovr100/seed_4002/detectors/microwave/detector_config.json": {
+      "size": 929,
+      "sha256": "7f1da875ce9ad6553524cbd62f0cbfe8b4a7a24c5331ae04757f23d4d3f727f5"
+    },
+    "binary4_ovr100/seed_4002/detectors/microwave/detector_result.json": {
+      "size": 8995,
+      "sha256": "b90ca9736b9ca8b62c7557af41cebbb41b3d6a6af6615eb73cf700b0ba97797c"
+    },
+    "binary4_ovr100/seed_4002/detectors/microwave/model.pkl": {
+      "size": 702969,
+      "sha256": "23bc062c5da364eba65e6b258993b2a190002d5cb5206ac550575384628f1d3d"
+    },
+    "binary4_ovr100/seed_4002/detectors/microwave/raw_scores.npz": {
+      "size": 4117,
+      "sha256": "aca37067fe4e65baa71e319c5112ea5024b9ecd4d4b2044faff4967b591b4f46"
+    },
+    "binary4_ovr100/seed_4002/detectors/microwave/test_raw_scores.csv": {
+      "size": 19258,
+      "sha256": "1d01316c6de74a9d6a3c0283f6c6189a88ec2122409c972616eca902fdcc1d26"
+    },
+    "binary4_ovr100/seed_4002/detectors/microwave/training_history.csv": {
+      "size": 323,
+      "sha256": "915ca7e90c7a3761d0af691c7ad433f7bb73f255aff7df8428d235d4cd0a77e4"
+    },
+    "binary4_ovr100/seed_4002/detectors/microwave/validation_raw_scores.csv": {
+      "size": 22102,
+      "sha256": "586cf5bd9465860e1206b3beaaaa4ac73fb3246d83b073e05ea83d9284bf45f6"
+    },
+    "binary4_ovr100/seed_4002/detectors/microwave/worker_process.json": {
+      "size": 10927,
+      "sha256": "c918c7e58409322d59884669bc93bee3f4fc7139aee44083d40346c4668c2eac"
+    },
+    "binary4_ovr100/seed_4002/inactive_device_cross_talk.csv": {
+      "size": 197549,
+      "sha256": "f498ceedca148776c4e2ba3c89ec9a2d53136d58d13f2af842683dc561e8ee82"
+    },
+    "binary4_ovr100/seed_4002/paired_comparison.csv": {
+      "size": 5980113,
+      "sha256": "f1a5241e5e3eb89d6b3c49f63ca60307cd9ef67266b832d6ac74c77359d6908d"
+    },
+    "binary4_ovr100/seed_4002/predictions.npz": {
+      "size": 10108,
+      "sha256": "df850104a2963a3c58b58ef9b4eb471c19f8116e713e48f7ef04c336a567f3e8"
+    },
+    "binary4_ovr100/seed_4002/seed_result.json": {
+      "size": 350134,
+      "sha256": "2bb3789d8b8ba822e8b88e7b80bc98d73a2e9e79f43335250c142b9eea7959c4"
+    },
+    "binary4_ovr100/seed_4002/test_metrics.json": {
+      "size": 150556,
+      "sha256": "19d1b543e40d0cd32c9037434033e9e016d6fae082be5ea20fa7a856d37533d4"
+    },
+    "binary4_ovr100/seed_4002/thresholds.json": {
+      "size": 4195,
+      "sha256": "30e7dd4fcfdeff036948014a5981466e5edfa1b240fc037acd95bb4b136c9988"
+    },
+    "binary4_ovr100/seed_4002/validation_metrics.json": {
+      "size": 150460,
+      "sha256": "f076374a3b52a8e38dce2f6aa795878eebf0a558e9ce7817746318bb76f7b78a"
+    },
+    "binary4_ovr100/seed_4003/assembled_score_rows.csv": {
+      "size": 52382,
+      "sha256": "7a3ea00c83b3e4f9151f1138ff20dcfcba00efcfde043a5e1fa551e0b129c5f8"
+    },
+    "binary4_ovr100/seed_4003/assembled_scores.npz": {
+      "size": 8526,
+      "sha256": "f72f5b2c2d815a69cd4957633a2c98b4a9aa70ea4f20e07bdca40f16abc8d0c1"
+    },
+    "binary4_ovr100/seed_4003/condition_config.json": {
+      "size": 1113,
+      "sha256": "d85e7802c23521fd1061ac11d22bbac339e18e1dc89c496de5273ba7535cbbb5"
+    },
+    "binary4_ovr100/seed_4003/counterfactual_raw_rows.csv": {
+      "size": 39810,
+      "sha256": "8b6a178776c0e9d858b2eaf3bba44234dffd3d73a766132baf5c79409169c10d"
+    },
+    "binary4_ovr100/seed_4003/detectors/dishwasher/detector_config.json": {
+      "size": 929,
+      "sha256": "e88537841174fd1765c6b02d36ba7217db48513e95967b0d73c4978ba310f69d"
+    },
+    "binary4_ovr100/seed_4003/detectors/dishwasher/detector_result.json": {
+      "size": 8978,
+      "sha256": "b116df92ef3879fad3ae66eadc4c89a9240934b3ac2de912dd878c6d43c8b8a2"
+    },
+    "binary4_ovr100/seed_4003/detectors/dishwasher/model.pkl": {
+      "size": 702957,
+      "sha256": "1f42ced50aeadf195215402f28c30fe5d3ca3f1f1d2e922b4c61676102e19286"
+    },
+    "binary4_ovr100/seed_4003/detectors/dishwasher/raw_scores.npz": {
+      "size": 4687,
+      "sha256": "b387d3ce71a99bc818f3d7e4e163bd608843d16cf4fef6ececdf8839971feaaa"
+    },
+    "binary4_ovr100/seed_4003/detectors/dishwasher/test_raw_scores.csv": {
+      "size": 19414,
+      "sha256": "c167f53fc08a49f8a030cfb92dd54a14bc9e5c2ad92aa983785e1714a8cf9be7"
+    },
+    "binary4_ovr100/seed_4003/detectors/dishwasher/training_history.csv": {
+      "size": 323,
+      "sha256": "45c8465756e333e01668a7634e5044de439eb7482dd5acc4395f2344fe35fc0d"
+    },
+    "binary4_ovr100/seed_4003/detectors/dishwasher/validation_raw_scores.csv": {
+      "size": 22230,
+      "sha256": "0adbe8312926f6e4fa8f9ae634a928aa4bf168b8844f8aec39a67b2cd70d4d01"
+    },
+    "binary4_ovr100/seed_4003/detectors/dishwasher/worker_process.json": {
+      "size": 10912,
+      "sha256": "fe7b45118e2074ca4636df5b108ade6e4164352828b5680f45015c6fb0c62a7e"
+    },
+    "binary4_ovr100/seed_4003/detectors/fridge/detector_config.json": {
+      "size": 926,
+      "sha256": "937f566fa097a1bdf087e1348a8a38fd7233d637a629d98ac937a9c9c1e19b0b"
+    },
+    "binary4_ovr100/seed_4003/detectors/fridge/detector_result.json": {
+      "size": 8974,
+      "sha256": "dcd7dc90fe621d8c1be900aa57cc73f9e8b02ce609cac65efa377a4998a72a07"
+    },
+    "binary4_ovr100/seed_4003/detectors/fridge/model.pkl": {
+      "size": 702969,
+      "sha256": "ed7f067207cd408a0fe028ca17ccb5c0d4055bb83a41bb8f2cae1fc19a160b89"
+    },
+    "binary4_ovr100/seed_4003/detectors/fridge/raw_scores.npz": {
+      "size": 4553,
+      "sha256": "e07fd49b8c22ad1c2901b437c545a5434890772f864a67e85b3686c56c05911a"
+    },
+    "binary4_ovr100/seed_4003/detectors/fridge/test_raw_scores.csv": {
+      "size": 19393,
+      "sha256": "9361e37c72e217461113520c69462de29c0fec9848a5be03e2cf5f30d2738a0c"
+    },
+    "binary4_ovr100/seed_4003/detectors/fridge/training_history.csv": {
+      "size": 324,
+      "sha256": "1699a7ed677d014cf79346825fb524b7e0ed35feb49f74e0d6b8f63deeacc4bd"
+    },
+    "binary4_ovr100/seed_4003/detectors/fridge/validation_raw_scores.csv": {
+      "size": 22209,
+      "sha256": "268b69d7d43a85d6e59d873cca077fb328720bcc14a8f98dea2693f5986bff02"
+    },
+    "binary4_ovr100/seed_4003/detectors/fridge/worker_process.json": {
+      "size": 10900,
+      "sha256": "a1f8b896feac81060641ff5c3a1505ac2d06121bfd277954a2598def6c16c68b"
+    },
+    "binary4_ovr100/seed_4003/detectors/microwave/detector_config.json": {
+      "size": 929,
+      "sha256": "576f348f09a369b8e39c64c709d063f64d7a349d51bf1e91c02bb0d90d6e6b69"
+    },
+    "binary4_ovr100/seed_4003/detectors/microwave/detector_result.json": {
+      "size": 8996,
+      "sha256": "d30feb3d59ca98a98c2b362d36003a0d494533902ea2e376fa51843967fbe44b"
+    },
+    "binary4_ovr100/seed_4003/detectors/microwave/model.pkl": {
+      "size": 702957,
+      "sha256": "cbea714fcd03fe2c28bf63cd5bd737e00976dfda6494b0271f243655701b6931"
+    },
+    "binary4_ovr100/seed_4003/detectors/microwave/raw_scores.npz": {
+      "size": 4256,
+      "sha256": "1be4367ae04e168eddc7b7e3b3d212209ee9cd344dee297fa1932bcd311264a1"
+    },
+    "binary4_ovr100/seed_4003/detectors/microwave/test_raw_scores.csv": {
+      "size": 19267,
+      "sha256": "648d23ffd8cc9cd2430c5af6b3dccc4db8aa2be793cf86d16f3054c0b291ffef"
+    },
+    "binary4_ovr100/seed_4003/detectors/microwave/training_history.csv": {
+      "size": 322,
+      "sha256": "0120c05cda40da1b7882f0334889cd6dd6bf3f1b4c3bd8a9f729dd314ef6c721"
+    },
+    "binary4_ovr100/seed_4003/detectors/microwave/validation_raw_scores.csv": {
+      "size": 22083,
+      "sha256": "91de571f8a85058cefda2501015212f2c10d8b18332cf47ba48cb9a1f8f39b0f"
+    },
+    "binary4_ovr100/seed_4003/detectors/microwave/worker_process.json": {
+      "size": 10928,
+      "sha256": "33c31408a8c37d1ad51a3e3346e3c1d551275508202ccb79b6c8f132f8bec208"
+    },
+    "binary4_ovr100/seed_4003/inactive_device_cross_talk.csv": {
+      "size": 198222,
+      "sha256": "1b21d9cdd693f2aebcb9f820ce4836936dc30aedf1b33ceb0a2b490434246d83"
+    },
+    "binary4_ovr100/seed_4003/paired_comparison.csv": {
+      "size": 5981403,
+      "sha256": "8e6ae51aee282e03b03c89062b6a5c8699c46ba72e2934d2daf18ce7645ce91a"
+    },
+    "binary4_ovr100/seed_4003/predictions.npz": {
+      "size": 9847,
+      "sha256": "a7fcffd25047268c477a20226b54f055fe0333284d052051768583733bc4a2ed"
+    },
+    "binary4_ovr100/seed_4003/seed_result.json": {
+      "size": 349394,
+      "sha256": "71102a6035b77b01bb50d8859b7b2135e1a32ddce02891832a7c25ac3550e4b9"
+    },
+    "binary4_ovr100/seed_4003/test_metrics.json": {
+      "size": 149866,
+      "sha256": "ad796b276e49ef5158befbf9a7c78027959fead6462a22d8fff147836c9bc2ab"
+    },
+    "binary4_ovr100/seed_4003/thresholds.json": {
+      "size": 4200,
+      "sha256": "d206db3387ec321cc70680944817dfb89edcfab071bd70032a67db8b7c584034"
+    },
+    "binary4_ovr100/seed_4003/validation_metrics.json": {
+      "size": 150389,
+      "sha256": "34f529c6b6c77889d88ca9819181ec31687af0f21e3accb2d8972ac2da9dd484"
+    },
+    "binary4_ovr100/seed_4004/assembled_score_rows.csv": {
+      "size": 52807,
+      "sha256": "8f2454aed6c3e697d6b0e667119b486d41c4fc57700f17d924826cb12512699a"
+    },
+    "binary4_ovr100/seed_4004/assembled_scores.npz": {
+      "size": 8727,
+      "sha256": "638fd668a6eb294ee0c7a7e807e5b83e1ad9bcaf90c07d999664c28dae5e0520"
+    },
+    "binary4_ovr100/seed_4004/condition_config.json": {
+      "size": 1113,
+      "sha256": "ea1a9e888975c4a8c94a2d03a8cbfc580688dd6875dae16968dbc150e70f4d7d"
+    },
+    "binary4_ovr100/seed_4004/counterfactual_raw_rows.csv": {
+      "size": 41145,
+      "sha256": "cd25f1fa762a9165b0fdbfd37af51515851a2c5077b7471ad007d8268a408c67"
+    },
+    "binary4_ovr100/seed_4004/detectors/dishwasher/detector_config.json": {
+      "size": 930,
+      "sha256": "6f57380172967cb99cd53a8c8a6ff751c7864c778def590eedeebadfba89ef6d"
+    },
+    "binary4_ovr100/seed_4004/detectors/dishwasher/detector_result.json": {
+      "size": 8979,
+      "sha256": "c78ee1cc0ed9ca503e73404104031428827ce6adbf6bdf9b06b1487c0a9d2ba4"
+    },
+    "binary4_ovr100/seed_4004/detectors/dishwasher/model.pkl": {
+      "size": 702969,
+      "sha256": "63d54cd824375ce205eb9f6b71b40b9943e76845e1196c58c36576dd3c143a03"
+    },
+    "binary4_ovr100/seed_4004/detectors/dishwasher/raw_scores.npz": {
+      "size": 4808,
+      "sha256": "26320794064fade696e994858e7556a40209a6b383155acd652a85a2324ccd70"
+    },
+    "binary4_ovr100/seed_4004/detectors/dishwasher/test_raw_scores.csv": {
+      "size": 19371,
+      "sha256": "5da41d108f1ec6f3fe40c7ebac07fe0ac2d9b7dd9a9f1b6e8eea9c7a7bc07ab5"
+    },
+    "binary4_ovr100/seed_4004/detectors/dishwasher/training_history.csv": {
+      "size": 322,
+      "sha256": "a916c3a425114a0b75df9040d9cecd3fefa1f1fd4a280d978a4dcb5eec97a6dd"
+    },
+    "binary4_ovr100/seed_4004/detectors/dishwasher/validation_raw_scores.csv": {
+      "size": 22165,
+      "sha256": "9c3a2a739c437186543736aef715960422efe66d458b07420e64f842e0e29718"
+    },
+    "binary4_ovr100/seed_4004/detectors/dishwasher/worker_process.json": {
+      "size": 10913,
+      "sha256": "261e4b02317f0a3d5fe23205722f7808becabcaf7d537e8b2271e76d43fcaa3a"
+    },
+    "binary4_ovr100/seed_4004/detectors/fridge/detector_config.json": {
+      "size": 926,
+      "sha256": "8078eae7883901b9c550f147c3b2cce74a2a3b8fb447de754a2a498c5e2c65e1"
+    },
+    "binary4_ovr100/seed_4004/detectors/fridge/detector_result.json": {
+      "size": 8975,
+      "sha256": "ef74b913c818939c6e975527e1aca050de53c901cda6ff7aa215958cea2c68a7"
+    },
+    "binary4_ovr100/seed_4004/detectors/fridge/model.pkl": {
+      "size": 702968,
+      "sha256": "25b70c2591596e825317272551f9ea6f57f244b1d485dc0512effb4970deeff5"
+    },
+    "binary4_ovr100/seed_4004/detectors/fridge/raw_scores.npz": {
+      "size": 4529,
+      "sha256": "29c54ce742f953eaaf61123cd01ab2b9d0d17262ed669fa8489607739ad3b696"
+    },
+    "binary4_ovr100/seed_4004/detectors/fridge/test_raw_scores.csv": {
+      "size": 19389,
+      "sha256": "e61090f81bd0be66ef7897bcb4425fd864d2d23e9fc209b40cac123b95582c55"
+    },
+    "binary4_ovr100/seed_4004/detectors/fridge/training_history.csv": {
+      "size": 324,
+      "sha256": "d9ac319ac4fa2e9627a756bb83d8627a28e9b25fb7962f4a07e54d93e11856de"
+    },
+    "binary4_ovr100/seed_4004/detectors/fridge/validation_raw_scores.csv": {
+      "size": 22221,
+      "sha256": "432982e4fe43002ecd145e28f6b6421bc48b86069d672501b368bd69596ad2a2"
+    },
+    "binary4_ovr100/seed_4004/detectors/fridge/worker_process.json": {
+      "size": 10901,
+      "sha256": "1d1c2806b35713cdce6b3019c4ba49dbb0a4520880ed042e313e61e48a2dd149"
+    },
+    "binary4_ovr100/seed_4004/detectors/microwave/detector_config.json": {
+      "size": 928,
+      "sha256": "4207df9936052641cb886f675f36d74a23d621b2a53588266c3ac74fe6a5b90d"
+    },
+    "binary4_ovr100/seed_4004/detectors/microwave/detector_result.json": {
+      "size": 8977,
+      "sha256": "11dbfe8d15ea39f177cce6a683fc0006255a1ca9d889bf081b8a502cc68cfbf3"
+    },
+    "binary4_ovr100/seed_4004/detectors/microwave/model.pkl": {
+      "size": 702957,
+      "sha256": "60ee12b464093fa8d5128c7899c6bed3c481d97f1aae44efc2a04ec9d131b244"
+    },
+    "binary4_ovr100/seed_4004/detectors/microwave/raw_scores.npz": {
+      "size": 4460,
+      "sha256": "a8e0c3a4d9743c9a3b0c7966b76c07b0b5804979fc959c3e72198288c964ac0c"
+    },
+    "binary4_ovr100/seed_4004/detectors/microwave/test_raw_scores.csv": {
+      "size": 19534,
+      "sha256": "fcb01465996ae5f016f223729e98c9d294ca2aed6a892294890af705ef59e104"
+    },
+    "binary4_ovr100/seed_4004/detectors/microwave/training_history.csv": {
+      "size": 324,
+      "sha256": "f31fb9ab6d46dd9f5a9874fa7572be7bf15bce4d595aaeaf425868307b384e72"
+    },
+    "binary4_ovr100/seed_4004/detectors/microwave/validation_raw_scores.csv": {
+      "size": 22341,
+      "sha256": "a23879e6d212a963a0746d66895fa2702a9d3d951f77983389eb214fd4586f57"
+    },
+    "binary4_ovr100/seed_4004/detectors/microwave/worker_process.json": {
+      "size": 10909,
+      "sha256": "058f6ff027651db10dcbc44e54550203c7f2edd340a5da1a2cfcb5ad9d54f22d"
+    },
+    "binary4_ovr100/seed_4004/inactive_device_cross_talk.csv": {
+      "size": 199299,
+      "sha256": "ad6fd883d4b94f26de453705be44c2dd18edb8f50668c79a93f0fde13480d16e"
+    },
+    "binary4_ovr100/seed_4004/paired_comparison.csv": {
+      "size": 5978684,
+      "sha256": "6097f823db6aee958210c7ec305e975f7e822a092e3eb5f440c57e1ba7ce1d7f"
+    },
+    "binary4_ovr100/seed_4004/predictions.npz": {
+      "size": 9696,
+      "sha256": "a7a6e8734104c55625643388b547041dfbe28502fe2ec64205a6af6080548efb"
+    },
+    "binary4_ovr100/seed_4004/seed_result.json": {
+      "size": 348734,
+      "sha256": "48e86439c4811eac835de27c95fffa88b3c5ca77b780679618fde0e5dd14512a"
+    },
+    "binary4_ovr100/seed_4004/test_metrics.json": {
+      "size": 149628,
+      "sha256": "fa443bd61c97b6ea301c32996551e36e0d428baaf8e339db7d781e58e942516f"
+    },
+    "binary4_ovr100/seed_4004/thresholds.json": {
+      "size": 4225,
+      "sha256": "63a60666ed830ff6f293b5b5e31fad0aee49bebd346c38f261cb81181025e1f3"
+    },
+    "binary4_ovr100/seed_4004/validation_metrics.json": {
+      "size": 150007,
+      "sha256": "1fa042245f48b4c538940e79e1d54dc68bb62ebbf369bad351aaef04657112f2"
+    },
+    "binary4_ovr100/seed_4005/assembled_score_rows.csv": {
+      "size": 52441,
+      "sha256": "da0ded439dfb49743bdacccfe762e521bb9c25477841232865f3490c96f3ef72"
+    },
+    "binary4_ovr100/seed_4005/assembled_scores.npz": {
+      "size": 7919,
+      "sha256": "12dc7396525ef60bcb02281c1fa7bd9b0bedf51231c55db1ee9526fb8116556e"
+    },
+    "binary4_ovr100/seed_4005/condition_config.json": {
+      "size": 1113,
+      "sha256": "08e18e4dff7f491d318ced6894702c0a193d231b8ede908c7f6c13845494483e"
+    },
+    "binary4_ovr100/seed_4005/counterfactual_raw_rows.csv": {
+      "size": 39851,
+      "sha256": "436554c0a31812b393fd0d3c410cae06ec564b45c6f6c0dc9c3d8c6894de9c53"
+    },
+    "binary4_ovr100/seed_4005/detectors/dishwasher/detector_config.json": {
+      "size": 930,
+      "sha256": "21eb3b4ff9db5aeafe5131c599cd55ebb2b19669421d7e49dd367975f068f75f"
+    },
+    "binary4_ovr100/seed_4005/detectors/dishwasher/detector_result.json": {
+      "size": 8983,
+      "sha256": "c199f0045def9c26f7ea6c0c89612b81e07b8636e652ee8ce35321ad24fa3d91"
+    },
+    "binary4_ovr100/seed_4005/detectors/dishwasher/model.pkl": {
+      "size": 702957,
+      "sha256": "42f8b90c74b0f714830c37f0d306767dba83f90a062e05c4c8ba37db6cb42d1e"
+    },
+    "binary4_ovr100/seed_4005/detectors/dishwasher/raw_scores.npz": {
+      "size": 4479,
+      "sha256": "61a36fcf38b8742e3bb345509bf487d6c1be9844ee2bb7465b8302ba0933c818"
+    },
+    "binary4_ovr100/seed_4005/detectors/dishwasher/test_raw_scores.csv": {
+      "size": 19320,
+      "sha256": "ba048c3837907f027657f1abf723f3f254e106ee9b323b43bc8ba73f7bc469f6"
+    },
+    "binary4_ovr100/seed_4005/detectors/dishwasher/training_history.csv": {
+      "size": 319,
+      "sha256": "717807103cc0a21efd08cc99d4e27644a89cc6869c16501c08b43747e4644ab9"
+    },
+    "binary4_ovr100/seed_4005/detectors/dishwasher/validation_raw_scores.csv": {
+      "size": 22082,
+      "sha256": "17eed8694a1a9de197ee965c9566ce4fe3d24572ba324a1a5952837a27c6fed5"
+    },
+    "binary4_ovr100/seed_4005/detectors/dishwasher/worker_process.json": {
+      "size": 10917,
+      "sha256": "5841ae17569055dfdb950a7488f36016c5f07d0c60b23675deaa64ac00a5b724"
+    },
+    "binary4_ovr100/seed_4005/detectors/fridge/detector_config.json": {
+      "size": 925,
+      "sha256": "80606ee5038eaddee20be0180fdd571d56de6bbd40c8139189aa95d01b63ada0"
+    },
+    "binary4_ovr100/seed_4005/detectors/fridge/detector_result.json": {
+      "size": 8978,
+      "sha256": "257d9db2a89acd5727ebb74e05ae6fc271f8d6e9791338a7a6b7433f1ed39d7e"
+    },
+    "binary4_ovr100/seed_4005/detectors/fridge/model.pkl": {
+      "size": 702957,
+      "sha256": "70d8b2fcae9696a2c095ddc2cdf5f8f32dec6340146549738478c31b81004915"
+    },
+    "binary4_ovr100/seed_4005/detectors/fridge/raw_scores.npz": {
+      "size": 4246,
+      "sha256": "10dfcbde91a7c487d0b7086ffb00a46882782cafdd4ce76efca742a90302ed4b"
+    },
+    "binary4_ovr100/seed_4005/detectors/fridge/test_raw_scores.csv": {
+      "size": 19413,
+      "sha256": "510521ef80fd222ea4659197e3acc5ca812c43b7cf338dd73c67590595367a26"
+    },
+    "binary4_ovr100/seed_4005/detectors/fridge/training_history.csv": {
+      "size": 310,
+      "sha256": "01003f0b5bcf99201ebb02ac3ee9b15a3c0219df2f4407a370f4e24a740c436c"
+    },
+    "binary4_ovr100/seed_4005/detectors/fridge/validation_raw_scores.csv": {
+      "size": 22241,
+      "sha256": "5ae98f5805d7cb0029eeb919eb10256d2a0612289aef792c366ba92fb5d5b82d"
+    },
+    "binary4_ovr100/seed_4005/detectors/fridge/worker_process.json": {
+      "size": 10904,
+      "sha256": "c44e8b4a6d566cbc43025f5fec8a7c07aecb1bfed1f4b3272b35ddd74d04f032"
+    },
+    "binary4_ovr100/seed_4005/detectors/microwave/detector_config.json": {
+      "size": 929,
+      "sha256": "3493621aab24f29551e87f2cc3516dfa9daacddfe9bffddaf356786b87b9bc1e"
+    },
+    "binary4_ovr100/seed_4005/detectors/microwave/detector_result.json": {
+      "size": 8987,
+      "sha256": "43b0be254b670d27e691e1c9556441706233b88b6a05865a01f4153761077952"
+    },
+    "binary4_ovr100/seed_4005/detectors/microwave/model.pkl": {
+      "size": 702957,
+      "sha256": "c8e34c25e15012c285f0e0484cf16917b8bb6b97b5b426e34d4a2a41cf3ea0b3"
+    },
+    "binary4_ovr100/seed_4005/detectors/microwave/raw_scores.npz": {
+      "size": 4264,
+      "sha256": "09e879fff758dadb95e24bf31d1c237e27020850f70984310783cfc46804c55d"
+    },
+    "binary4_ovr100/seed_4005/detectors/microwave/test_raw_scores.csv": {
+      "size": 19355,
+      "sha256": "fb9784b97cb27d13ea080c529ad1ff0c8250bb6a836b630b69d29c66ef54add3"
+    },
+    "binary4_ovr100/seed_4005/detectors/microwave/training_history.csv": {
+      "size": 322,
+      "sha256": "a368aabcae1ee0f656bc6cb870e651ab8d9cb2debcc2162ef3a13aad97435fd7"
+    },
+    "binary4_ovr100/seed_4005/detectors/microwave/validation_raw_scores.csv": {
+      "size": 22244,
+      "sha256": "8c57d0ba09fe5da1c018501a237c07ea0b7f6697f39728a67b96bdac21da1e77"
+    },
+    "binary4_ovr100/seed_4005/detectors/microwave/worker_process.json": {
+      "size": 10919,
+      "sha256": "3f9736ab014cf26298ffa3e44f73d613280c0415d2307036a221387054d60e01"
+    },
+    "binary4_ovr100/seed_4005/inactive_device_cross_talk.csv": {
+      "size": 198207,
+      "sha256": "45366d097b9596d3ffe735e2e2a103c9e7430453d53af5997ebcfd8d55135b1c"
+    },
+    "binary4_ovr100/seed_4005/paired_comparison.csv": {
+      "size": 5982690,
+      "sha256": "bd3314c18a1fcc38acbfd135869a5780ad0c5f0d4a34486e2b0aeab63c8711f5"
+    },
+    "binary4_ovr100/seed_4005/predictions.npz": {
+      "size": 9983,
+      "sha256": "eb5873a434fe29e399330838a814f8c81d27bf13b34ccac6820401f950e70f33"
+    },
+    "binary4_ovr100/seed_4005/seed_result.json": {
+      "size": 348863,
+      "sha256": "ca23a4ef17531820294241a33dcf8f1179905224d54165f3d39f63a53fa80996"
+    },
+    "binary4_ovr100/seed_4005/test_metrics.json": {
+      "size": 150303,
+      "sha256": "3a093675f146fbd42e7fc8293aec7f7f6e0f850fa3174b39f549c626c97dc54d"
+    },
+    "binary4_ovr100/seed_4005/thresholds.json": {
+      "size": 4217,
+      "sha256": "46ff0cde4e296e44aff0edaa95e549373e6d3dc78f8576bd2852e1e979e515af"
+    },
+    "binary4_ovr100/seed_4005/validation_metrics.json": {
+      "size": 149435,
+      "sha256": "227c6dcd4fc71095afc332280ffee4ac45db912f8550d87e4ca5768f1e2c6212"
+    },
+    "binary4_ovr50_total_capacity_matched/condition_config.json": {
+      "size": 1436,
+      "sha256": "082f8be5b1d48ca4e213b3b275dbf93f7857a5fdd41ff55f050c8e8f5d529002"
+    },
+    "binary4_ovr50_total_capacity_matched/condition_summary.csv": {
+      "size": 1151794,
+      "sha256": "c85e7be33a6adc3d3dce03e9fcea2b51307e8ba6d19d5c87bf14d887b27f8a4b"
+    },
+    "binary4_ovr50_total_capacity_matched/condition_summary.json": {
+      "size": 4661127,
+      "sha256": "186c7b2fb0b2357889494b815788599d7ce968cdeca2722bcd7257753b48ebf9"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/assembled_score_rows.csv": {
+      "size": 51107,
+      "sha256": "9b99d40130f5303ca083b03504273610e8caad8b7ef19c944c95ace6403823d1"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/assembled_scores.npz": {
+      "size": 6243,
+      "sha256": "d7eaa4947884d46f58a5c6113af4a8a0259de607eeba70b88c95910c3f58fcf6"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/condition_config.json": {
+      "size": 1155,
+      "sha256": "2bf257482aaaccfe8e7c1bfc40db508c1fcf2c988ecaa60610a686fc1d68eddc"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/counterfactual_raw_rows.csv": {
+      "size": 37395,
+      "sha256": "bf99ab76b2d5e4a9431bb1122195a1aa24a4a1653e3db02625cf6bcd66422c98"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/detectors/dishwasher/detector_config.json": {
+      "size": 973,
+      "sha256": "8b51a3a009f8ee8c40c14a74a4b2bbadb9f7756d7eef632270f43e55ac7cfc4d"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/detectors/dishwasher/detector_result.json": {
+      "size": 9040,
+      "sha256": "c73b5833a73e918112f6ae8be983f9d00e242592b6d2cfcd3c32ad32fd01e970"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/detectors/dishwasher/model.pkl": {
+      "size": 366349,
+      "sha256": "1312753e2d811b2c690de35f0c44188541ac3773ffa8e1080dcbccc9a32b73a5"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/detectors/dishwasher/raw_scores.npz": {
+      "size": 3745,
+      "sha256": "dfcc2a1b1c8901c7f5109da18ff1013ae7b79bf229a26be1f10fdb3dc48d391d"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/detectors/dishwasher/test_raw_scores.csv": {
+      "size": 19177,
+      "sha256": "629647cf7ec81283cd4db23e46a32cf2e4a02bbfae745a0159fb1d9593af13b5"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/detectors/dishwasher/training_history.csv": {
+      "size": 322,
+      "sha256": "8817ef77226708f06f5977ca16965ac28fff5b1b22d71d8c14468955af44d847"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/detectors/dishwasher/validation_raw_scores.csv": {
+      "size": 21963,
+      "sha256": "1f7beb0f330a8f2291dc1d13dee81a462d5b32fdd06d90c0b04ae58643912c94"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/detectors/dishwasher/worker_process.json": {
+      "size": 11018,
+      "sha256": "b4ed897983959af765658f61c1ba99a6ff0686e73781d2b3f2baa75fd511f845"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/detectors/fridge/detector_config.json": {
+      "size": 969,
+      "sha256": "1c9f707648951564f95edd254436453f672e224331d5ebecd3b58a201091816f"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/detectors/fridge/detector_result.json": {
+      "size": 9037,
+      "sha256": "66b36679eb9ed144dc15ae9aab69d891bc25a72544bfb0541618070b3bbd26bd"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/detectors/fridge/model.pkl": {
+      "size": 366361,
+      "sha256": "3f1742b6eeca4c51da354732326ea231b8fa52eaa957c946df1b1aced2780854"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/detectors/fridge/raw_scores.npz": {
+      "size": 3706,
+      "sha256": "44994e4ee554a97b7b485e6b99d7de4d32fc9dd09639d7b5d8c8c38e5373e4ca"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/detectors/fridge/test_raw_scores.csv": {
+      "size": 19107,
+      "sha256": "dd6b6f05eb2dfe74b446fcf66ace86658f799fcdb5711612edebb94e1bf287dc"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/detectors/fridge/training_history.csv": {
+      "size": 336,
+      "sha256": "60d38815fa9f33b43cbf69594745960c5d4a8d8d5e7fc8b89806603eaeab67df"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/detectors/fridge/validation_raw_scores.csv": {
+      "size": 21978,
+      "sha256": "69d8398a48f8e6efeb43b341c57ea614bb038684305cf8944b5cb67275e459c8"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/detectors/fridge/worker_process.json": {
+      "size": 11007,
+      "sha256": "0e72e9dd1e9caeb37c201040acad8e4d29572415a2a24c16b80e6d83e2720017"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/detectors/microwave/detector_config.json": {
+      "size": 971,
+      "sha256": "9b8e7964571d3ef5a1e1a9664d6462f155db6d53cbd8e2704a1ab993d733b198"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/detectors/microwave/detector_result.json": {
+      "size": 9049,
+      "sha256": "9aebcf6b1ff65705a8994f156975ee7b084e3241a9fbaf0e0bc8340587b6b3de"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/detectors/microwave/model.pkl": {
+      "size": 366348,
+      "sha256": "b4b6225cd2a439ab63afec67097fb6fcb2112a6cdc422d7a979d08408fb2104a"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/detectors/microwave/raw_scores.npz": {
+      "size": 3588,
+      "sha256": "74ae85c0dba8d39f7f450240de927e958b09c61318bd65a9df8004daeaf30c54"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/detectors/microwave/test_raw_scores.csv": {
+      "size": 19136,
+      "sha256": "8cc920fddcbefc804a5f47ce2e75a7f7ef1b05eda15223ca070ed65168c16374"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/detectors/microwave/training_history.csv": {
+      "size": 368,
+      "sha256": "8bdb3c8951e23ac9a773c667fb3efc4d3d1d9fdb74cb3e70bb4555922d8b1548"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/detectors/microwave/validation_raw_scores.csv": {
+      "size": 21960,
+      "sha256": "6576b4057e9d36c4d36932b621e7f585122388ad6e76f320ddfda184dc042844"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/detectors/microwave/worker_process.json": {
+      "size": 11025,
+      "sha256": "c9e3f699917d47f7ef3fbc06be220befbc3b92d97e114cc812894d82ae016206"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/inactive_device_cross_talk.csv": {
+      "size": 195607,
+      "sha256": "2d75278d578b26fcf7397cbb0e1fd804591cab118e38c082cc3fc7d0e66ae372"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/paired_comparison.csv": {
+      "size": 6950452,
+      "sha256": "08defa26ff4cf4456d56b6c9d49805dfbdcd366cf7602563474288672a63fdf6"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/predictions.npz": {
+      "size": 9690,
+      "sha256": "dea34b155114177518fa26b86a0da2765bf41e8ee27771eef1ab0406d0e10ffc"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/seed_result.json": {
+      "size": 346018,
+      "sha256": "6301f267a23e144c3c5f4163575a10982b00397652871c8bf5b168eac332f23e"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/test_metrics.json": {
+      "size": 148792,
+      "sha256": "793333a31845d6909c5f2cae61097919f91c93b54022234259effc861923b71f"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/thresholds.json": {
+      "size": 4190,
+      "sha256": "25ce79cf573cf8257d3bb9c257195d54ccf084638f517903e92a75f03e906761"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4001/validation_metrics.json": {
+      "size": 148032,
+      "sha256": "7017a1368f5ef6d710380d2242e1dbadb74122a1919051c87b80a664ec98beda"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/assembled_score_rows.csv": {
+      "size": 51195,
+      "sha256": "5381965e78b7913853eb4be9dc10fdb327e521b6a6f51f992f33a272694a327d"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/assembled_scores.npz": {
+      "size": 6192,
+      "sha256": "11d4a032c5a5873d1ea786f1f09bc434de23907f649ee309fac5ed92ffff987f"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/condition_config.json": {
+      "size": 1156,
+      "sha256": "ddeb74357621fdfe66fed90f0a7c9f61bafa06d571ebefce21d3ba37b64b24aa"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/counterfactual_raw_rows.csv": {
+      "size": 37524,
+      "sha256": "6047d9806de0253df084d6bf571e023c7927a2a13964ab8cd86bba596904b3f9"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/detectors/dishwasher/detector_config.json": {
+      "size": 973,
+      "sha256": "d6f101df7d37e5eacceceec756bcc1d1dbf3e66bd7c86e0ee0d57331ed67ed62"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/detectors/dishwasher/detector_result.json": {
+      "size": 9039,
+      "sha256": "6c81fa576353611e3f4593408e1b6e23d6e7a010171b6d5d8a8de6100b47aacb"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/detectors/dishwasher/model.pkl": {
+      "size": 366360,
+      "sha256": "e30347e41b7c4e1bc236e7a789d69e2561da726987f5f52f5a44c2b9edb7e40d"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/detectors/dishwasher/raw_scores.npz": {
+      "size": 4037,
+      "sha256": "450b0fc277d51cdea9d46cb1a22aeca87c37952566233959ab3bc1989c3ae5a4"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/detectors/dishwasher/test_raw_scores.csv": {
+      "size": 19201,
+      "sha256": "6a0338ee9952e19ddb70a4ec3cd6580b99295851ca25be41ce095f6f764196c0"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/detectors/dishwasher/training_history.csv": {
+      "size": 336,
+      "sha256": "77a6dc6f5b73e57c31115f682cef80f67261e8ccde465910cbd038a7163f4da5"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/detectors/dishwasher/validation_raw_scores.csv": {
+      "size": 22011,
+      "sha256": "500772361ab9c7ca902bb651243461e77a84d48c145106bdc03c3c033ff92b71"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/detectors/dishwasher/worker_process.json": {
+      "size": 11017,
+      "sha256": "cbf8f71532f14a1bc67e923296245d3777f6a62a21fd6038db8e1d68e2811667"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/detectors/fridge/detector_config.json": {
+      "size": 969,
+      "sha256": "013c8fd7de12d56ad31ec3a613f64c64ebd82c9b94712bdc6f1ace02bf021bb6"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/detectors/fridge/detector_result.json": {
+      "size": 9021,
+      "sha256": "c803e1697efb434e859bd1f61cd4b3c3019a85fefd79be8466e81a2570e427ad"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/detectors/fridge/model.pkl": {
+      "size": 366360,
+      "sha256": "346194034046585430396526b21732fe7fa393851846248d6461a02cbc0a675f"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/detectors/fridge/raw_scores.npz": {
+      "size": 3581,
+      "sha256": "9d07742fd158900451ddffd84ea0b2b84618e790153b74fc79442cd88082cc17"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/detectors/fridge/test_raw_scores.csv": {
+      "size": 19146,
+      "sha256": "60bd27eaaef272ff08797ab18aa483184cff2d84b103ae3ba7ff4b1948205060"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/detectors/fridge/training_history.csv": {
+      "size": 355,
+      "sha256": "5bc22c5c9a47120c03137ce6e5ab9088e0aa51b9d141a06dd3da16938b18a7be"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/detectors/fridge/validation_raw_scores.csv": {
+      "size": 22062,
+      "sha256": "8e133081951e9ff8b8e144cb636c7315b8de754733bc888b9b1761c0181d674f"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/detectors/fridge/worker_process.json": {
+      "size": 10991,
+      "sha256": "360a9c8ec29d79d51c90aa76a959708c7b6da26a28d16596013ddbfa1dde39e7"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/detectors/microwave/detector_config.json": {
+      "size": 972,
+      "sha256": "99d75d3f68da9908964b96c6d1c4a7777bb20aa0c28b8400c651d140d7e90744"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/detectors/microwave/detector_result.json": {
+      "size": 9037,
+      "sha256": "d95b2eb3dff16ee634dd7cae767a4fde12e55ec26ba69f38895920ad21c42417"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/detectors/microwave/model.pkl": {
+      "size": 366361,
+      "sha256": "2d9b7aad2e9be38f0cd40fe237c49c11aadb45786d7b32c8dba2274831b99a0f"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/detectors/microwave/raw_scores.npz": {
+      "size": 3441,
+      "sha256": "c55a864c7cb89e87568fd4ac9d5cbc6353613b2b2d4ea79f3b81fe636c8f6e58"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/detectors/microwave/test_raw_scores.csv": {
+      "size": 19079,
+      "sha256": "f0f89b7939e3637c782350a05fed2ab47858d760060bd329f58ce66f46aa1abd"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/detectors/microwave/training_history.csv": {
+      "size": 338,
+      "sha256": "06d27f797e15539ce23220aa176fafeda8dbdb2035ce487928e03591330c3b1b"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/detectors/microwave/validation_raw_scores.csv": {
+      "size": 21910,
+      "sha256": "f625f14937e71f70f5d5a5e29d13bb0930c368d6a70e4e4cff12e3266d81d8c4"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/detectors/microwave/worker_process.json": {
+      "size": 11013,
+      "sha256": "21180a1a465a9530dd49cd9d8d5ea89f57fad8c9dfe588c0e5282b7ae92d26d1"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/inactive_device_cross_talk.csv": {
+      "size": 196735,
+      "sha256": "e1557ae96c2156ea5d4cba51a2ee9404def36b8093374ed5ebc1bc22190ee5ad"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/paired_comparison.csv": {
+      "size": 6946016,
+      "sha256": "d3efcdb43e8a27d895d9b2859eb13998b47ee7f92f37fc1ae0745db9afec712a"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/predictions.npz": {
+      "size": 9775,
+      "sha256": "bc14c1a6238cf9965e11a2f0b40300daf67619c913c81ae230f77c7c6d09a4a1"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/seed_result.json": {
+      "size": 346683,
+      "sha256": "add1c1af8ca2eb24febe7768e706035ad1c8ac1ee090c1255f3fa8b587fad7e0"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/test_metrics.json": {
+      "size": 149035,
+      "sha256": "cda8533520842b685ad9c5a7b9f9bb13a2659e7dd33b1478be74b4f9d16d7fc7"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/thresholds.json": {
+      "size": 4220,
+      "sha256": "c4703c9277b065d9bf122077bb9412101532919f8b509e1d14ee2d2d22393048"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4002/validation_metrics.json": {
+      "size": 148438,
+      "sha256": "e1b22d83727ef3c9db7d149497b0813ef6a0359fc1df5d28938735ee6f92a363"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/assembled_score_rows.csv": {
+      "size": 51117,
+      "sha256": "3d797e711fb9e7590b730726e1c2d724a49ad0190dc93e51e7a754c804485ccb"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/assembled_scores.npz": {
+      "size": 6316,
+      "sha256": "39a75c85a30de256b52abdbcec331f919ef88020dc662220f5630f09ac595d3a"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/condition_config.json": {
+      "size": 1155,
+      "sha256": "b8d4692a9393aa9bacae65ac404a83bc7394bc2e79be7534dc6a04fee8d90457"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/counterfactual_raw_rows.csv": {
+      "size": 36870,
+      "sha256": "d24cd59194e92bf60627d9ff2804534f022e73a9101a64f72af8ff75811b8c45"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/detectors/dishwasher/detector_config.json": {
+      "size": 972,
+      "sha256": "a0744df97cdc093273ba558ffdbda7099fc97a62f0d2de774a3963405499c273"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/detectors/dishwasher/detector_result.json": {
+      "size": 9040,
+      "sha256": "40b75be04fbb860f2798c9171ae1583ff0c48c05ad51e7c304d3ecf7b34b4dd3"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/detectors/dishwasher/model.pkl": {
+      "size": 366349,
+      "sha256": "e0bafdd74e90f13f3b1ee5af171b1cb83c8cd5c94af8c521d7bdee330b69abfa"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/detectors/dishwasher/raw_scores.npz": {
+      "size": 4295,
+      "sha256": "9761df4f28945258b09e41dabcdb87dda03972bcf01d06554929f296100e718c"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/detectors/dishwasher/test_raw_scores.csv": {
+      "size": 19236,
+      "sha256": "054a8df180c26f708342b2f62b5f0d30d6abe16bbe75f3208757cfb5f099e199"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/detectors/dishwasher/training_history.csv": {
+      "size": 322,
+      "sha256": "9188f466564b15dd300ef5db812d8c4b965eb1a063475e87ab598fad2fca0cc8"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/detectors/dishwasher/validation_raw_scores.csv": {
+      "size": 22054,
+      "sha256": "6c5e8b0fa49263dffc362ac8484b56294519e73973445a6cd5a6bf2177cd170f"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/detectors/dishwasher/worker_process.json": {
+      "size": 11018,
+      "sha256": "248819c48fbf046a6f85fbbe1475d1f0748a85f625e0d5c083bbc23eee9ef495"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/detectors/fridge/detector_config.json": {
+      "size": 969,
+      "sha256": "30efbf52c63c13c46e3fd869354310f02ef717907afa9681572fd053107e2635"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/detectors/fridge/detector_result.json": {
+      "size": 9047,
+      "sha256": "e915d1d33166226798d401d7608b3c91cb7a6c7d076bb1d087668d60b0e1ef4f"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/detectors/fridge/model.pkl": {
+      "size": 366361,
+      "sha256": "6c54b4d5cd36978ab2503656d55fae3c9184feffc9546060e80afe0f1de8ec0e"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/detectors/fridge/raw_scores.npz": {
+      "size": 3368,
+      "sha256": "d9ade9af287fa07eca99dffc3e7a24520af1b94e03725fe2528d5dfb5a3841a9"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/detectors/fridge/test_raw_scores.csv": {
+      "size": 19094,
+      "sha256": "7b9b31266a25403f5871667120d336fc7b9e44de915edff1a0e8fe46cf00a991"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/detectors/fridge/training_history.csv": {
+      "size": 365,
+      "sha256": "4979eceecfaf70ef294dfa5709822bb58a3bf0cbbfde625227f9849c4f62a849"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/detectors/fridge/validation_raw_scores.csv": {
+      "size": 21932,
+      "sha256": "246fbf0b67c494da871f3bcdabec2bdef0ac2672dc62d289a6b0172398df1aa4"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/detectors/fridge/worker_process.json": {
+      "size": 11017,
+      "sha256": "fe162b9c147bc79f28756c93cdb553c24965cc60924165608fb2c5cdf6c537ba"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/detectors/microwave/detector_config.json": {
+      "size": 972,
+      "sha256": "49ff5ef096af589cb8101530f6484c3acc4603eff6ca805094a5128c18f4812b"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/detectors/microwave/detector_result.json": {
+      "size": 9030,
+      "sha256": "65254023d82ed308c7850ae7906febdf251b9eb3f55e0a2ca99c0462dc9a14a8"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/detectors/microwave/model.pkl": {
+      "size": 366348,
+      "sha256": "bd90de970db28deef0885e448a1de897308184e8204ddac1494359a3f07f5325"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/detectors/microwave/raw_scores.npz": {
+      "size": 3543,
+      "sha256": "ecb22c4bc9f28fa9285e605767a7d7e6221f864e62c3e18cdc77953bd4909151"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/detectors/microwave/test_raw_scores.csv": {
+      "size": 19097,
+      "sha256": "710f7c3d932a0868315da1654ad7c56d56ed3456e5c9a0704b496062ca889b91"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/detectors/microwave/training_history.csv": {
+      "size": 338,
+      "sha256": "ec2f701be44600cdb0406dde9d3d326679e41ae8dfdcc88bf01e838ca4883924"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/detectors/microwave/validation_raw_scores.csv": {
+      "size": 21918,
+      "sha256": "f1b82acf3431524fbd9eb118a9e7527e7d99b9eebfc5e26e44c8c666a8cdf926"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/detectors/microwave/worker_process.json": {
+      "size": 11006,
+      "sha256": "6dbdf8b48beb02364b41627333a049fbb464639d98c93d09cefac820bfa26eb8"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/inactive_device_cross_talk.csv": {
+      "size": 195195,
+      "sha256": "490edfe9a933fa3301fb991bada1674d368ca70af9ad12eb468c3c467b154be7"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/paired_comparison.csv": {
+      "size": 6940877,
+      "sha256": "b406b047d2eb2541ed08d520acd58e2d27731294927cc79cd573f40605c86c1b"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/predictions.npz": {
+      "size": 9659,
+      "sha256": "4de1be19a06eec85f3afde2fb8af039e11288a52004add928e2282bcf17a3b50"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/seed_result.json": {
+      "size": 344538,
+      "sha256": "5f85ff5636540d15f708ca8dc3f5019fd7b0796c2aeca158dd9d305b7dbb2b1b"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/test_metrics.json": {
+      "size": 147322,
+      "sha256": "aa6c425e7adbefbd9b4f7c869f66c37a5a61836de96bf0fcd95700a48bec8f09"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/thresholds.json": {
+      "size": 4176,
+      "sha256": "28a8f8c197618199111f9bddc81c02c9b216cfaafb2262343921e8f36b252168"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4003/validation_metrics.json": {
+      "size": 148061,
+      "sha256": "be6602ca758ed323e7d872d51702590b1ded3da67c743e607db58a4f83b55018"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/assembled_score_rows.csv": {
+      "size": 51180,
+      "sha256": "643e301a4f6633a22554c6332469920ce7796ecc4519c02a202792b6e64835f4"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/assembled_scores.npz": {
+      "size": 6378,
+      "sha256": "1ffc5392dee1a577ffd413ecd43269c9512521e766b985a16d7a22760f2f94bb"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/condition_config.json": {
+      "size": 1155,
+      "sha256": "13dc9b446500bd8a2e2f6e8aa9f5ba975ed83e9506eb615ca2b1804a8934fed3"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/counterfactual_raw_rows.csv": {
+      "size": 37607,
+      "sha256": "48d1233bb5cbf720e3614230ca16956de3365a8a849064eba7759dd4e46255f4"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/detectors/dishwasher/detector_config.json": {
+      "size": 973,
+      "sha256": "730bcbb3f4332c7905422b4f5965d39acf6706a37d04d24c0cffbad444e7d035"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/detectors/dishwasher/detector_result.json": {
+      "size": 9036,
+      "sha256": "a5ee4f4ebb9c7b53ca9d14972cd43c7698a3ca26661c3c281a965800f9c78125"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/detectors/dishwasher/model.pkl": {
+      "size": 366360,
+      "sha256": "1502577c5111cdcb6da25bd0c8354caa369f46e92b4267e1bd4a146f742f353e"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/detectors/dishwasher/raw_scores.npz": {
+      "size": 4037,
+      "sha256": "6938f4f40d7e19e017ad3a39ac0720768ab1b3fa74adf1cb34b52fff43b5acd6"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/detectors/dishwasher/test_raw_scores.csv": {
+      "size": 19167,
+      "sha256": "a907262b0bba475a42048b640a0d4107df9ccd9666404f106ef0d61687f0937f"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/detectors/dishwasher/training_history.csv": {
+      "size": 352,
+      "sha256": "5a872e5917e135308779b81dc4d1bedc2248663e80b8505159d8665603950f0b"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/detectors/dishwasher/validation_raw_scores.csv": {
+      "size": 21989,
+      "sha256": "4bd620d200999bab8dd47789d6995d43a19f80b784b443679fa21c43fc2b04b5"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/detectors/dishwasher/worker_process.json": {
+      "size": 11014,
+      "sha256": "5ba609dbe6f4352546e4e1fe852ccbe80a5c59304582c1b3c69731e0bbd8ecea"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/detectors/fridge/detector_config.json": {
+      "size": 969,
+      "sha256": "4c5fc45e5b0f9b77b9ae8ae86d1a4c370d22036dcd33c5ef9da3648ba53da88e"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/detectors/fridge/detector_result.json": {
+      "size": 9047,
+      "sha256": "ce6cf07b4c53b7dbbae34cf60eed201bfbc94a9e8e864e37ca44fe610cfc3794"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/detectors/fridge/model.pkl": {
+      "size": 366360,
+      "sha256": "8ce11eb01188d568bc4699b0eaf112501461a32a64b91bfc328160bade189345"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/detectors/fridge/raw_scores.npz": {
+      "size": 3662,
+      "sha256": "fab10e4374f279f5e21a727adfe165b0c593ca7352545f195be8910403c699b4"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/detectors/fridge/test_raw_scores.csv": {
+      "size": 19103,
+      "sha256": "de6273bf0c407c5f92bc2bb293994869ca1324554cde8d6d2fd5ad3110638974"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/detectors/fridge/training_history.csv": {
+      "size": 354,
+      "sha256": "e92203707fd6085f63ed4a838df1152f6ceb306beccc7e2a70db1fff85206fc6"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/detectors/fridge/validation_raw_scores.csv": {
+      "size": 21943,
+      "sha256": "934fbb031255f43c9b0013b9733ac76f91253302f4b7db2a6261dd3059868cf7"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/detectors/fridge/worker_process.json": {
+      "size": 11017,
+      "sha256": "3bc07f7b69cb84ec2f5383f22327d71d23f4c120ed262b492da4661222d1a5c9"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/detectors/microwave/detector_config.json": {
+      "size": 971,
+      "sha256": "8d21ac8ff1e522a919497c743af167cd0de5280e74707592382a4b265a0ad89f"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/detectors/microwave/detector_result.json": {
+      "size": 9040,
+      "sha256": "e973a6a3c7c6a98ced84a0b18bfa35d0e4f1db7f4da456db1c8cd9f33340cf2f"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/detectors/microwave/model.pkl": {
+      "size": 366348,
+      "sha256": "284ab7d561eb87b1efcff276a658b142671090bcd109750735ca84819d03947c"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/detectors/microwave/raw_scores.npz": {
+      "size": 3640,
+      "sha256": "36171978fba0af5a92041032ddd15be5bfc9ee312cb5402779df8e6d2a622ffb"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/detectors/microwave/test_raw_scores.csv": {
+      "size": 19167,
+      "sha256": "8db4e699270f27ad6c9a97f89b2d717486e9755a8e93c0a1f7a21d8fdc184934"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/detectors/microwave/training_history.csv": {
+      "size": 337,
+      "sha256": "4045ac40b7f31328c1ae60a738366f8614762e1f06af6aea6ff19c01b7ac6e08"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/detectors/microwave/validation_raw_scores.csv": {
+      "size": 22025,
+      "sha256": "330a0fbb7284f2489f6dbaf511734f184c20624a0bc9452cb6914a4e0c73fb1c"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/detectors/microwave/worker_process.json": {
+      "size": 11016,
+      "sha256": "52a31ef3bdf1f2b48f833127fb10a5f9a185a5032d1da6c4e1c2026ffafa0e75"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/inactive_device_cross_talk.csv": {
+      "size": 195979,
+      "sha256": "d2b58773c0f31005718036e2956a2cc30daf902e2701553f89700e5a83512e2a"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/paired_comparison.csv": {
+      "size": 6938064,
+      "sha256": "6460cbac2289ea9c758ec5e50d4d9b2ab6eed59a3d887934d376bbcd6f6a5c0d"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/predictions.npz": {
+      "size": 9589,
+      "sha256": "a8e2875bb4fc07c05ead17dd1909846a1b52879ac8c926375d2a1b6df3996eaf"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/seed_result.json": {
+      "size": 346403,
+      "sha256": "3549940123b352a69478e4eca53a07ad11016139edf607a501540f23fdeee031"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/test_metrics.json": {
+      "size": 149037,
+      "sha256": "02253ca6a3a578d1d263ce8e09cb174409e31b1b7bdda187360ab8f2f1820f36"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/thresholds.json": {
+      "size": 4176,
+      "sha256": "34e0a102deea143f7dc285e2cce65f8ef58ef1a0588cec5dce3d0199aac21696"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4004/validation_metrics.json": {
+      "size": 148191,
+      "sha256": "eae042953d37e6ac2a0d86fa4cd4249f1780c9f675f758ccbb49bce76d9b8a0f"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/assembled_score_rows.csv": {
+      "size": 51451,
+      "sha256": "26079e08989b21f65ab65f006084cc7df7d204ad9f96c223efb5da6e8fef2d7e"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/assembled_scores.npz": {
+      "size": 6469,
+      "sha256": "4cd6b2b5e662fe9410592721a6064158c2667271ddbb6361b4379c9c268c55d1"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/condition_config.json": {
+      "size": 1155,
+      "sha256": "6e5ab5c96cb7ca6c42f604fd170f1eb96479407824e8e34b5d6ec4a81e9f34ae"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/counterfactual_raw_rows.csv": {
+      "size": 37649,
+      "sha256": "826bd34242d0e9def9b887e9bd0c3b14a8ff1ec8b62ab638db4445fc7596a827"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/detectors/dishwasher/detector_config.json": {
+      "size": 973,
+      "sha256": "c7fef82151d171151958bb3ab71fe8766c66fb69259627b8b41cb2067f869bbc"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/detectors/dishwasher/detector_result.json": {
+      "size": 9021,
+      "sha256": "81a16082b476c3706bfc909f28d6830726b639fc634ca2abd024e4ca77960040"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/detectors/dishwasher/model.pkl": {
+      "size": 366348,
+      "sha256": "05c2166c317ec566b6a1413fcf0871484859fa10c8f769352ffacd7c660fa081"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/detectors/dishwasher/raw_scores.npz": {
+      "size": 4099,
+      "sha256": "fdf396fa3a60930ee7e2336dd6e4401fc6da17e4ef8d0f8023767be52c88f6b5"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/detectors/dishwasher/test_raw_scores.csv": {
+      "size": 19220,
+      "sha256": "670aceff3fa7fabc1a50510fb428ef9ec61faaf20812b812131c6a066b43409e"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/detectors/dishwasher/training_history.csv": {
+      "size": 321,
+      "sha256": "b215be3577649742f1d80db5e67cbe320128357077cbc72226fed4292dc33c6b"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/detectors/dishwasher/validation_raw_scores.csv": {
+      "size": 22047,
+      "sha256": "9911fd5574fd16a380d5b508d784711be2c969992faf2ba1606b14840b2e325c"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/detectors/dishwasher/worker_process.json": {
+      "size": 10999,
+      "sha256": "9a1a8a1baedc53fa4af47dd8791e416503397c10693b75faa7bdcbd12bb12085"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/detectors/fridge/detector_config.json": {
+      "size": 968,
+      "sha256": "f539b7253d0cd82ea83cc19783f1fdc21a4b30aee5356f03221c417078e086ce"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/detectors/fridge/detector_result.json": {
+      "size": 9035,
+      "sha256": "8f0a8f5162ccb7064fa04f0f111093d41d469d32bdd9f27be1e2ea0633d9312b"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/detectors/fridge/model.pkl": {
+      "size": 366348,
+      "sha256": "6ed4cc6a626b827f6902f8f4dacbdc4440ef8597bc007588352197658a19e26d"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/detectors/fridge/raw_scores.npz": {
+      "size": 3827,
+      "sha256": "324216c2a3c8d2c66af85a40c7a5aba2d3db5f3e2fd7f9640e320b529a85d32e"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/detectors/fridge/test_raw_scores.csv": {
+      "size": 19250,
+      "sha256": "5e3ff21a0e4004ee969c55171b53ba79d3b630bcb6ba5f5122b5de3eae6f5375"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/detectors/fridge/training_history.csv": {
+      "size": 336,
+      "sha256": "181aa5b1f0911898ec63c6a278c61fa05f3a8b23a1160f4de4b8be2add1c5859"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/detectors/fridge/validation_raw_scores.csv": {
+      "size": 22129,
+      "sha256": "526b403d553b38355c308c169337a1f6f351042512e4c1c61577f1dfe2537bd8"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/detectors/fridge/worker_process.json": {
+      "size": 11005,
+      "sha256": "79e24cbf9cd6f9cec57dbaca0a738be7da8beddb1bb64dd8e054f705784a4fe8"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/detectors/microwave/detector_config.json": {
+      "size": 972,
+      "sha256": "6362250a3c29d2cb500ad0fa9991ec547d4f323b376b6274a9e9a5e751361a42"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/detectors/microwave/detector_result.json": {
+      "size": 9036,
+      "sha256": "ea0f7956629a48f2269f1333a8422e51eb4c2f7543e758ebab536a9f6c25d2c2"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/detectors/microwave/model.pkl": {
+      "size": 366349,
+      "sha256": "dab30cde25593c5cb51aad81d4d464e2898f4752fc84b7c7fc1aa0877b70b567"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/detectors/microwave/raw_scores.npz": {
+      "size": 3470,
+      "sha256": "11b21841062dc08d1db677395279def6505c4d20b336d025b3fae44974f71256"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/detectors/microwave/test_raw_scores.csv": {
+      "size": 19097,
+      "sha256": "4284fd15b91a29d7bda5f2baa2922fbfbca14fddcfa93192999af76d688da9ac"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/detectors/microwave/training_history.csv": {
+      "size": 321,
+      "sha256": "da7e9810a60793f644d3012b9bf21a32cafbc09e553f5ea3e3aa41033cbfdfae"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/detectors/microwave/validation_raw_scores.csv": {
+      "size": 21922,
+      "sha256": "8049d4a0aa6408c870ef3ad707cc88774b3c31f78b2934ef5f993cdf20410c6f"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/detectors/microwave/worker_process.json": {
+      "size": 11012,
+      "sha256": "e3505f1e529fc892ca4ef8f66a294cfd72e7f023e326415df167654bdce306d3"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/inactive_device_cross_talk.csv": {
+      "size": 196608,
+      "sha256": "35a0250b628bf8c39708acc36b4f44ee6e91aa1391ce9f626ed6075c7df29923"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/paired_comparison.csv": {
+      "size": 6953458,
+      "sha256": "307e6a9fe1d64c53b8b0ebf18b9973ba49384da2108f9f7cb24904cf676b59d5"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/predictions.npz": {
+      "size": 9458,
+      "sha256": "a84de196dd98b818fe299f2c36502dd890750c41aae6e0c15e35f72c03a3d39b"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/seed_result.json": {
+      "size": 346418,
+      "sha256": "8a2d301b4358e131519d656c14b89df4d86b44c6631cfe997c1b233b5372705b"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/test_metrics.json": {
+      "size": 149313,
+      "sha256": "f41e525dfbd563d5bf48a5a5d4deb725a2f97a705ea3e690aec47f42463db9b9"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/thresholds.json": {
+      "size": 4190,
+      "sha256": "84bd61454ce8b0108f971ea74c825971297bdb85d50052814e49f07fd009235a"
+    },
+    "binary4_ovr50_total_capacity_matched/seed_4005/validation_metrics.json": {
+      "size": 147946,
+      "sha256": "7b348604178798e9997dcb9a1c20178a9a8645bd7c57e5629076f06c9b4797d5"
+    },
+    "code_snapshot/code_snapshot_manifest.json": {
+      "size": 4919,
+      "sha256": "37a24bc940e15170a6ea6da4387d5b69cc32e26a3afe200dea7250b024c84d40"
+    },
+    "code_snapshot/pyproject.toml": {
+      "size": 515,
+      "sha256": "54395a28f3f8b9ca4b3da634e7e501b6f77d9198be943788f94b76c17de5a8dc"
+    },
+    "code_snapshot/README.md": {
+      "size": 1221,
+      "sha256": "c3ed91148388a36b50deb178344b9748b68bfbd93d6e5db771dec3092ae5ba98"
+    },
+    "code_snapshot/run_tmu_class_sum_multiseed.py": {
+      "size": 138,
+      "sha256": "60cd514bacc7780bd48cc50c56711f25a47b609580e4cd2aa09a117fd3a653d0"
+    },
+    "code_snapshot/run_tmu_encoding_ablation.py": {
+      "size": 136,
+      "sha256": "1ab57ed44bc9a9b8819d7361f24d34fa7a818282e550bc67a6238e64e89d10b6"
+    },
+    "code_snapshot/run_tmu_objective_ablation.py": {
+      "size": 162,
+      "sha256": "60f299d26646e972ee0e5d4b3e494168f9697bb445a0d7d9d65bb0ba2d06031c"
+    },
+    "code_snapshot/scripts/archive_encoding_results.py": {
+      "size": 5128,
+      "sha256": "b1970521bcb6a3b987c5f038ddd465dc30f4d2e53d3f5908f0837e51441fe415"
+    },
+    "code_snapshot/scripts/export_source_reference.py": {
+      "size": 4160,
+      "sha256": "d23af803d188185e80243eb15146676061e13698c9328814c8871cba4047eceb"
+    },
+    "code_snapshot/scripts/verify_encoding_results.py": {
+      "size": 8955,
+      "sha256": "aace907f54aa98e6f045f7c080326125d078220d94929c37ada105508f36b57d"
+    },
+    "code_snapshot/scripts/verify_round3a_results.py": {
+      "size": 20896,
+      "sha256": "b1afdb7e8ec5759201feec5978d5241ff2b476cc09b1cdcab6ec033fc7f8bfec"
+    },
+    "code_snapshot/simulator.py": {
+      "size": 14521,
+      "sha256": "ee7a213cf80aa01f4eb815b62c68d57aa77b579929b58e671bcdf17d08436d99"
+    },
+    "code_snapshot/src/class_sum_rtm_nilm/__init__.py": {
+      "size": 95,
+      "sha256": "0f0a2d335851f6023337079ed1344f0dad88546bf7ad002e92583d3c21702cb6"
+    },
+    "code_snapshot/src/class_sum_rtm_nilm/config.py": {
+      "size": 3327,
+      "sha256": "621cb57e5828ed65d083be7c16c4e7256cf7259109b94aa2acd78bfa4ed92ea9"
+    },
+    "code_snapshot/src/class_sum_rtm_nilm/data.py": {
+      "size": 24324,
+      "sha256": "a46f252a65d9ce3176f836d6385a4ff2be9612c0fcddf7e99a15c54b1a7b2f4e"
+    },
+    "code_snapshot/src/class_sum_rtm_nilm/encoding_ablation.py": {
+      "size": 75076,
+      "sha256": "e665f490903f499ebdb895e57553effcc7e0a6cc38705b06f38aff419a4f4ac7"
+    },
+    "code_snapshot/src/class_sum_rtm_nilm/experiment.py": {
+      "size": 32071,
+      "sha256": "2a9abe52ac81737dfc02c1421ee8c628d4a008be3cfe525ec12ad15b1267c0bb"
+    },
+    "code_snapshot/src/class_sum_rtm_nilm/metrics.py": {
+      "size": 21472,
+      "sha256": "329682e863574e56771261627cb206a0b1e630b889431b660bc1b9fd9c4cc25e"
+    },
+    "code_snapshot/src/class_sum_rtm_nilm/objective_ablation.py": {
+      "size": 179579,
+      "sha256": "5edea060e485e23386606f05989b8ab9964a5f268e484ade0533a3e6e273b225"
+    },
+    "code_snapshot/src/class_sum_rtm_nilm/reporting.py": {
+      "size": 24708,
+      "sha256": "33315bf29a728e84b22f24cd776ba32a85f3cb0f8830d99b95f6fdec5f4b64ff"
+    },
+    "code_snapshot/src/class_sum_rtm_nilm/tmu_adapter.py": {
+      "size": 5371,
+      "sha256": "8dbc0af84b910e3ab9965be495fb106db3bcd5e01f871a38e0e8c5c166590cd5"
+    },
+    "code_snapshot/src/class_sum_rtm_nilm/tmu_ovr_adapter.py": {
+      "size": 7927,
+      "sha256": "61733a594df3720e48bb26a098166da199cee34955bff903a7a764fa0474a42c"
+    },
+    "code_snapshot/tests/test_data_pipeline.py": {
+      "size": 8556,
+      "sha256": "072cb845220ed3b7a32576bf6b5d8bbb9b4bad7ef07813c6c22960be45d4b087"
+    },
+    "code_snapshot/tests/test_encoding.py": {
+      "size": 7379,
+      "sha256": "f9b91f9a913ae922a85f10038f3ebb6f53d51a12cb4bf802724500ba9669576c"
+    },
+    "code_snapshot/tests/test_encoding_ablation.py": {
+      "size": 14425,
+      "sha256": "80b69f8e57526055c93fdbba30022c865eca6bdf59fa787e6221e95f84c9e618"
+    },
+    "code_snapshot/tests/test_experiment.py": {
+      "size": 9205,
+      "sha256": "b974a4f250466218f9d1022c022dc17d282b35ad2aca64c4512606a37d4574eb"
+    },
+    "code_snapshot/tests/test_objective_ablation.py": {
+      "size": 21330,
+      "sha256": "af267ced2d5b3bf49cc08b80d984c9af308e1e71880b47d12920cfc35f3970fb"
+    },
+    "code_snapshot/tests/test_simulator.py": {
+      "size": 14345,
+      "sha256": "34822a0447edeb773dd5bed32b527f1a96f783cce3cf278794ca10993378bdc9"
+    },
+    "code_snapshot/tests/test_tmu_adapter.py": {
+      "size": 6522,
+      "sha256": "f558643255d4c1bcc4bf3a36a4afca1328eb955b9e14d5c99eb627d14a5b24f9"
+    },
+    "code_snapshot/tests/test_tmu_ovr_adapter.py": {
+      "size": 9662,
+      "sha256": "f6939790536a47e7738bf3b7f46c8eae72838764b4aa852b1ca3a6c48c166062"
+    },
+    "code_snapshot/uv.lock": {
+      "size": 281144,
+      "sha256": "87dd4a9aa3d8263657ecd91663d2b1681f4ede06be66b63ee0ffffec8313b503"
+    },
+    "completeness_gate.json": {
+      "size": 7011,
+      "sha256": "b1220174bbe48697f154a05a5c1f09ac2220c723bbd6d80ddde3e001a4c0a546"
+    },
+    "condition_matrix.csv": {
+      "size": 1652,
+      "sha256": "02e9718c80d0b152ef77d4922539945cdd9e94f354b5c87dc33997584a751974"
+    },
+    "cross_talk_paired_rows.csv": {
+      "size": 10193600,
+      "sha256": "305ad9a216a1b370349c67eb7d0de442dee5f06113dbf47611599dfdb58c3ba8"
+    },
+    "cross_talk_paired_summary.csv": {
+      "size": 196857,
+      "sha256": "9fb22196fd925660c169573de36cd51454d5c310a3b231c68bb16bce76bc2213"
+    },
+    "data_contract.json": {
+      "size": 11423,
+      "sha256": "d411b9451a843e8468adc2aaab32f167582c64ecd2c21b3a026c1751a6cf0a3f"
+    },
+    "detector_learning_summary.csv": {
+      "size": 26561,
+      "sha256": "4bf09b0bc4b72f025da608e3d09c9ea29aa0a57a6de8d979fdabd568736519a2"
+    },
+    "experiment_design.json": {
+      "size": 7574,
+      "sha256": "13df387e7098109e8c64a99760ece30f311c055a99c6f2d908b3d0cddd5754fd"
+    },
+    "final_report.md": {
+      "size": 45067,
+      "sha256": "b4be1ab9a6e8f7850711bfbb19371c644371a06e9f469cde9db9d940e609a237"
+    },
+    "git_state.json": {
+      "size": 1200,
+      "sha256": "be7b65fef322c209acaf9a1ff7840ae71db7f0b4a5ad3bdde7cccc0c484c019c"
+    },
+    "independent_verification.json": {
+      "size": 295754,
+      "sha256": "259fcf1c9c02fc0587e927ab7d6bf4503ec59ea3f6b16bf403e35a0c07d8a351"
+    },
+    "k0_predicted_k_distribution.csv": {
+      "size": 351873,
+      "sha256": "f3feca693c2fa399f615ec424b65d698dbb5a0678e1c63e2dea2935b72f96dcd"
+    },
+    "mechanism_comparison.png": {
+      "size": 141954,
+      "sha256": "e3482d44893a774897c38479f60efb89902130e21930e018d4fb921b3c73cd22"
+    },
+    "objective_long.csv": {
+      "size": 39315250,
+      "sha256": "5ba1cec1901114f669f80e1d8f55f6f3b816533e44a90ef61a6180b2343bcf88"
+    },
+    "objective_summary.csv": {
+      "size": 6566223,
+      "sha256": "58df22e6a211b9a689a9d2ebc62fd9314da50c694d9d12a60802eb59791c7b95"
+    },
+    "objective_summary.json": {
+      "size": 49951270,
+      "sha256": "604af501a9ecf1b0578eaa4c7343d4b6fcd3ce71556407666b02ea6380100983"
+    },
+    "overall_mechanism_comparison.csv": {
+      "size": 395577,
+      "sha256": "ab2aef86e6241bce8cb42d55e8b33c18227b1e618b461c0b8c7e043728a0b7c1"
+    },
+    "paired_comparison.csv": {
+      "size": 100124640,
+      "sha256": "4e68216a27e5909be4445c436f04791c2f5b413eba31f9068440b1f8e2809e72"
+    },
+    "paired_metric_summary.csv": {
+      "size": 7903613,
+      "sha256": "4a6e3401682c92d958426145f9e2e2028c8aced537f7ef6841b3c69da4d7db4f"
+    },
+    "paired_summary.json": {
+      "size": 18293405,
+      "sha256": "0befa5e5e27520841830fd672a176a551d800fc9af5fa159e5dd2756b9bbf574"
+    },
+    "per_active_set_prediction_summary.csv": {
+      "size": 2229217,
+      "sha256": "58f61b965a514ea28b8e7343baa9b49f6f16a2772e428b8eacb5fe1953131164"
+    },
+    "per_device_comparison.csv": {
+      "size": 1147609,
+      "sha256": "11fb51da7063fac768b74bdad40675709c1492dd7cf7c111df0f1a178ecd7b24"
+    },
+    "per_device_comparison.png": {
+      "size": 124087,
+      "sha256": "05a6e3217efafd2ac897998f98b4691dfbb725a112be1d136c3e1238fbcefcb1"
+    },
+    "per_device_prediction_summary.csv": {
+      "size": 598534,
+      "sha256": "83900d68da90473a7dff2cd9fb58534f31604f357c9e74bf1d57cdb768f17f8c"
+    },
+    "per_k_prediction_summary.csv": {
+      "size": 1106099,
+      "sha256": "7fd1f1522ee57b0304075cbbd8098896671a1abba18a313756badade1a3a204a"
+    },
+    "prediction_comparison.png": {
+      "size": 374298,
+      "sha256": "8b328320663dde7d846c07117ba7815e4871c980e3e15171fed9171c10293148"
+    },
+    "prediction_method_summary.csv": {
+      "size": 545449,
+      "sha256": "844f5b97da0dcef78b49191832f67e150890793801914ffea60e0a7361be965e"
+    },
+    "protected_directories_after.json": {
+      "size": 103843,
+      "sha256": "564e02276a5b21c5adc20d27b5396eacd78c4a2c753ec541d3ca04a215f4d4de"
+    },
+    "protected_directories_before.json": {
+      "size": 103843,
+      "sha256": "564e02276a5b21c5adc20d27b5396eacd78c4a2c753ec541d3ca04a215f4d4de"
+    },
+    "protected_directories_unchanged.json": {
+      "size": 849,
+      "sha256": "2bef9d6c1bb31e8ae7d0e9c1d332590efbe577fbab41a4a8012d61c0c9dad0d3"
+    },
+    "README.md": {
+      "size": 728,
+      "sha256": "6aa153bd799c65c1050fba3bc417836393ed5a413bbe02b00cc497ee432307dd"
+    },
+    "resume_audit.json": {
+      "size": 275751,
+      "sha256": "a1afab178617d5ca876c13235fdb305285f3d2c22ea1c650af2ac4959cac61c6"
+    },
+    "rng_preflight/forward/dishwasher/detector_config.json": {
+      "size": 952,
+      "sha256": "c7d7e3299523487fac8b1bcca89c8700e24505972d27cd017d28fb4ddc7a369b"
+    },
+    "rng_preflight/forward/dishwasher/detector_result.json": {
+      "size": 9011,
+      "sha256": "b0047579efc8358453f7fa1874f223bb06a61ed7401194c8bb51aec6d3d0a505"
+    },
+    "rng_preflight/forward/dishwasher/model.pkl": {
+      "size": 702957,
+      "sha256": "003564f02490560083e6c570827a4eeccb778a2b8ea52e19c775c0d01b2dee42"
+    },
+    "rng_preflight/forward/dishwasher/raw_scores.npz": {
+      "size": 4802,
+      "sha256": "debb5dc62fcd9fb823597b6d3c9a296dc3c8b8ab4a1e4e5b8b5450863ba93d4a"
+    },
+    "rng_preflight/forward/dishwasher/test_raw_scores.csv": {
+      "size": 19478,
+      "sha256": "0401c9e74b9a1dd32d2dad8a25a15c66efb404c81e40fa98eb0085bfbd0e644a"
+    },
+    "rng_preflight/forward/dishwasher/training_history.csv": {
+      "size": 309,
+      "sha256": "0da9a5deab9b764ac8714b8ae3237622c76d60bfcb505dceb9e30a017dfa5452"
+    },
+    "rng_preflight/forward/dishwasher/validation_raw_scores.csv": {
+      "size": 22386,
+      "sha256": "cc2f0e61cee00914b55a8f158447fe049cd8d3e0e262f9e28894997137235ef4"
+    },
+    "rng_preflight/forward/dishwasher/worker_process.json": {
+      "size": 10936,
+      "sha256": "902c5e4f3ba9717644e00c313370ed197c3d561ee10d680010cf564d17e0b6be"
+    },
+    "rng_preflight/forward/fridge/detector_config.json": {
+      "size": 948,
+      "sha256": "b8ec0091017d225293e4d214f4e42507c7f65534e2cf3c49f031729a45ad804f"
+    },
+    "rng_preflight/forward/fridge/detector_result.json": {
+      "size": 9006,
+      "sha256": "9d665fbd0003c232d6bb37bffdedf2e0f523554cd5b3026c8c16946407e202ee"
+    },
+    "rng_preflight/forward/fridge/model.pkl": {
+      "size": 702969,
+      "sha256": "bab925c46ed58bf533320617087db08dc9855319f0d1ca6e983c1d384cb6715f"
+    },
+    "rng_preflight/forward/fridge/raw_scores.npz": {
+      "size": 4691,
+      "sha256": "46ed19700c122804e536e87e497e11567f150020d86a3194e8e96ed987f72e20"
+    },
+    "rng_preflight/forward/fridge/test_raw_scores.csv": {
+      "size": 19524,
+      "sha256": "7f0f03cfe5cf8f4d7843db70dc0febd8303dd73a73268d35522a80c35e515f95"
+    },
+    "rng_preflight/forward/fridge/training_history.csv": {
+      "size": 324,
+      "sha256": "fdec9602b41edcb66bc88bf3d6272253b7e4ec5e5ee3d7fecbc5efb87662aba8"
+    },
+    "rng_preflight/forward/fridge/validation_raw_scores.csv": {
+      "size": 22438,
+      "sha256": "ab215ad068f113fd19ce974d0e2c16dec4d197b49bda9314a31be2985423dc4a"
+    },
+    "rng_preflight/forward/fridge/worker_process.json": {
+      "size": 10923,
+      "sha256": "46c3003217e4844a3d8c32ec12d68bd8d382d3c204ee40946beca12b32b1950d"
+    },
+    "rng_preflight/forward/microwave/detector_config.json": {
+      "size": 950,
+      "sha256": "464fa730635da009043f708457652578e9d4d63448962521bbc5c0c60f4724d6"
+    },
+    "rng_preflight/forward/microwave/detector_result.json": {
+      "size": 8994,
+      "sha256": "accc440ae9c5b97306955c0674c21a6ce92094064bc725c6bfb0e5be6ac1c0ee"
+    },
+    "rng_preflight/forward/microwave/model.pkl": {
+      "size": 702957,
+      "sha256": "5e075aa0530cf931e2b7a4e8b657450d00ca5dccfeef1d6c067e8dc3105d1b6c"
+    },
+    "rng_preflight/forward/microwave/raw_scores.npz": {
+      "size": 4526,
+      "sha256": "9c021846fcda819973c503449fb90063fc9efbae3f6b82a0559e692fc9e65147"
+    },
+    "rng_preflight/forward/microwave/test_raw_scores.csv": {
+      "size": 19504,
+      "sha256": "8262d8fd2a70d1eeff82b86fe53705560d873cf7662fcf50a24236ee62d6b690"
+    },
+    "rng_preflight/forward/microwave/training_history.csv": {
+      "size": 324,
+      "sha256": "3494895b6a95cc3ede69123bdf7088b2fb9670d755f4c467cff8a864b5ff4b91"
+    },
+    "rng_preflight/forward/microwave/validation_raw_scores.csv": {
+      "size": 22418,
+      "sha256": "88f5c5c837d97c4e1b378934d286ac183d3e2b2a6535bb3c3f7dfdccc8e084b4"
+    },
+    "rng_preflight/forward/microwave/worker_process.json": {
+      "size": 10917,
+      "sha256": "36adba55452978e335b8f8bffed0e31aa957595c86296e55a36f84f1b232d8a6"
+    },
+    "rng_preflight/reverse/dishwasher/detector_config.json": {
+      "size": 952,
+      "sha256": "c7d7e3299523487fac8b1bcca89c8700e24505972d27cd017d28fb4ddc7a369b"
+    },
+    "rng_preflight/reverse/dishwasher/detector_result.json": {
+      "size": 9009,
+      "sha256": "cd43da56d46ec232ecf86542bf24ca3a3ac108a1676986894697cee8ffb11313"
+    },
+    "rng_preflight/reverse/dishwasher/model.pkl": {
+      "size": 702957,
+      "sha256": "3b06c5a64cee83ea279d52e76bc87245e38bf1360448765a11d8cb0420189c0c"
+    },
+    "rng_preflight/reverse/dishwasher/raw_scores.npz": {
+      "size": 4802,
+      "sha256": "debb5dc62fcd9fb823597b6d3c9a296dc3c8b8ab4a1e4e5b8b5450863ba93d4a"
+    },
+    "rng_preflight/reverse/dishwasher/test_raw_scores.csv": {
+      "size": 19478,
+      "sha256": "0401c9e74b9a1dd32d2dad8a25a15c66efb404c81e40fa98eb0085bfbd0e644a"
+    },
+    "rng_preflight/reverse/dishwasher/training_history.csv": {
+      "size": 305,
+      "sha256": "9c7973fcf72f20731b5c0fafcec0e38f70f361b2d710e1c788c4b365cd7447e3"
+    },
+    "rng_preflight/reverse/dishwasher/validation_raw_scores.csv": {
+      "size": 22386,
+      "sha256": "cc2f0e61cee00914b55a8f158447fe049cd8d3e0e262f9e28894997137235ef4"
+    },
+    "rng_preflight/reverse/dishwasher/worker_process.json": {
+      "size": 10934,
+      "sha256": "ecb36572892115484791c61dd6ec3823e03fb9cfecf5d97e4a74fa73d2a02fc5"
+    },
+    "rng_preflight/reverse/fridge/detector_config.json": {
+      "size": 948,
+      "sha256": "b8ec0091017d225293e4d214f4e42507c7f65534e2cf3c49f031729a45ad804f"
+    },
+    "rng_preflight/reverse/fridge/detector_result.json": {
+      "size": 9006,
+      "sha256": "2252c1b2913478e5be82d80ff60365302081b8d11dcb0eca698cfe9cbc6ec7c2"
+    },
+    "rng_preflight/reverse/fridge/model.pkl": {
+      "size": 702969,
+      "sha256": "2918220bd6be3152e22e8237be012ff4df123f6fea371a8b7920f1311a4cbe26"
+    },
+    "rng_preflight/reverse/fridge/raw_scores.npz": {
+      "size": 4691,
+      "sha256": "46ed19700c122804e536e87e497e11567f150020d86a3194e8e96ed987f72e20"
+    },
+    "rng_preflight/reverse/fridge/test_raw_scores.csv": {
+      "size": 19524,
+      "sha256": "7f0f03cfe5cf8f4d7843db70dc0febd8303dd73a73268d35522a80c35e515f95"
+    },
+    "rng_preflight/reverse/fridge/training_history.csv": {
+      "size": 321,
+      "sha256": "1e3dbb18acc98a63b7bce3cd7ef92e8c9c273ad23faaa02554bdbdea551c1eb7"
+    },
+    "rng_preflight/reverse/fridge/validation_raw_scores.csv": {
+      "size": 22438,
+      "sha256": "ab215ad068f113fd19ce974d0e2c16dec4d197b49bda9314a31be2985423dc4a"
+    },
+    "rng_preflight/reverse/fridge/worker_process.json": {
+      "size": 10923,
+      "sha256": "f7c11e0f8f3471f04dadbd478fdb9411a71e6a8e85f44962d981e1cc42ad285d"
+    },
+    "rng_preflight/reverse/microwave/detector_config.json": {
+      "size": 950,
+      "sha256": "464fa730635da009043f708457652578e9d4d63448962521bbc5c0c60f4724d6"
+    },
+    "rng_preflight/reverse/microwave/detector_result.json": {
+      "size": 8993,
+      "sha256": "f58747ea5a36b9a2bdd44fdb180106ef6c1aee2c469726c7134e32d0a85b9d0f"
+    },
+    "rng_preflight/reverse/microwave/model.pkl": {
+      "size": 702957,
+      "sha256": "2794abc91a0515e0a8b6828e1c67865c7eb7c93a05315eed00569786768a8372"
+    },
+    "rng_preflight/reverse/microwave/raw_scores.npz": {
+      "size": 4526,
+      "sha256": "9c021846fcda819973c503449fb90063fc9efbae3f6b82a0559e692fc9e65147"
+    },
+    "rng_preflight/reverse/microwave/test_raw_scores.csv": {
+      "size": 19504,
+      "sha256": "8262d8fd2a70d1eeff82b86fe53705560d873cf7662fcf50a24236ee62d6b690"
+    },
+    "rng_preflight/reverse/microwave/training_history.csv": {
+      "size": 324,
+      "sha256": "11501ffcbea0a13007e961eb87e335152433fa65d25e65ae84ff33991d363f43"
+    },
+    "rng_preflight/reverse/microwave/validation_raw_scores.csv": {
+      "size": 22418,
+      "sha256": "88f5c5c837d97c4e1b378934d286ac183d3e2b2a6535bb3c3f7dfdccc8e084b4"
+    },
+    "rng_preflight/reverse/microwave/worker_process.json": {
+      "size": 10916,
+      "sha256": "10e37c21364ca7b58da29e4bd9f8fda492c15fa08a63ea44366ce2a6b8e361e1"
+    },
+    "rng_reproducibility.json": {
+      "size": 10021,
+      "sha256": "0696c8cdccd7853d6a572b281824b955bde6b19b98f56486e681966312fe2da6"
+    },
+    "route_comparison.csv": {
+      "size": 2323589,
+      "sha256": "f663d695f60a2cdbf06d90d6f161a6c9cacd41d925f7f61d4397759f129ed181"
+    },
+    "run_complete.json": {
+      "size": 1001,
+      "sha256": "31b2e12706e68e75fcfbe61a084a9052b1849e7c1e04f96ead3248556371b70d"
+    },
+    "scientific_verdict.json": {
+      "size": 94584,
+      "sha256": "8756b1c14f99e47d0f68a9e97ee1aa92371cd19dc19345ec34c4e482bc59577e"
+    },
+    "secondary_detection_comparison.csv": {
+      "size": 173054,
+      "sha256": "6ad5a51897322a2ab5d6bd9e1671fc85e868911051d7421700b3a207f2d8fb47"
+    },
+    "secondary_detection_summary.csv": {
+      "size": 35075,
+      "sha256": "41a1c41d925fb5074640d0b4338edb2174f5e3ef0f53b812f5c45bd2356b082e"
+    },
+    "test_verification.json": {
+      "size": 698,
+      "sha256": "3500a06f3926ff5fc5175654370f4dc21483c42ce811923905184bf7466e6b04"
+    },
+    "test_verification.log": {
+      "size": 12006,
+      "sha256": "180710c2553033f9e1bf2a02c4467c56b502d7b976a45c945016eb3ff4ab5b9f"
+    },
+    "thermometer4_multiclass100/condition_config.json": {
+      "size": 842,
+      "sha256": "fdcf5dbe8829465dfd22fff0a15b30393047dbc464a0f32cf3a8b2eacee5b857"
+    },
+    "thermometer4_multiclass100/condition_summary.csv": {
+      "size": 525522,
+      "sha256": "efbce3ce121e5fedffb45f741781a12068f5bb9c2db3bf631642fb3a5bd027d8"
+    },
+    "thermometer4_multiclass100/condition_summary.json": {
+      "size": 2152356,
+      "sha256": "b1b429748184a8efeefb522bc3280c17da377281ebc074cb029711395dc6a488"
+    },
+    "thermometer4_multiclass100/seed_4001/assembled_score_rows.csv": {
+      "size": 43595,
+      "sha256": "cac3e717297d35fae0d4e23c23016432aa76ec00b76c32ea5d41b1270691e9a5"
+    },
+    "thermometer4_multiclass100/seed_4001/assembled_scores.npz": {
+      "size": 2170,
+      "sha256": "d0904b7c389e47156ed2ef42e320ab610c7299ff577224038a03d365dfc413c5"
+    },
+    "thermometer4_multiclass100/seed_4001/condition_config.json": {
+      "size": 1032,
+      "sha256": "6fa8d81d85ed032572882613a1894f377bf763c59c0728fdca27fa0b1d557f6e"
+    },
+    "thermometer4_multiclass100/seed_4001/counterfactual_raw_rows.csv": {
+      "size": 20278,
+      "sha256": "03ccc971e71a994adbbb9812d880d0c342eaaff8851d33ea5c96a78a0fcb65dc"
+    },
+    "thermometer4_multiclass100/seed_4001/frozen_raw_class_sums.npz": {
+      "size": 2162,
+      "sha256": "5fa4929286ae314652f184f60696d24875dd81df2ec6477f2fd79751d9338f87"
+    },
+    "thermometer4_multiclass100/seed_4001/inactive_device_cross_talk.csv": {
+      "size": 100695,
+      "sha256": "43890273925908f0f8a414bbac4dc66ebfcccb3e50e364261800aa3990b9938e"
+    },
+    "thermometer4_multiclass100/seed_4001/model.pkl": {
+      "size": 1046156,
+      "sha256": "3717ce8c587057f6f30064671c7fd69e3ad4c363cb75da3db0c30bdd43265905"
+    },
+    "thermometer4_multiclass100/seed_4001/paired_comparison.csv": {
+      "size": 7110500,
+      "sha256": "82253d30862d1b46cf063d5256a8c4c907a9d5717599e16f6ab8fd02b38a2719"
+    },
+    "thermometer4_multiclass100/seed_4001/predictions.npz": {
+      "size": 3981,
+      "sha256": "2e4dc51b4771a1f51679f2379b0a4f543ba758957190d63aef8487cba1581e72"
+    },
+    "thermometer4_multiclass100/seed_4001/seed_result.json": {
+      "size": 162061,
+      "sha256": "ef92b1ceef9a93f5de32adcf83a7e4639b8c024aee273a19032b7f0e993728bf"
+    },
+    "thermometer4_multiclass100/seed_4001/test_metrics.json": {
+      "size": 69528,
+      "sha256": "35e3edfd58b5914e0471044ac327782f3908cc3c024cf8138de900ed5546b9fc"
+    },
+    "thermometer4_multiclass100/seed_4001/thresholds.json": {
+      "size": 2098,
+      "sha256": "98f68140ab3c01cd39c2791cd8f746e994d7f393e5098a461c608f0d89333e12"
+    },
+    "thermometer4_multiclass100/seed_4001/validation_metrics.json": {
+      "size": 68871,
+      "sha256": "6ff99cac762ba6ff3caf0514b8ec68b9a0d88d5374e06c1b7a6f13e622f0b0ce"
+    },
+    "thermometer4_multiclass100/seed_4002/assembled_score_rows.csv": {
+      "size": 43389,
+      "sha256": "d1bfe6c9ff6ab4f337a926b5d3c99748ebd2e8ed856ebebf811105393bd66660"
+    },
+    "thermometer4_multiclass100/seed_4002/assembled_scores.npz": {
+      "size": 2120,
+      "sha256": "70eb0c9774955689949728afb071d2286e4980b709597119ef15c19f2f474760"
+    },
+    "thermometer4_multiclass100/seed_4002/condition_config.json": {
+      "size": 1032,
+      "sha256": "d9c2ea7c5bcd510b9f373d773e2f04808502c208c9da9f9baafa4386883bd62b"
+    },
+    "thermometer4_multiclass100/seed_4002/counterfactual_raw_rows.csv": {
+      "size": 19948,
+      "sha256": "ad2ce5f503d631712534eb00e753e5add824ef3fead218fa2d66485bc5307efa"
+    },
+    "thermometer4_multiclass100/seed_4002/frozen_raw_class_sums.npz": {
+      "size": 2112,
+      "sha256": "3d8e563e1dfe1a2c03770038308509a53e4ece405037bd1587c4ad6771cdc332"
+    },
+    "thermometer4_multiclass100/seed_4002/inactive_device_cross_talk.csv": {
+      "size": 100769,
+      "sha256": "aba393cb344214da1358bd32d90700bb21410d20e5a130531a2aed9a21ee9751"
+    },
+    "thermometer4_multiclass100/seed_4002/model.pkl": {
+      "size": 1046155,
+      "sha256": "a976e44754ee2ea5d3544d4ac151aebd43b3eafdb2f7c57dffc8e909ab29c08f"
+    },
+    "thermometer4_multiclass100/seed_4002/paired_comparison.csv": {
+      "size": 7080862,
+      "sha256": "b5016e607f88bf36551f7c16cd17bd6bc239dd027aa2fab1f19da51e496836a4"
+    },
+    "thermometer4_multiclass100/seed_4002/predictions.npz": {
+      "size": 3920,
+      "sha256": "fbfa325e627470e3e44301e72da2bbb09ecc68ad1a609083b70582c810e9e1f4"
+    },
+    "thermometer4_multiclass100/seed_4002/seed_result.json": {
+      "size": 161905,
+      "sha256": "bc2691f2bac80f9f39bfd69f5ce9718182af0d578d15089ea0b38ef84f289fbb"
+    },
+    "thermometer4_multiclass100/seed_4002/test_metrics.json": {
+      "size": 69222,
+      "sha256": "eb1e29f3572611cb8183f26852353fffb600500668ae0020c1269d1c5591774a"
+    },
+    "thermometer4_multiclass100/seed_4002/thresholds.json": {
+      "size": 2130,
+      "sha256": "7e0ecdaef4587d986ed5c88bb4dbfd9cf0a44f2d04a9f149133103b8c3bcd45b"
+    },
+    "thermometer4_multiclass100/seed_4002/validation_metrics.json": {
+      "size": 68973,
+      "sha256": "967c18c57fe5ddf3b8de6040d8a2bf410d71cff35d8108f2b683e62940a9f44c"
+    },
+    "thermometer4_multiclass100/seed_4003/assembled_score_rows.csv": {
+      "size": 43592,
+      "sha256": "8490e434a2f73331e6d132c541ed586c11cacffffee01bc9bb32312622f56210"
+    },
+    "thermometer4_multiclass100/seed_4003/assembled_scores.npz": {
+      "size": 2155,
+      "sha256": "32cb10415e6c12b8b0b232a4effa85f91cb273398489b5073b4127e1004981de"
+    },
+    "thermometer4_multiclass100/seed_4003/condition_config.json": {
+      "size": 1032,
+      "sha256": "f715eb7b27c357177900e4a33845c030da3a24c8d0691b21ddb6caab2bc3dd9c"
+    },
+    "thermometer4_multiclass100/seed_4003/counterfactual_raw_rows.csv": {
+      "size": 20126,
+      "sha256": "62ef846d6559ad692bb8403ee5b6961b36a3f993c049c5702d3cf9bcabad9cc6"
+    },
+    "thermometer4_multiclass100/seed_4003/frozen_raw_class_sums.npz": {
+      "size": 2147,
+      "sha256": "8fd2b7dfde773d982d2f85bd978a266f85b0c124295aeb5105505d5f345f6f2c"
+    },
+    "thermometer4_multiclass100/seed_4003/inactive_device_cross_talk.csv": {
+      "size": 100908,
+      "sha256": "9bbef5230bf47a2cbefb792282e259e9a964eada7532423809c2d6bbd438f6ab"
+    },
+    "thermometer4_multiclass100/seed_4003/model.pkl": {
+      "size": 1046156,
+      "sha256": "edc97b51d105cb47acea47a91cfd33774456d6eaee0a56cf04ec682eba959b5a"
+    },
+    "thermometer4_multiclass100/seed_4003/paired_comparison.csv": {
+      "size": 7089514,
+      "sha256": "9117bcae576f8b4995893ded02b7ca2db585dbb2479cafc9ce3d4c6906a9399a"
+    },
+    "thermometer4_multiclass100/seed_4003/predictions.npz": {
+      "size": 4074,
+      "sha256": "34bf7a0a0755d4e12e6619ff26c5be9ecc0f18286cf9372f5bd6682a008f0ab9"
+    },
+    "thermometer4_multiclass100/seed_4003/seed_result.json": {
+      "size": 161950,
+      "sha256": "1caaa96ef457dd27ef44ad3709521fdcd352b721fee6ece3261a8d7551e37327"
+    },
+    "thermometer4_multiclass100/seed_4003/test_metrics.json": {
+      "size": 68967,
+      "sha256": "22616b8211409376e90d56eb4d53ab43ade986f7361dab3b5647e39bc248ce63"
+    },
+    "thermometer4_multiclass100/seed_4003/thresholds.json": {
+      "size": 2130,
+      "sha256": "4d3d46f1874fc06e69d9f08e6f2c214d63f42c5c625c8b277b8d79a8f8d037aa"
+    },
+    "thermometer4_multiclass100/seed_4003/validation_metrics.json": {
+      "size": 69275,
+      "sha256": "7d2f384b66f1443baec9a818d6b31b7745fdaedf2ae1f7edd0e1c5a95c9385f3"
+    },
+    "thermometer4_multiclass100/seed_4004/assembled_score_rows.csv": {
+      "size": 43498,
+      "sha256": "010fd09b0804fc160d1610227b1dd13aead22dc66751fc089673d72b94623487"
+    },
+    "thermometer4_multiclass100/seed_4004/assembled_scores.npz": {
+      "size": 2146,
+      "sha256": "9bc49ef87990e221350f882529a6b3cfeff327f594e206cf326fa35f6f3583de"
+    },
+    "thermometer4_multiclass100/seed_4004/condition_config.json": {
+      "size": 1032,
+      "sha256": "4e444349cb13ce8b9b37d46bc58312999bb9f49773a9eea85122e0afaaf89870"
+    },
+    "thermometer4_multiclass100/seed_4004/counterfactual_raw_rows.csv": {
+      "size": 20190,
+      "sha256": "52450ac84bc09f5779afc8f78d385e7fa5de7523c27a8f4944c38a6585663667"
+    },
+    "thermometer4_multiclass100/seed_4004/frozen_raw_class_sums.npz": {
+      "size": 2138,
+      "sha256": "59b9fc4ba7ff80e4b805051820f54a872b9acc668f861d71b43b4e6fc3814896"
+    },
+    "thermometer4_multiclass100/seed_4004/inactive_device_cross_talk.csv": {
+      "size": 100859,
+      "sha256": "e7731af1c826d313ca1fa99999c97112f34cd60bc48aaa1954fdbc007ab9ba81"
+    },
+    "thermometer4_multiclass100/seed_4004/model.pkl": {
+      "size": 1046155,
+      "sha256": "836d5a462bb82548d52fa2adfd50ef0a03e4e7a57562bb3d9b9b8ade3cf521a1"
+    },
+    "thermometer4_multiclass100/seed_4004/paired_comparison.csv": {
+      "size": 7101401,
+      "sha256": "68660771fc8c6fb831d3e7677355601590f7530e44dae24945d97b7f3720608e"
+    },
+    "thermometer4_multiclass100/seed_4004/predictions.npz": {
+      "size": 3969,
+      "sha256": "d46981c692dd34802ccb2f6e5be5a4ca395aad2c4e8fb671175b2bcd0a62743b"
+    },
+    "thermometer4_multiclass100/seed_4004/seed_result.json": {
+      "size": 161997,
+      "sha256": "a87193e5d1febed402c2402cebf18a01348103bd4e8d47f03b0b7b9e3d64d3d4"
+    },
+    "thermometer4_multiclass100/seed_4004/test_metrics.json": {
+      "size": 69496,
+      "sha256": "b95d055af4246e23566500f4c0dfdff89e345e23bacfc687cb14982b20bb5f61"
+    },
+    "thermometer4_multiclass100/seed_4004/thresholds.json": {
+      "size": 2117,
+      "sha256": "46995840e8292558cd704940c96cdab937246a62316a4d22b97f5a7241b462e9"
+    },
+    "thermometer4_multiclass100/seed_4004/validation_metrics.json": {
+      "size": 68791,
+      "sha256": "ce6791f6900358e4c7089bff27f1557bdbea095d267599dec2c74c0447fc5794"
+    },
+    "thermometer4_multiclass100/seed_4005/assembled_score_rows.csv": {
+      "size": 43519,
+      "sha256": "ba1e89c666c93f180a4e3e821dadac5662c7b34ad01ae2559d9b9497237437b3"
+    },
+    "thermometer4_multiclass100/seed_4005/assembled_scores.npz": {
+      "size": 2142,
+      "sha256": "a0cabd754028b5a8f2190578455e20be826b517803b3fc1e6dc8e814b6301fd6"
+    },
+    "thermometer4_multiclass100/seed_4005/condition_config.json": {
+      "size": 1032,
+      "sha256": "bbbc324eccfe10b4f7f749e8e76fa07537b28eeadf43db344a594891350d765e"
+    },
+    "thermometer4_multiclass100/seed_4005/counterfactual_raw_rows.csv": {
+      "size": 20478,
+      "sha256": "393eeea68104876673a908a224542a796a9b85c459be33087fe9a334189e5db2"
+    },
+    "thermometer4_multiclass100/seed_4005/frozen_raw_class_sums.npz": {
+      "size": 2134,
+      "sha256": "f8704ba589c21826ab62547a0278ab023af36fda78afd5a8b7d728351452e61c"
+    },
+    "thermometer4_multiclass100/seed_4005/inactive_device_cross_talk.csv": {
+      "size": 100780,
+      "sha256": "1f5583d755418d92fa50df1380d69e0db9548803087d881652b7c6e7ced919c2"
+    },
+    "thermometer4_multiclass100/seed_4005/model.pkl": {
+      "size": 1046156,
+      "sha256": "68c9ed484a946a559199eebf4eb7f69f0908f6d4fd320db982fe23161ac04b77"
+    },
+    "thermometer4_multiclass100/seed_4005/paired_comparison.csv": {
+      "size": 7110990,
+      "sha256": "0ecfb3f595261b41b2ef87fd2ba975c4a2bb2395d20a0a743d981547cd16cc96"
+    },
+    "thermometer4_multiclass100/seed_4005/predictions.npz": {
+      "size": 3836,
+      "sha256": "b170b7284fd6e013577955db5613f5e3bca276c6f28a3065f2d9c8ca19347627"
+    },
+    "thermometer4_multiclass100/seed_4005/seed_result.json": {
+      "size": 161916,
+      "sha256": "c8dd80f577723193df3d172f3785736cee2500539ca6dfa9044ba3642817e2ef"
+    },
+    "thermometer4_multiclass100/seed_4005/test_metrics.json": {
+      "size": 69573,
+      "sha256": "f1a601fd8381bd754b0688d09eb894560d42d3c8cf1f35f2126535acd49fd385"
+    },
+    "thermometer4_multiclass100/seed_4005/thresholds.json": {
+      "size": 2082,
+      "sha256": "7dcfade3c9ee5cc27bd1179454dcae5718d70995c850317dc47ae97a6df36eb0"
+    },
+    "thermometer4_multiclass100/seed_4005/validation_metrics.json": {
+      "size": 68670,
+      "sha256": "c1b4843599eba7cea75f6cdbe1c922ee44549c44b308e9581be249816d94b8fc"
+    },
+    "thermometer4_ovr100/condition_config.json": {
+      "size": 1416,
+      "sha256": "6b67aad74e872a797cc1eae21bd1a2fe179be2b94d968e2e503c1f83cee9f090"
+    },
+    "thermometer4_ovr100/condition_summary.csv": {
+      "size": 1130983,
+      "sha256": "75a8f0d1f57b8dd1e5db1debbc1178db93bdc04e5601d3b80f5f87d48e3d22ab"
+    },
+    "thermometer4_ovr100/condition_summary.json": {
+      "size": 4617552,
+      "sha256": "0ac884f91b53a88e7a39234f695e81b36c9579577215c731b8bbafcee6d085c2"
+    },
+    "thermometer4_ovr100/seed_4001/assembled_score_rows.csv": {
+      "size": 53534,
+      "sha256": "9b49883c10594c9d53f2c1ca3a1f5c505732d2acddec0412de7c858c91aaa244"
+    },
+    "thermometer4_ovr100/seed_4001/assembled_scores.npz": {
+      "size": 8354,
+      "sha256": "05c984298db2420e87c408927826f760eecb2359e65a4a52e547f37cb74b1a3e"
+    },
+    "thermometer4_ovr100/seed_4001/condition_config.json": {
+      "size": 1135,
+      "sha256": "7a80350a42143f2aff7133ffb025b2511e9bb6735217f6089e10ac798e326299"
+    },
+    "thermometer4_ovr100/seed_4001/counterfactual_raw_rows.csv": {
+      "size": 40013,
+      "sha256": "033e430efae574e1b73542b2629100c08a1f9eb5b50847a3efeb3a4406535783"
+    },
+    "thermometer4_ovr100/seed_4001/detectors/dishwasher/detector_config.json": {
+      "size": 952,
+      "sha256": "c7d7e3299523487fac8b1bcca89c8700e24505972d27cd017d28fb4ddc7a369b"
+    },
+    "thermometer4_ovr100/seed_4001/detectors/dishwasher/detector_result.json": {
+      "size": 9011,
+      "sha256": "41fd09bc945461ea8d1fd018c2253a56f8e90a1a876fd400d8ecf09d615893c5"
+    },
+    "thermometer4_ovr100/seed_4001/detectors/dishwasher/model.pkl": {
+      "size": 702957,
+      "sha256": "91c1a86eef4c053c6ffd4ce8a5014258772be92290fadf7ec1c749d8eacf9b65"
+    },
+    "thermometer4_ovr100/seed_4001/detectors/dishwasher/raw_scores.npz": {
+      "size": 4802,
+      "sha256": "debb5dc62fcd9fb823597b6d3c9a296dc3c8b8ab4a1e4e5b8b5450863ba93d4a"
+    },
+    "thermometer4_ovr100/seed_4001/detectors/dishwasher/test_raw_scores.csv": {
+      "size": 19478,
+      "sha256": "0401c9e74b9a1dd32d2dad8a25a15c66efb404c81e40fa98eb0085bfbd0e644a"
+    },
+    "thermometer4_ovr100/seed_4001/detectors/dishwasher/training_history.csv": {
+      "size": 306,
+      "sha256": "0a5f23217c15de8ad0f577f563ea741cb5f8d5627c67f3db1c6dd9073aa77036"
+    },
+    "thermometer4_ovr100/seed_4001/detectors/dishwasher/validation_raw_scores.csv": {
+      "size": 22386,
+      "sha256": "cc2f0e61cee00914b55a8f158447fe049cd8d3e0e262f9e28894997137235ef4"
+    },
+    "thermometer4_ovr100/seed_4001/detectors/dishwasher/worker_process.json": {
+      "size": 10955,
+      "sha256": "4b2fc956154b190eb645af830e69668d6d3d38ab822de20c6202a7dac7603329"
+    },
+    "thermometer4_ovr100/seed_4001/detectors/fridge/detector_config.json": {
+      "size": 948,
+      "sha256": "b8ec0091017d225293e4d214f4e42507c7f65534e2cf3c49f031729a45ad804f"
+    },
+    "thermometer4_ovr100/seed_4001/detectors/fridge/detector_result.json": {
+      "size": 9006,
+      "sha256": "5c50c9cb17c785d5707ba39191c45b2abec4c72cd6ccc53d06e304f6f0b424f3"
+    },
+    "thermometer4_ovr100/seed_4001/detectors/fridge/model.pkl": {
+      "size": 702969,
+      "sha256": "6954795f25781729ec8c8dff18122cb1b72141b5b14d0cbda7c46d0c8a8a4d7a"
+    },
+    "thermometer4_ovr100/seed_4001/detectors/fridge/raw_scores.npz": {
+      "size": 4691,
+      "sha256": "46ed19700c122804e536e87e497e11567f150020d86a3194e8e96ed987f72e20"
+    },
+    "thermometer4_ovr100/seed_4001/detectors/fridge/test_raw_scores.csv": {
+      "size": 19524,
+      "sha256": "7f0f03cfe5cf8f4d7843db70dc0febd8303dd73a73268d35522a80c35e515f95"
+    },
+    "thermometer4_ovr100/seed_4001/detectors/fridge/training_history.csv": {
+      "size": 324,
+      "sha256": "0592c60b50970608bb716cd149340269c08a262f880a913acf9bc76a9c00095c"
+    },
+    "thermometer4_ovr100/seed_4001/detectors/fridge/validation_raw_scores.csv": {
+      "size": 22438,
+      "sha256": "ab215ad068f113fd19ce974d0e2c16dec4d197b49bda9314a31be2985423dc4a"
+    },
+    "thermometer4_ovr100/seed_4001/detectors/fridge/worker_process.json": {
+      "size": 10942,
+      "sha256": "90ed17b8e6e00d66fa97597d4a71cfd8946f50a0fe5a0c1ab3230e7fbcd75630"
+    },
+    "thermometer4_ovr100/seed_4001/detectors/microwave/detector_config.json": {
+      "size": 950,
+      "sha256": "464fa730635da009043f708457652578e9d4d63448962521bbc5c0c60f4724d6"
+    },
+    "thermometer4_ovr100/seed_4001/detectors/microwave/detector_result.json": {
+      "size": 8993,
+      "sha256": "dd9e0b534a7812ac51bcde95cb46aed764ba4ff0d4b916b066ff54a68374987e"
+    },
+    "thermometer4_ovr100/seed_4001/detectors/microwave/model.pkl": {
+      "size": 702957,
+      "sha256": "d4003bebd34cb5d63c96f5308515bf81dd434ddb94756c6b836c7c859df0802c"
+    },
+    "thermometer4_ovr100/seed_4001/detectors/microwave/raw_scores.npz": {
+      "size": 4526,
+      "sha256": "9c021846fcda819973c503449fb90063fc9efbae3f6b82a0559e692fc9e65147"
+    },
+    "thermometer4_ovr100/seed_4001/detectors/microwave/test_raw_scores.csv": {
+      "size": 19504,
+      "sha256": "8262d8fd2a70d1eeff82b86fe53705560d873cf7662fcf50a24236ee62d6b690"
+    },
+    "thermometer4_ovr100/seed_4001/detectors/microwave/training_history.csv": {
+      "size": 325,
+      "sha256": "75131e632f8e039d5151fc1f951c7cf23e3ec8a3d33ea85b09d3cf311c3393aa"
+    },
+    "thermometer4_ovr100/seed_4001/detectors/microwave/validation_raw_scores.csv": {
+      "size": 22418,
+      "sha256": "88f5c5c837d97c4e1b378934d286ac183d3e2b2a6535bb3c3f7dfdccc8e084b4"
+    },
+    "thermometer4_ovr100/seed_4001/detectors/microwave/worker_process.json": {
+      "size": 10935,
+      "sha256": "7c60291b5b1968f58708ac700e28513a6ef381d48c99e8433284b11756e09703"
+    },
+    "thermometer4_ovr100/seed_4001/inactive_device_cross_talk.csv": {
+      "size": 198737,
+      "sha256": "460d697d6a8c10ee604cee994196a5df978e22b7a0a72ece942540ff073abc6e"
+    },
+    "thermometer4_ovr100/seed_4001/paired_comparison.csv": {
+      "size": 6151768,
+      "sha256": "5c34e481260fc9ef72840c9e54c323fedceb4fa69b0b38972458397c82b9fc81"
+    },
+    "thermometer4_ovr100/seed_4001/predictions.npz": {
+      "size": 9225,
+      "sha256": "e1ff1639a5eb7aa6d5fbe5a9ea63f9c0062ddb8c5a75b8d63d3c570463069bba"
+    },
+    "thermometer4_ovr100/seed_4001/seed_result.json": {
+      "size": 347270,
+      "sha256": "8dcfd072d69d5a7ac621078588907dadd36c465bbdf654395527b176fdb64315"
+    },
+    "thermometer4_ovr100/seed_4001/test_metrics.json": {
+      "size": 149572,
+      "sha256": "81cf72e32c993a5cc1aa06e304a71a8507484b19d95d54d4102df056882417bb"
+    },
+    "thermometer4_ovr100/seed_4001/thresholds.json": {
+      "size": 4195,
+      "sha256": "4a2ba7df545403bf2fd5c8ea152fbb496291117206e83b592a738ba1ccd2cca3"
+    },
+    "thermometer4_ovr100/seed_4001/validation_metrics.json": {
+      "size": 148537,
+      "sha256": "6b7a97d3384ae060b16ae8f1558b3aba0c2ada14f771620b3d609b0ee0d2a3f5"
+    },
+    "thermometer4_ovr100/seed_4002/assembled_score_rows.csv": {
+      "size": 53613,
+      "sha256": "01e745e2f109ee42c4e5b30dcf78c44baebe4d19db5f138f29acc80a817ffc29"
+    },
+    "thermometer4_ovr100/seed_4002/assembled_scores.npz": {
+      "size": 8303,
+      "sha256": "1b15f4ca853e9ef8efc9735f714b5d1750d4ff86f59976be2ac8a373ec6eee22"
+    },
+    "thermometer4_ovr100/seed_4002/condition_config.json": {
+      "size": 1136,
+      "sha256": "55090ee5ae5d9d5a97543d2d6ea40ffa7115813ee51aea1de430394e598a0ec3"
+    },
+    "thermometer4_ovr100/seed_4002/counterfactual_raw_rows.csv": {
+      "size": 40109,
+      "sha256": "1fb4b9e8f50a7e49d81f8da570d9e2b216478f19a87e4faf8c09fd094d3f820b"
+    },
+    "thermometer4_ovr100/seed_4002/detectors/dishwasher/detector_config.json": {
+      "size": 952,
+      "sha256": "d869c6f84065f49b5ac26ee6e068d864d4852649536d1d29fce748bf0fd581b7"
+    },
+    "thermometer4_ovr100/seed_4002/detectors/dishwasher/detector_result.json": {
+      "size": 8995,
+      "sha256": "1b20ea8e3481e53865bb8e6550c702a5d030f4a107959afcaaa5fb195324a141"
+    },
+    "thermometer4_ovr100/seed_4002/detectors/dishwasher/model.pkl": {
+      "size": 702969,
+      "sha256": "c3f731f8b0caa0c92d75f7a1a3043027fba504e5fd72b48d6649a8c364c574fe"
+    },
+    "thermometer4_ovr100/seed_4002/detectors/dishwasher/raw_scores.npz": {
+      "size": 4720,
+      "sha256": "77150853d2ab98183229e0e68fa32630697bc5e93e9c366dbb2bde4b3ea74450"
+    },
+    "thermometer4_ovr100/seed_4002/detectors/dishwasher/test_raw_scores.csv": {
+      "size": 19417,
+      "sha256": "8b05e340bbf4e17a7d2cd130f2cc61923472715421eb258cf0f77b624f1f5ff3"
+    },
+    "thermometer4_ovr100/seed_4002/detectors/dishwasher/training_history.csv": {
+      "size": 321,
+      "sha256": "9fb2833f4c8101bb54c3e7bb2f19601902a598e1c1f2505987fd426df1050dad"
+    },
+    "thermometer4_ovr100/seed_4002/detectors/dishwasher/validation_raw_scores.csv": {
+      "size": 22334,
+      "sha256": "5bdd19f2060cd1f06f3da5bd0c905331a5a758ede649a57e2ec156caefc5de56"
+    },
+    "thermometer4_ovr100/seed_4002/detectors/dishwasher/worker_process.json": {
+      "size": 10939,
+      "sha256": "7858286f1afcff396696a6871f83951f4a02c6c96c5619018c0db78834fa52fe"
+    },
+    "thermometer4_ovr100/seed_4002/detectors/fridge/detector_config.json": {
+      "size": 948,
+      "sha256": "a81b60ab3f358b227991a37d4c072966e2a329c25e191a730ec5d944319d33b3"
+    },
+    "thermometer4_ovr100/seed_4002/detectors/fridge/detector_result.json": {
+      "size": 8992,
+      "sha256": "d6077a59042471e59f52794ac7e00b574114c2c47862d061893dc84e099ff66d"
+    },
+    "thermometer4_ovr100/seed_4002/detectors/fridge/model.pkl": {
+      "size": 702969,
+      "sha256": "0c0d73113b86535621fa5d9f7c6b85cb6991d931419811b17510abd9734981e4"
+    },
+    "thermometer4_ovr100/seed_4002/detectors/fridge/raw_scores.npz": {
+      "size": 4504,
+      "sha256": "2c28074eac82dfbe5390930bbb48a55e7b78acff31861a2fcf4a53ae8de1541c"
+    },
+    "thermometer4_ovr100/seed_4002/detectors/fridge/test_raw_scores.csv": {
+      "size": 19366,
+      "sha256": "b7455861437ab076b551e607b75ee8558ee9a61b064612893d1716ae3cf652f6"
+    },
+    "thermometer4_ovr100/seed_4002/detectors/fridge/training_history.csv": {
+      "size": 308,
+      "sha256": "ade60b89ea3b37536d96294b5e22f0942804eb969cf569d6c84eddb8d2b3db08"
+    },
+    "thermometer4_ovr100/seed_4002/detectors/fridge/validation_raw_scores.csv": {
+      "size": 22234,
+      "sha256": "c5167d3b643aeea829b8b474fe3cb5dd05c2309054d24cff1ece40f3a6ab89a8"
+    },
+    "thermometer4_ovr100/seed_4002/detectors/fridge/worker_process.json": {
+      "size": 10928,
+      "sha256": "40eaeda3e905cb270bcb05ef3cd25c240323546b7c76153b81da5d0a92dede29"
+    },
+    "thermometer4_ovr100/seed_4002/detectors/microwave/detector_config.json": {
+      "size": 951,
+      "sha256": "0e865ed9f8881d6699a722bd78755d87c8f178d9a4ea5905c467aab3aea17580"
+    },
+    "thermometer4_ovr100/seed_4002/detectors/microwave/detector_result.json": {
+      "size": 8995,
+      "sha256": "c4cdc1ded6d235be3939fbeb7753b52c06a2c4f03d65c1c3ad8e021941961e8e"
+    },
+    "thermometer4_ovr100/seed_4002/detectors/microwave/model.pkl": {
+      "size": 702969,
+      "sha256": "3956d4a23c6359b362a47c03b7c8df15a136981d3cb46662201f3e2d5a15d2bd"
+    },
+    "thermometer4_ovr100/seed_4002/detectors/microwave/raw_scores.npz": {
+      "size": 4641,
+      "sha256": "78b57b6c36d9ff2297512404d7b26881791e0f76759fdde857b3bf5dd15c0937"
+    },
+    "thermometer4_ovr100/seed_4002/detectors/microwave/test_raw_scores.csv": {
+      "size": 19788,
+      "sha256": "fb7705057cc6880d94670c0644734a2ab6014ad73591b10080dbe3c3a40d0164"
+    },
+    "thermometer4_ovr100/seed_4002/detectors/microwave/training_history.csv": {
+      "size": 308,
+      "sha256": "fe3d36d8045110f58c58cf23a32f3fb75bc14212e3482130b7102e3848574fa4"
+    },
+    "thermometer4_ovr100/seed_4002/detectors/microwave/validation_raw_scores.csv": {
+      "size": 22688,
+      "sha256": "9f167ee352c6defaf7b6f509a60d42c2e649a187fcec4b697f4f3871550b61e1"
+    },
+    "thermometer4_ovr100/seed_4002/detectors/microwave/worker_process.json": {
+      "size": 10937,
+      "sha256": "50286250903966329e00834b32f5cb1dc2abd07fd88320bb09081dbe8e6b6177"
+    },
+    "thermometer4_ovr100/seed_4002/inactive_device_cross_talk.csv": {
+      "size": 199159,
+      "sha256": "995c69137d2b69c302c7c5d7d6005673d14021fcce3b687e2f030fb7bfa643a9"
+    },
+    "thermometer4_ovr100/seed_4002/paired_comparison.csv": {
+      "size": 6133605,
+      "sha256": "e6c522ea6a479c47dfe21ab23eb932c90720c618699299d5ba74be98ed6b81f0"
+    },
+    "thermometer4_ovr100/seed_4002/predictions.npz": {
+      "size": 9443,
+      "sha256": "454b31b5cefe468a48f39b46a5cef3433e79adc3ee81dd6daa9dc777723eab0b"
+    },
+    "thermometer4_ovr100/seed_4002/seed_result.json": {
+      "size": 347274,
+      "sha256": "3f0f8f73b515cfd854014ad4682181f87b3eecabedb5e2746fb82433f9e53a61"
+    },
+    "thermometer4_ovr100/seed_4002/test_metrics.json": {
+      "size": 149648,
+      "sha256": "642422a2cf1d0d86bbe5a813846e6544996401759b46337dbfb5606f95d4ea5f"
+    },
+    "thermometer4_ovr100/seed_4002/thresholds.json": {
+      "size": 4258,
+      "sha256": "b0435cce099c7c5c6bf0463163e0d693937084f28ffc38d7ae96aad92b4b0f73"
+    },
+    "thermometer4_ovr100/seed_4002/validation_metrics.json": {
+      "size": 148460,
+      "sha256": "38dea3b4e2fd753fc869e158744b6e749ea4c07073cab9b075fa4aeea902e69e"
+    },
+    "thermometer4_ovr100/seed_4003/assembled_score_rows.csv": {
+      "size": 53858,
+      "sha256": "0c5323986b653351468f96a0ff5cc3d3000fa0593ef0450e8dee0a270618893c"
+    },
+    "thermometer4_ovr100/seed_4003/assembled_scores.npz": {
+      "size": 8263,
+      "sha256": "96af43db32aa37c250735423eca7412d44eea2512ca73cc3572cfab5ebd58b17"
+    },
+    "thermometer4_ovr100/seed_4003/condition_config.json": {
+      "size": 1135,
+      "sha256": "86670f28bc3d0a17e2f22cbfc3bcaae6179852222eb256c670061886fbd4a069"
+    },
+    "thermometer4_ovr100/seed_4003/counterfactual_raw_rows.csv": {
+      "size": 40138,
+      "sha256": "681a6a65b4a0732d2e674ce8ef29e7830db61b14659fbd7865f01fb5c465cad3"
+    },
+    "thermometer4_ovr100/seed_4003/detectors/dishwasher/detector_config.json": {
+      "size": 951,
+      "sha256": "410d8d5effdad7719ba0f3eaed5722051c825fc5f731dad5e590c0ea452cf451"
+    },
+    "thermometer4_ovr100/seed_4003/detectors/dishwasher/detector_result.json": {
+      "size": 8995,
+      "sha256": "187126bc74e7db07bb2f141c91d2671067baddd4302ec7a9d44c3903bf01d880"
+    },
+    "thermometer4_ovr100/seed_4003/detectors/dishwasher/model.pkl": {
+      "size": 702957,
+      "sha256": "8d5f3cce3a65e5e002c13aee77369dc73a29410d92ad1b703de42e9345b7cd2e"
+    },
+    "thermometer4_ovr100/seed_4003/detectors/dishwasher/raw_scores.npz": {
+      "size": 4589,
+      "sha256": "708f93b96054d29bc4e51c6b253b417df12127cff5ae2905369fc0b8f8f47f61"
+    },
+    "thermometer4_ovr100/seed_4003/detectors/dishwasher/test_raw_scores.csv": {
+      "size": 19434,
+      "sha256": "ea909b0caa9f5b679faaa63406955e323a32eb2f5a385a197d0b919be09aa0b3"
+    },
+    "thermometer4_ovr100/seed_4003/detectors/dishwasher/training_history.csv": {
+      "size": 310,
+      "sha256": "55827919fd647f1ba7822466bd4cfa424ca4e515e76827bc9202fc010ecb5bd7"
+    },
+    "thermometer4_ovr100/seed_4003/detectors/dishwasher/validation_raw_scores.csv": {
+      "size": 22305,
+      "sha256": "40a4d472ddb0e4bc25735ef257787c02c5b61194a0add6ab7deb1e96ec1507e9"
+    },
+    "thermometer4_ovr100/seed_4003/detectors/dishwasher/worker_process.json": {
+      "size": 10939,
+      "sha256": "589c2836d1a3371692c62e1f244985e81fd5776170efb833281fbb6f9664862b"
+    },
+    "thermometer4_ovr100/seed_4003/detectors/fridge/detector_config.json": {
+      "size": 948,
+      "sha256": "d5de647afbbc54586c7d95c9371f21a65b2b0d8f7200621ac652f8aecd38acc8"
+    },
+    "thermometer4_ovr100/seed_4003/detectors/fridge/detector_result.json": {
+      "size": 8991,
+      "sha256": "4839ffd1440718404dc46b92157d205bab6e2b945e10015658bad9c791ddb767"
+    },
+    "thermometer4_ovr100/seed_4003/detectors/fridge/model.pkl": {
+      "size": 702969,
+      "sha256": "dce94e974b42a99de51f3949cbea6cac939132e9669fbd878dbe9b3d5f29cefe"
+    },
+    "thermometer4_ovr100/seed_4003/detectors/fridge/raw_scores.npz": {
+      "size": 4784,
+      "sha256": "a09f55d1c0015451b49df7758f0a2495dff630f8b209c98858ffdf6346964b7c"
+    },
+    "thermometer4_ovr100/seed_4003/detectors/fridge/test_raw_scores.csv": {
+      "size": 19742,
+      "sha256": "b3dc54f68db17d00567ffbd8f922aecb8e43ef5a337346e6e733c8d57c71290f"
+    },
+    "thermometer4_ovr100/seed_4003/detectors/fridge/training_history.csv": {
+      "size": 322,
+      "sha256": "5605001e9c6a7db36aa944e37878c66a2b32d9e3fa4b575e5d7257384ae46884"
+    },
+    "thermometer4_ovr100/seed_4003/detectors/fridge/validation_raw_scores.csv": {
+      "size": 22639,
+      "sha256": "92f4efeceff240cbdfa7a25b78c83cdf8d9c8954abeacfe6c107b70f48ea4c82"
+    },
+    "thermometer4_ovr100/seed_4003/detectors/fridge/worker_process.json": {
+      "size": 10927,
+      "sha256": "e2d79d3350d9471c8b3032f0fc6541f48ca18890d9a3f9353e4fa54c1a704cca"
+    },
+    "thermometer4_ovr100/seed_4003/detectors/microwave/detector_config.json": {
+      "size": 951,
+      "sha256": "7b79a98983ad2b0ce88ca9afcf3c733d8fd99c9947e4ac2436a48634f3358aff"
+    },
+    "thermometer4_ovr100/seed_4003/detectors/microwave/detector_result.json": {
+      "size": 8995,
+      "sha256": "1c80a8b0f91769aceac5faf3c7c10cabe2271cab6fe77a187b30106be5d75c96"
+    },
+    "thermometer4_ovr100/seed_4003/detectors/microwave/model.pkl": {
+      "size": 702957,
+      "sha256": "ab0433c91860b33a4ec04ff3e34791ca35a10e9a07bfec6dd782b11dda8c3dc1"
+    },
+    "thermometer4_ovr100/seed_4003/detectors/microwave/raw_scores.npz": {
+      "size": 4632,
+      "sha256": "a6cf6d717d22e4b0bd9370f44d53d838a34777f32cfdb891f6b5af3af8ae729b"
+    },
+    "thermometer4_ovr100/seed_4003/detectors/microwave/test_raw_scores.csv": {
+      "size": 19513,
+      "sha256": "69f2a470e98f3670588b6ecb76aadf857601c12c97bd3ddd6b18e21f01d8b498"
+    },
+    "thermometer4_ovr100/seed_4003/detectors/microwave/training_history.csv": {
+      "size": 319,
+      "sha256": "9e4b4b873c63ebbc82191399b2faae272bfc76d7941a47572b8200d618e787ba"
+    },
+    "thermometer4_ovr100/seed_4003/detectors/microwave/validation_raw_scores.csv": {
+      "size": 22439,
+      "sha256": "5908b50ddfddba6d437f67c4843c7bbde4857c3705982cdc59a33a11fabbf955"
+    },
+    "thermometer4_ovr100/seed_4003/detectors/microwave/worker_process.json": {
+      "size": 10937,
+      "sha256": "3550c1a2565949703060c56fe92b2cc2a8988f097d44bc275e0dd544ecbbe6c0"
+    },
+    "thermometer4_ovr100/seed_4003/inactive_device_cross_talk.csv": {
+      "size": 198564,
+      "sha256": "141edfda78f1479566b63014e3dfe790fe8f9a5675808c5becc86d1c29e795a3"
+    },
+    "thermometer4_ovr100/seed_4003/paired_comparison.csv": {
+      "size": 6141931,
+      "sha256": "acb38358280827b796104bed302ec31067c53538dd57174e3ba108958588242e"
+    },
+    "thermometer4_ovr100/seed_4003/predictions.npz": {
+      "size": 9187,
+      "sha256": "7c9788b2073fcb2bb25b937060d48ba4387ab8c1a2925c2a38013fd203d9c4e0"
+    },
+    "thermometer4_ovr100/seed_4003/seed_result.json": {
+      "size": 346408,
+      "sha256": "a4cb6e732eda17a11d08ce0edf698e3fcf25d66f6fb2c6e5e48367a4a6c99fce"
+    },
+    "thermometer4_ovr100/seed_4003/test_metrics.json": {
+      "size": 148618,
+      "sha256": "7f34c623b861a528d2151f6080f3f09c0090ad4072868b6eacdf3c0e934f5fc9"
+    },
+    "thermometer4_ovr100/seed_4003/thresholds.json": {
+      "size": 4225,
+      "sha256": "a14b6710a22e0a244c70eb1f24fb8ce12d4908c96f1e68bec534aba7f0114db0"
+    },
+    "thermometer4_ovr100/seed_4003/validation_metrics.json": {
+      "size": 148645,
+      "sha256": "5d0978d2d066bf332750eeb6765b74686b0fd70a040ea8b2a0861a810f7323bc"
+    },
+    "thermometer4_ovr100/seed_4004/assembled_score_rows.csv": {
+      "size": 54148,
+      "sha256": "e1becb41fb531ef4f3f0031014993861905aed5d4afb24b410cd20858c69a433"
+    },
+    "thermometer4_ovr100/seed_4004/assembled_scores.npz": {
+      "size": 8294,
+      "sha256": "c997b3ff64a856caf3214f4d0edfed8e4b7d6a2c4283f5644cf0f08e2d22f740"
+    },
+    "thermometer4_ovr100/seed_4004/condition_config.json": {
+      "size": 1135,
+      "sha256": "9e3f2b3286aec7eaf00e1e96f456c5a78cab8882ae8f9671c0baa354cdee2e21"
+    },
+    "thermometer4_ovr100/seed_4004/counterfactual_raw_rows.csv": {
+      "size": 39986,
+      "sha256": "e6d0ef13cb90a22fad43c7563b4b1cd4ee1eeda9181090600bfd2e56d27a819b"
+    },
+    "thermometer4_ovr100/seed_4004/detectors/dishwasher/detector_config.json": {
+      "size": 952,
+      "sha256": "23e51b4b2c52636c30dfb2470f8a32ec4f5578685076e54445f81ab25f25628b"
+    },
+    "thermometer4_ovr100/seed_4004/detectors/dishwasher/detector_result.json": {
+      "size": 8995,
+      "sha256": "6cd717388a794a0c391a96039bb84247df17298b677346061059542c7f78c9e6"
+    },
+    "thermometer4_ovr100/seed_4004/detectors/dishwasher/model.pkl": {
+      "size": 702969,
+      "sha256": "8e6f5cb03531bfbd264f6be3f185410259da75a858cc9225a3480a0fa057486b"
+    },
+    "thermometer4_ovr100/seed_4004/detectors/dishwasher/raw_scores.npz": {
+      "size": 4601,
+      "sha256": "882b27cbacc8bddbfebeae0e0a46e34492ae883ba49d14cc8805cd64d8e848ae"
+    },
+    "thermometer4_ovr100/seed_4004/detectors/dishwasher/test_raw_scores.csv": {
+      "size": 19404,
+      "sha256": "b64ee9b0e7d8c8e7caec8bbb5ef65c0a8a75816e5bb4dd19099e3de31680573e"
+    },
+    "thermometer4_ovr100/seed_4004/detectors/dishwasher/training_history.csv": {
+      "size": 321,
+      "sha256": "fc814f9d7c80e8667f9df569e8ae8e5ba8464d57391dbddd84d6d0a53cce52e2"
+    },
+    "thermometer4_ovr100/seed_4004/detectors/dishwasher/validation_raw_scores.csv": {
+      "size": 22268,
+      "sha256": "8975c63fcea0a953b2ce641dc05dc5c6a4c97819e14fe78d877fa70743681ecb"
+    },
+    "thermometer4_ovr100/seed_4004/detectors/dishwasher/worker_process.json": {
+      "size": 10939,
+      "sha256": "aa1adaf71a0228b4409b6fb2f654c471e9f7b35e51848636df653aefab422d7f"
+    },
+    "thermometer4_ovr100/seed_4004/detectors/fridge/detector_config.json": {
+      "size": 948,
+      "sha256": "19725ffa6a3c38fd679bf1fbf6cc0f9dc52e5140920b4da7bb98705588432762"
+    },
+    "thermometer4_ovr100/seed_4004/detectors/fridge/detector_result.json": {
+      "size": 8991,
+      "sha256": "107c310fba2bbb16690a1150ba72e2f8f0dc20b6e978a4b8ca136d68937b2808"
+    },
+    "thermometer4_ovr100/seed_4004/detectors/fridge/model.pkl": {
+      "size": 702968,
+      "sha256": "43c02b4a285a093a87467f4b61ba0b3ca83e9af596155db7822d567a2d3c7bc3"
+    },
+    "thermometer4_ovr100/seed_4004/detectors/fridge/raw_scores.npz": {
+      "size": 4710,
+      "sha256": "5d978031cb65dfae74f6bc064108dffee2746370fcf4c41ced3595ed7527a490"
+    },
+    "thermometer4_ovr100/seed_4004/detectors/fridge/test_raw_scores.csv": {
+      "size": 19643,
+      "sha256": "dcd0be4903179dba7dea2210d304cb93433e010b68debeca24d18044c3c16638"
+    },
+    "thermometer4_ovr100/seed_4004/detectors/fridge/training_history.csv": {
+      "size": 307,
+      "sha256": "9cf5b31d6c2e46fe6aa19c45b582d63c3ea87e4cb9b5cd3895c67cd1c19a381b"
+    },
+    "thermometer4_ovr100/seed_4004/detectors/fridge/validation_raw_scores.csv": {
+      "size": 22575,
+      "sha256": "7fdb825b78bbb582af78b786d08c4ab4ee3e846b257a28fc87bcb83835ef37a7"
+    },
+    "thermometer4_ovr100/seed_4004/detectors/fridge/worker_process.json": {
+      "size": 10927,
+      "sha256": "ddd28a2fd4555f431781c1fac79bc48b389ec813958d0d644ad376719cbc7cc7"
+    },
+    "thermometer4_ovr100/seed_4004/detectors/microwave/detector_config.json": {
+      "size": 950,
+      "sha256": "e15bd319710d36941a69141e0165dd3c62242426c8f06f8a8a2264761a6bfaea"
+    },
+    "thermometer4_ovr100/seed_4004/detectors/microwave/detector_result.json": {
+      "size": 8993,
+      "sha256": "7e0876f49b5652d164f1fed0cd77bc07dd9abcfe49a974316e4cd86e9e362ff2"
+    },
+    "thermometer4_ovr100/seed_4004/detectors/microwave/model.pkl": {
+      "size": 702957,
+      "sha256": "c032e2935f22ba9ba85d7a45b09fcdc3d4da999aa87a5ffa8e16811a33ce530c"
+    },
+    "thermometer4_ovr100/seed_4004/detectors/microwave/raw_scores.npz": {
+      "size": 4662,
+      "sha256": "3c9759875bbdda7a409fdd664043701506dca70154ddcd90bc6084598e5e04da"
+    },
+    "thermometer4_ovr100/seed_4004/detectors/microwave/test_raw_scores.csv": {
+      "size": 19776,
+      "sha256": "b28b2f46910f0c9a70a3469f8c27b24823d040bdb074bf0637546bcc79bf4fd6"
+    },
+    "thermometer4_ovr100/seed_4004/detectors/microwave/training_history.csv": {
+      "size": 323,
+      "sha256": "6f1efb988eaabd32210327c68eda0edac71215966559430d70eece03c688bbf3"
+    },
+    "thermometer4_ovr100/seed_4004/detectors/microwave/validation_raw_scores.csv": {
+      "size": 22696,
+      "sha256": "3f5e3fa3b3a3677f7e991ccdc8731d991ac0942729dc93ccca1e99ac3090a95a"
+    },
+    "thermometer4_ovr100/seed_4004/detectors/microwave/worker_process.json": {
+      "size": 10935,
+      "sha256": "976ebfa5d160d7b2ffadd3daad214449f341a4ec4cd8dbccbace86ee328529f1"
+    },
+    "thermometer4_ovr100/seed_4004/inactive_device_cross_talk.csv": {
+      "size": 198983,
+      "sha256": "011ac5036cacc5945b88c429e0569e63e6c1572c63bda0711539ccde1a29f700"
+    },
+    "thermometer4_ovr100/seed_4004/paired_comparison.csv": {
+      "size": 6145551,
+      "sha256": "e89cfc61c7019765965cb31913fa87734797fde282e3f14e572ba933826abb7f"
+    },
+    "thermometer4_ovr100/seed_4004/predictions.npz": {
+      "size": 9297,
+      "sha256": "10de33c732553aa5ea1dd074ff39d9ac19c932f4e9d83094c44696e44e39bda7"
+    },
+    "thermometer4_ovr100/seed_4004/seed_result.json": {
+      "size": 346193,
+      "sha256": "58aab703620826584fd26536bee69a498ac5c4418cee0264b02caaddbd8dfdbd"
+    },
+    "thermometer4_ovr100/seed_4004/test_metrics.json": {
+      "size": 149051,
+      "sha256": "406cf296b4a4298a4062216550383bfb216bdf141d6c41a844ed51d249c47981"
+    },
+    "thermometer4_ovr100/seed_4004/thresholds.json": {
+      "size": 4181,
+      "sha256": "615ecb47d1b30ac2b9da3b30e11fa4cea02a1794e18534d9c474674bbd9b1123"
+    },
+    "thermometer4_ovr100/seed_4004/validation_metrics.json": {
+      "size": 148056,
+      "sha256": "20dcf77dd49a70a44560838925dded014ac7def2a16e165b7175bf7db62e030e"
+    },
+    "thermometer4_ovr100/seed_4005/assembled_score_rows.csv": {
+      "size": 53391,
+      "sha256": "ac41b7bf540bab04e6c8de6d9991b49bbd8d3a0327d1a0ffc19831d3c0b91903"
+    },
+    "thermometer4_ovr100/seed_4005/assembled_scores.npz": {
+      "size": 8402,
+      "sha256": "f3bde8caa038116be393879c09fc58d0323574625474d52d960c3f10045343aa"
+    },
+    "thermometer4_ovr100/seed_4005/condition_config.json": {
+      "size": 1135,
+      "sha256": "7dd150fb4636846bb7b27462c99a73e48f8e0a405c128b381845343986234ad7"
+    },
+    "thermometer4_ovr100/seed_4005/counterfactual_raw_rows.csv": {
+      "size": 40484,
+      "sha256": "9da0d0559c10ebd3a03b622f0c82b067ff0ab043cfceaa3a13655ad32f05ed9a"
+    },
+    "thermometer4_ovr100/seed_4005/detectors/dishwasher/detector_config.json": {
+      "size": 952,
+      "sha256": "34931515e135501181de90f0328bba1bb99695bc884ef88492acac5d36a018e5"
+    },
+    "thermometer4_ovr100/seed_4005/detectors/dishwasher/detector_result.json": {
+      "size": 9025,
+      "sha256": "18427cc9c1a03cac107bcfed9977303e8f2f6887885edce1b6d340e1d1cbed25"
+    },
+    "thermometer4_ovr100/seed_4005/detectors/dishwasher/model.pkl": {
+      "size": 702957,
+      "sha256": "a04de42afbb9390581e6b797ec64fe37581a134afd818496bfa9a3c29c9dcd95"
+    },
+    "thermometer4_ovr100/seed_4005/detectors/dishwasher/raw_scores.npz": {
+      "size": 4723,
+      "sha256": "bafe5d924d68322542b60ac3710a5aad16851634e9782162c9b87f89be6fb510"
+    },
+    "thermometer4_ovr100/seed_4005/detectors/dishwasher/test_raw_scores.csv": {
+      "size": 19418,
+      "sha256": "fa5fc4e317e1d8c20b618a58bb8d36fc7cd816466f96e345226c5885fd6a1735"
+    },
+    "thermometer4_ovr100/seed_4005/detectors/dishwasher/training_history.csv": {
+      "size": 305,
+      "sha256": "17dfcf11f07cdb3be3b209facfc475c97734ffdd343d36a90ec16014a89cd4f2"
+    },
+    "thermometer4_ovr100/seed_4005/detectors/dishwasher/validation_raw_scores.csv": {
+      "size": 22253,
+      "sha256": "42d059b552a483f9736be9a989659097d5dafc89b99aa09db9cb56859368eb13"
+    },
+    "thermometer4_ovr100/seed_4005/detectors/dishwasher/worker_process.json": {
+      "size": 10969,
+      "sha256": "9c7ebc357828d8c3f771b27bd5ade4a0d4e22ac27d3e5a6a9e317e47ee7286c4"
+    },
+    "thermometer4_ovr100/seed_4005/detectors/fridge/detector_config.json": {
+      "size": 947,
+      "sha256": "dad589c647ade7ce8d7a9b7b6b6b335d4b3fdd96ce947894b9fbe3ff96a0fcdd"
+    },
+    "thermometer4_ovr100/seed_4005/detectors/fridge/detector_result.json": {
+      "size": 8991,
+      "sha256": "9dc1ad59a549ef4bc842e6398b3c5b06390fa54aea331478baafdbe3d399bfc7"
+    },
+    "thermometer4_ovr100/seed_4005/detectors/fridge/model.pkl": {
+      "size": 702957,
+      "sha256": "c5222561dccc25b05440fe59c82999aa9636db0b5ae509cb3bdf4724387e3d71"
+    },
+    "thermometer4_ovr100/seed_4005/detectors/fridge/raw_scores.npz": {
+      "size": 4745,
+      "sha256": "20d11c484313836f336a39c42a6cb6fbc0e8041d0081de413d89a7335f273e47"
+    },
+    "thermometer4_ovr100/seed_4005/detectors/fridge/test_raw_scores.csv": {
+      "size": 19592,
+      "sha256": "91df7bf19a231341d5cb0a914070c22d054ec89b86d88f8645417154e406cbfb"
+    },
+    "thermometer4_ovr100/seed_4005/detectors/fridge/training_history.csv": {
+      "size": 323,
+      "sha256": "a8b6bc73e124b2a00fd881fe0eadceedecf5bfa1e856a208c1a95b932d158cec"
+    },
+    "thermometer4_ovr100/seed_4005/detectors/fridge/validation_raw_scores.csv": {
+      "size": 22498,
+      "sha256": "ab22571a953791428fa7c6ac662551f552a1c7931c8aca950ae706172cfcc0ef"
+    },
+    "thermometer4_ovr100/seed_4005/detectors/fridge/worker_process.json": {
+      "size": 10927,
+      "sha256": "78f363cbd997d966e8b5a727ac1ce6b6d6899e312b3233b95c54f31cba0ee4fa"
+    },
+    "thermometer4_ovr100/seed_4005/detectors/microwave/detector_config.json": {
+      "size": 951,
+      "sha256": "0fb0226361d555156ca7dfd759c7ac3a8742e8d40e91dfaf758db720202b2810"
+    },
+    "thermometer4_ovr100/seed_4005/detectors/microwave/detector_result.json": {
+      "size": 8995,
+      "sha256": "8fb9cc6392ce4796fdab4f20085b791998301822aca31dc056d2c48134830bf6"
+    },
+    "thermometer4_ovr100/seed_4005/detectors/microwave/model.pkl": {
+      "size": 702957,
+      "sha256": "e11e5e7a27056883b59c991cf2443fd8f1a8e7172ba75258634e10e8deb3092b"
+    },
+    "thermometer4_ovr100/seed_4005/detectors/microwave/raw_scores.npz": {
+      "size": 4514,
+      "sha256": "80729fc6d062271da71718f80748da9ddbcbf4ef57d679ff0f83c9587a6b4739"
+    },
+    "thermometer4_ovr100/seed_4005/detectors/microwave/test_raw_scores.csv": {
+      "size": 19483,
+      "sha256": "4a7c60bc30e493d37b2a8bf4cbbe55507fd618463ecec8575fb473c5b250e7fb"
+    },
+    "thermometer4_ovr100/seed_4005/detectors/microwave/training_history.csv": {
+      "size": 321,
+      "sha256": "c6a1bdb085c3174fef9a463511efbfef76e4b3bc561db0e49b3bf8f67028617d"
+    },
+    "thermometer4_ovr100/seed_4005/detectors/microwave/validation_raw_scores.csv": {
+      "size": 22361,
+      "sha256": "47ed6d43324929510447f541061bb4e6327d94a9905f6ea1f53f3c2b18b521cd"
+    },
+    "thermometer4_ovr100/seed_4005/detectors/microwave/worker_process.json": {
+      "size": 10937,
+      "sha256": "549a6483e6c3964f83ca2483c6cb471f46101c1c9615574a9dc1a971ce0df083"
+    },
+    "thermometer4_ovr100/seed_4005/inactive_device_cross_talk.csv": {
+      "size": 198289,
+      "sha256": "e64e7abb9087ee958fa79aa649e2136560cf008aeff76eddd726b96e7993186f"
+    },
+    "thermometer4_ovr100/seed_4005/paired_comparison.csv": {
+      "size": 6146211,
+      "sha256": "58a10fae6cf67a29abaf505e628c3de9cd94bb72ae81701c5b6db462a8551454"
+    },
+    "thermometer4_ovr100/seed_4005/predictions.npz": {
+      "size": 9133,
+      "sha256": "5b0cf303edae95942474782cc49d90bf5a2e347aa024b0de9b381ff01b910e86"
+    },
+    "thermometer4_ovr100/seed_4005/seed_result.json": {
+      "size": 346256,
+      "sha256": "e08cb96cefd41efc704593ead0449bae9a4d41dcefd5b1bf20e1ee35c3d573e2"
+    },
+    "thermometer4_ovr100/seed_4005/test_metrics.json": {
+      "size": 148425,
+      "sha256": "ed8add93c43daac0e3a28068292b8f1af0611803909b900317f746c953c5c1e8"
+    },
+    "thermometer4_ovr100/seed_4005/thresholds.json": {
+      "size": 4206,
+      "sha256": "bb847531308a86ce19c076f0540bc4a7998b9101743e7baf08ead223b47fc143"
+    },
+    "thermometer4_ovr100/seed_4005/validation_metrics.json": {
+      "size": 148674,
+      "sha256": "20a715fbc656e96b8304fcb7617088b590213638a94d0b011360c25a09d9b0f7"
+    },
+    "thermometer4_ovr50_total_capacity_matched/condition_config.json": {
+      "size": 1458,
+      "sha256": "98e2402d6dccea4fe50711e27334901434d0d4015697d49fcdc4b1361b301e80"
+    },
+    "thermometer4_ovr50_total_capacity_matched/condition_summary.csv": {
+      "size": 1132795,
+      "sha256": "fe189c716812586584292f369c67d864268c8857bd6e121b0d1febafd9afd3cf"
+    },
+    "thermometer4_ovr50_total_capacity_matched/condition_summary.json": {
+      "size": 4619516,
+      "sha256": "e1403fa016bdf45fdb7b2d9d45b79d29768bf38ecece329fbd637ae7c383de71"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/assembled_score_rows.csv": {
+      "size": 52267,
+      "sha256": "dc0596ba6c37431ba0500faac646fbacd8a0b56492fd320a1e8ca861638355ce"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/assembled_scores.npz": {
+      "size": 7038,
+      "sha256": "b14ed7d745c73308fc68dd9d8398330c448ee4c4cb6abdb27b32dfa44b935220"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/condition_config.json": {
+      "size": 1177,
+      "sha256": "387b8059e70661c4823d8cabd4c9c4f343f3cc7991e1ce1ab007f81fe8a192fc"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/counterfactual_raw_rows.csv": {
+      "size": 38469,
+      "sha256": "d155865effd9c696711eeab573ec5115365a867b6a8a11cb69ea5223d576fe20"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/detectors/dishwasher/detector_config.json": {
+      "size": 995,
+      "sha256": "3e6440c816ffb38dde58d1e5866347d3126c372bf3b338b0526b21d296c15d15"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/detectors/dishwasher/detector_result.json": {
+      "size": 9037,
+      "sha256": "df73626d61c653df00c7b18f133d4a13fed38dd6b25f374cbbcaf16fe357dfb2"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/detectors/dishwasher/model.pkl": {
+      "size": 366349,
+      "sha256": "ef774baf09e5a23e2f3140424cbcc527b4b96029e5ecb3252e5d7ddf2ffdc5ee"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/detectors/dishwasher/raw_scores.npz": {
+      "size": 4254,
+      "sha256": "89dc8c1a998dfdaa53a2008159427c347d7b0c21ac919765ca433815256381df"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/detectors/dishwasher/test_raw_scores.csv": {
+      "size": 19307,
+      "sha256": "6dfdbb208ed3ea55cc2de54d0770fa40d8ccabdc6aa03afadc97e12113a01726"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/detectors/dishwasher/training_history.csv": {
+      "size": 354,
+      "sha256": "0193f44bf0e3c5819c4fa1b8c6fe4ceef5d5a911dbc104a2f58233dbd5bbaa4e"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/detectors/dishwasher/validation_raw_scores.csv": {
+      "size": 22203,
+      "sha256": "20427456c5742df4a914c2f1a36651d0a459963010590c67391506b9a8d4b3c2"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/detectors/dishwasher/worker_process.json": {
+      "size": 11025,
+      "sha256": "374f6e8bad52cd757953406443e9f2b05c4766bace006f473fb291dd908d955f"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/detectors/fridge/detector_config.json": {
+      "size": 991,
+      "sha256": "db7bdf3f11e8a38e076f20246320d8f51959e17ea6d709e3a6827f1ab52a4c3a"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/detectors/fridge/detector_result.json": {
+      "size": 9041,
+      "sha256": "916445dae9a58276a2d784e477fbc79a9e5c436fbf13b171c4a016637e8c33c3"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/detectors/fridge/model.pkl": {
+      "size": 366361,
+      "sha256": "c66171c22e86101311675ad2ab677064627e9e3b6f63fed09d69a600f4e6359f"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/detectors/fridge/raw_scores.npz": {
+      "size": 4241,
+      "sha256": "e2d581d5dfffa290216ab2b3ff5eef7414d65cdb59aae15237cc1be8a720e338"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/detectors/fridge/test_raw_scores.csv": {
+      "size": 19403,
+      "sha256": "be9903e244c4a69873e5b05222a9372b039277a429d71662f18859d87f944798"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/detectors/fridge/training_history.csv": {
+      "size": 322,
+      "sha256": "31ee5cce656d45dd52a515535efb00523a4fc7b43010fef355f9292a77b78584"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/detectors/fridge/validation_raw_scores.csv": {
+      "size": 22302,
+      "sha256": "fd60e161db0ec94890402445f224e78375a1cd9323340519c073a13041a69cde"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/detectors/fridge/worker_process.json": {
+      "size": 11021,
+      "sha256": "d990677b6bf7bc2cd21811745df82090c1858954cd32895100fe2ae1f4cb5fbb"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/detectors/microwave/detector_config.json": {
+      "size": 993,
+      "sha256": "f3dbde7b92246e0d85e176cd7ab12b6e75a8b081d73a380b2565fe3195a04b82"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/detectors/microwave/detector_result.json": {
+      "size": 9056,
+      "sha256": "aeb19fc3e4c55d89cf5ab3ec8632829bf0430fa650fefbf5e792c1226b3a0ccd"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/detectors/microwave/model.pkl": {
+      "size": 366348,
+      "sha256": "bbcc9ac8956537ff59f42106e5c1baa7a478fe72ac93d86c8fe50c49dbe5bc2e"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/detectors/microwave/raw_scores.npz": {
+      "size": 3986,
+      "sha256": "1dddd230dcb63f46708938c6f50ef3c6e124016f5580708296c54d13d40e2c83"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/detectors/microwave/test_raw_scores.csv": {
+      "size": 19199,
+      "sha256": "6d56f93aa6282a88bfb67dfc797b6a8f7732ec41f1dabaf7c2edee478cc8520f"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/detectors/microwave/training_history.csv": {
+      "size": 323,
+      "sha256": "44b988074203e89a3bb4b845f014fe82bbad9f7a0a1b773d88bc1b9e8cacb078"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/detectors/microwave/validation_raw_scores.csv": {
+      "size": 22067,
+      "sha256": "b85101b2bd9803e8f035a6931f0f8044726bc77abf5d019e161d8a94d2338c9c"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/detectors/microwave/worker_process.json": {
+      "size": 11042,
+      "sha256": "c8c79c09bab4974fffc847ed003eeb4e3c30555291d35f56550b1f8b3a2348d3"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/inactive_device_cross_talk.csv": {
+      "size": 197109,
+      "sha256": "d0b7230667560c874fec2e85f5b1af96e534395fa2e530c70e5dfd56a2cb7340"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/paired_comparison.csv": {
+      "size": 7116622,
+      "sha256": "c0c7ff8db9a8a21a9ec44cc553dd43de4597b5f6d55884dda99ecf1454f733a9"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/predictions.npz": {
+      "size": 9482,
+      "sha256": "d7433b6cac74cf006e144b909e9289018ef7bbe4c23094ff575de176c0eb368a"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/seed_result.json": {
+      "size": 346307,
+      "sha256": "5119c83bf97ae6d4e90ac6a19c731b4a6ec159310df939e38e0cf1c2672ab4fa"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/test_metrics.json": {
+      "size": 149166,
+      "sha256": "be1cedf46bcc20c3e8948298a56d3b7db35900499ae50dece6c0d4183c7a7c99"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/thresholds.json": {
+      "size": 4164,
+      "sha256": "232553011aefa9cdb106fc8173a1830cd42a65a7a2838cfde7ece8aca65e19ff"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4001/validation_metrics.json": {
+      "size": 147969,
+      "sha256": "d8b11562218a5262ea7ba67a2f349d25bb2af5f9dc9efe7262b11caf859f8cc5"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/assembled_score_rows.csv": {
+      "size": 51925,
+      "sha256": "66850d39ac2f1e6524f42e4aa5fab686366446de1ece34692bc200b3e79eebb2"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/assembled_scores.npz": {
+      "size": 6914,
+      "sha256": "74bce4225427f87a95c5000e1b91df9287f63aa1ff8fd304a254b846ec9c0e7b"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/condition_config.json": {
+      "size": 1178,
+      "sha256": "281d27a06d20d1217187cfe9b4dad3dfbf7966a38a61ad330c4bd0ec81e4dbaf"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/counterfactual_raw_rows.csv": {
+      "size": 38502,
+      "sha256": "efa37f0f25ed62768abaf76f0eb71d89ccee330098406dfbc546c71fab12defd"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/detectors/dishwasher/detector_config.json": {
+      "size": 995,
+      "sha256": "58d7499b0fd79869da9262a3d84e5baf07f9b19ffcf65d22bc7ac8cd2a9bdb88"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/detectors/dishwasher/detector_result.json": {
+      "size": 9066,
+      "sha256": "f717985446e4a5e29fd687ba8a1461f09de2c566c20e08903fa772e19224c861"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/detectors/dishwasher/model.pkl": {
+      "size": 366360,
+      "sha256": "d5a54774980294cc9824bc22b5aa7da7bd1d4303332e40bb522fbd69874b66dc"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/detectors/dishwasher/raw_scores.npz": {
+      "size": 4301,
+      "sha256": "e0e07c931cd494f65e92d93325d6cd7e865a678f2232dab54c73df1a1acfbb7c"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/detectors/dishwasher/test_raw_scores.csv": {
+      "size": 19237,
+      "sha256": "2194d9c4fe8a189d2a51a039bedd6656f3af6bd1b43b9168f950ca5e85da6fe7"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/detectors/dishwasher/training_history.csv": {
+      "size": 399,
+      "sha256": "88133ce081a41288c8d35e58393f0f5e3847a1e06f7544b1269b3c0e5bc19b49"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/detectors/dishwasher/validation_raw_scores.csv": {
+      "size": 22092,
+      "sha256": "54a947efcb5e0f8a369bc7290b0276198b259a847f61eda3a9686b6cce85b8f6"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/detectors/dishwasher/worker_process.json": {
+      "size": 11054,
+      "sha256": "1f59353485929de4c20df889f6ec32a96568b89e89b0b3efc48c1dfabc3155ed"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/detectors/fridge/detector_config.json": {
+      "size": 991,
+      "sha256": "450e24782bc6d3e9f20800f2f319b9480cf09fe4546113d06d7ce32f30c10fbe"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/detectors/fridge/detector_result.json": {
+      "size": 9038,
+      "sha256": "91fe7178b6e6994623ee09ed3d9eb688bef48f5f274fb6711e69f41add9f75cb"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/detectors/fridge/model.pkl": {
+      "size": 366360,
+      "sha256": "16ccd42ea2f3fe584df519af2f4f9d081a061065382dcd6414346e0a0608b397"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/detectors/fridge/raw_scores.npz": {
+      "size": 4291,
+      "sha256": "66171244f785dc527c66fad4737675749965f29c3e027c85843d8dbc96666b50"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/detectors/fridge/test_raw_scores.csv": {
+      "size": 19317,
+      "sha256": "07abe0ef42051c3a2a1fc8da9a566936a2a69989506630be3f27dc1c808c87d8"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/detectors/fridge/training_history.csv": {
+      "size": 323,
+      "sha256": "27bf610a4422d89d91a577f5d815b3fc406d3bb22483419445a2e7c672d8afda"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/detectors/fridge/validation_raw_scores.csv": {
+      "size": 22221,
+      "sha256": "d302ae47a46b4f611d93c7b89619065ba6fb400a294791cd94b8b84f61d3fad9"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/detectors/fridge/worker_process.json": {
+      "size": 11018,
+      "sha256": "e646cc551e3832742c264033913fb205a70b179c7db406b5dbc459b8924ffde9"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/detectors/microwave/detector_config.json": {
+      "size": 994,
+      "sha256": "b6f9d8f38e2ebdf5d98708b6af053364f65be720f02981e33ce147cf33dd9241"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/detectors/microwave/detector_result.json": {
+      "size": 9068,
+      "sha256": "35b7249eebdb5ec4a1490ff88048f599d08c27ab329f99d355032c0dc29c26ee"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/detectors/microwave/model.pkl": {
+      "size": 366361,
+      "sha256": "5e4ca41487c392b415138f40aedad4afd628d624fa13a0ec81e9197a75c5b5a0"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/detectors/microwave/raw_scores.npz": {
+      "size": 3794,
+      "sha256": "9e9ac0e5ca3e70cf07cfb0b9d3ee7f309a909a17661ae36fbec2d2c91fc84fab"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/detectors/microwave/test_raw_scores.csv": {
+      "size": 19205,
+      "sha256": "088057c27684215433a0b70c6e0898ed64592e6b9108dc07bd2a66f8f0544c22"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/detectors/microwave/training_history.csv": {
+      "size": 338,
+      "sha256": "594a57bcf2dcd5c9111ad5c2a5cff84a76b77ea5a45e14854e107ee8b3d4155b"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/detectors/microwave/validation_raw_scores.csv": {
+      "size": 22067,
+      "sha256": "698f3d657a5069a1adf20e02e02671d2f84d587c6fd9d4907631e89f145cf71a"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/detectors/microwave/worker_process.json": {
+      "size": 11054,
+      "sha256": "fe2cacb18d06b9246184166ccd5b9cdaa290ac42cbc973d986ac336ce209e4f5"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/inactive_device_cross_talk.csv": {
+      "size": 197211,
+      "sha256": "c0076c92060aae559eb6fe8be156c633114b29d9388a6605b99099056b753aca"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/paired_comparison.csv": {
+      "size": 7099785,
+      "sha256": "6b2a63a4db2a4dbf828385beb449d24c96175f4b56d5b3699af72b7231215f54"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/predictions.npz": {
+      "size": 9694,
+      "sha256": "881c3afc67806cad49282e3f5925ee74bb8f2394b1e15a86a83cbab35b5d8902"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/seed_result.json": {
+      "size": 347030,
+      "sha256": "dd91f034ca4dddd850389cec5f0b75327e845adf9b4cb1b9c79ac7be4b6707c3"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/test_metrics.json": {
+      "size": 148622,
+      "sha256": "4deb2d30b1473c4ae13504a34a585b14c969b16a09dd3077b77909a03e127596"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/thresholds.json": {
+      "size": 4217,
+      "sha256": "baf76c8227c0a4a68307146afc1b7b3c07e4854a2ad47c17d5edbc58b088e644"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4002/validation_metrics.json": {
+      "size": 149160,
+      "sha256": "d0ade1923cf470a70622f16147d12398a33e3323f9f4d242fb5a5be405009e42"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/assembled_score_rows.csv": {
+      "size": 52204,
+      "sha256": "4d2e5be3fe718db5fdddd5ac3de996598ce064b80274c22b4fa6986b09fbd917"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/assembled_scores.npz": {
+      "size": 6851,
+      "sha256": "d7865b7230f6ebc486d82970249919bf58487042a71b00de736084ee932c6322"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/condition_config.json": {
+      "size": 1177,
+      "sha256": "d98b9136868983760252128a3dc075dbc983e4df951daed44b3c9509c367f40f"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/counterfactual_raw_rows.csv": {
+      "size": 38492,
+      "sha256": "ae4b3bf2481acabeac20c646536f6a7a77097a32d97bceb343d1040326a3ac3e"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/detectors/dishwasher/detector_config.json": {
+      "size": 994,
+      "sha256": "cedce1c0cee8164f254994e42ef4fdecdcb056a564b2cd31f77b2fccce2cf23a"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/detectors/dishwasher/detector_result.json": {
+      "size": 9045,
+      "sha256": "6db15f8631a9ed1f95a73e802fb00e2ad3f92412b7c08ae547c3e50aa406ecbf"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/detectors/dishwasher/model.pkl": {
+      "size": 366349,
+      "sha256": "e73e4306fddbb262d2ff23ec90166f23f26164fbac70873524ed670f9d9afcd5"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/detectors/dishwasher/raw_scores.npz": {
+      "size": 4205,
+      "sha256": "e0ba115e1b590b50c9d6fb9ab7dbd4bbba3d907f8bd1e8c131f2547dd18cb24d"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/detectors/dishwasher/test_raw_scores.csv": {
+      "size": 19292,
+      "sha256": "0f6b5a10512b303ffdacb4f149ba8b02c38e8ef97aa701f459035a707beea681"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/detectors/dishwasher/training_history.csv": {
+      "size": 323,
+      "sha256": "c6b558494fd38625db8ff6f1300992009b59286e6f73bd97a718923c8beacece"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/detectors/dishwasher/validation_raw_scores.csv": {
+      "size": 22183,
+      "sha256": "478cbec65fbad91c0cb5ed061f05043f8aa0690026deeaa92ce602b07e516f63"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/detectors/dishwasher/worker_process.json": {
+      "size": 11033,
+      "sha256": "2591a2ad0b568dc7775f5396e81dbacb48d85056a7155e76a3b5c0cbaa246838"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/detectors/fridge/detector_config.json": {
+      "size": 991,
+      "sha256": "9a3deae82d8364e3c2c9a0c38b77687fe45a99e2e5c42ad1cce0ff4fdf57253a"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/detectors/fridge/detector_result.json": {
+      "size": 9052,
+      "sha256": "987201305948321515eeb1acd6499955c1771142340888ada0caf0f0c3649375"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/detectors/fridge/model.pkl": {
+      "size": 366361,
+      "sha256": "b460f58f51768c1689a2edee0d2c9ebfeaba241a8786ec29342a16559d91b082"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/detectors/fridge/raw_scores.npz": {
+      "size": 4236,
+      "sha256": "c58c6672745cef034509fc8359c5fbbb98e9d2124f49631017b9e8d235416bf0"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/detectors/fridge/test_raw_scores.csv": {
+      "size": 19374,
+      "sha256": "4153c21c619ecfee9c1cc72a91046f3bf2686eede17bb66383f759872920c032"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/detectors/fridge/training_history.csv": {
+      "size": 378,
+      "sha256": "62d63a711c9af86e07f544844f2d8a4fe278e9f84263a1962c0c820c3e6d76d6"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/detectors/fridge/validation_raw_scores.csv": {
+      "size": 22222,
+      "sha256": "b234267dfb4870455c151c2a88209cd2dca9ea8750b4f0f8f4faacd7626caae7"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/detectors/fridge/worker_process.json": {
+      "size": 11032,
+      "sha256": "0d14fb615e03e16da81d1c5e45e89c7fb86f197ba7f7dccd49c615318a986532"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/detectors/microwave/detector_config.json": {
+      "size": 994,
+      "sha256": "d175c9bd5ceb96bd82288f48331d49c37ed9849e02016c4f039580e091ffc000"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/detectors/microwave/detector_result.json": {
+      "size": 9052,
+      "sha256": "209675bc108cd92f6f66e98f1d3bc1e9cb472776887cd16c50cdd3c39e614866"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/detectors/microwave/model.pkl": {
+      "size": 366348,
+      "sha256": "31ece4c1e44731b4f77868b576ecdfb70fcfd5cf13bd46cc4350a3034740d9ac"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/detectors/microwave/raw_scores.npz": {
+      "size": 3835,
+      "sha256": "45f01f5c33090f839add9d5daa11c51a1dee650fb5d3b33be36bc757a49cbce4"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/detectors/microwave/test_raw_scores.csv": {
+      "size": 19229,
+      "sha256": "908d7c6661931c464d23d2e79f27556d3652856fde7920d9bb49bf4074b103af"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/detectors/microwave/training_history.csv": {
+      "size": 397,
+      "sha256": "9c81f9c13d6c903d1d468cb1d79d18a941131c3fc37338bbbf35d5708a6efa56"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/detectors/microwave/validation_raw_scores.csv": {
+      "size": 22118,
+      "sha256": "9bf7bc0c1310b06ab46d02c5d402f269c715b41d7b8078b89fdee72c3e444258"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/detectors/microwave/worker_process.json": {
+      "size": 11038,
+      "sha256": "4050ec630292055259ed2a2c71dd3f498606bc90176dae20ee62be6d3c3b15b1"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/inactive_device_cross_talk.csv": {
+      "size": 197265,
+      "sha256": "55a85879e7599c5fe2288c102a89ac5bfce04a868a586bac8da19acb785b22be"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/paired_comparison.csv": {
+      "size": 7101529,
+      "sha256": "09df2d69ed43d011c9b247fce254053445a60f0e753c47bb6241ca36d33075dd"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/predictions.npz": {
+      "size": 9185,
+      "sha256": "b266cb3b2eb74881f43dad00bfd8e8366d580c92d24bb23ccd10c15ab6072454"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/seed_result.json": {
+      "size": 345578,
+      "sha256": "eb98ad53d2fbd5a1fa32282410e9460446ca0415fcf62c998de8250bccc27828"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/test_metrics.json": {
+      "size": 148829,
+      "sha256": "fcfe23fb94f28c8b4c8e60da37ad8a3d9a2e1755038e48274d0e3ff9cdb87faa"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/thresholds.json": {
+      "size": 4163,
+      "sha256": "c9c17dc42961ab23331e7923c6cf84d2843a21289f14748f80fc04df348dbfa6"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4003/validation_metrics.json": {
+      "size": 147579,
+      "sha256": "50238fa072091269163123a6768f32733cc0d201e0b7f7b2d21baa7aa742ba02"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/assembled_score_rows.csv": {
+      "size": 52455,
+      "sha256": "7ff93de4170fdbd3ebd3841883536960c5251e056e104438c64ade1ff2d57020"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/assembled_scores.npz": {
+      "size": 6823,
+      "sha256": "734c12b23336a4c59f8c811306d559d3437de23a76477ba1281830c5fad3876a"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/condition_config.json": {
+      "size": 1177,
+      "sha256": "2daefc789b0fd4e2b4790a3efcd98e7cb02b122b6678289a0d0061e624bafd79"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/counterfactual_raw_rows.csv": {
+      "size": 38452,
+      "sha256": "a573529113e30599a3131273dc88ca4525c4226037b77b57d9bf9d1b764f4694"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/detectors/dishwasher/detector_config.json": {
+      "size": 995,
+      "sha256": "1c8a98726a8a2c9bdbaba79a02f48dd56462ed85ffdcf283d138c5112cbafa85"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/detectors/dishwasher/detector_result.json": {
+      "size": 9068,
+      "sha256": "160845452e795201c40259fc67e4a5b5c2117fe721961bbdf2dc3d9628e0fae8"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/detectors/dishwasher/model.pkl": {
+      "size": 366360,
+      "sha256": "5b6581abae81f091308aa00e8334aa7b988a487b135d10e38730bb4bc9422373"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/detectors/dishwasher/raw_scores.npz": {
+      "size": 3920,
+      "sha256": "4ec0071ad4c0bf6161fbdaaa9cd2c5b1960d39fd2a3ea6d9ea18043c46be58b3"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/detectors/dishwasher/test_raw_scores.csv": {
+      "size": 19266,
+      "sha256": "d77c9b2c338b0c2d069d42755494725f43b4b621af47b3c504935794eedfe3d3"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/detectors/dishwasher/training_history.csv": {
+      "size": 320,
+      "sha256": "94648e87b19ce0802c1fe386495eab25b0284812a4b447ee99dbdc2a68baff6d"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/detectors/dishwasher/validation_raw_scores.csv": {
+      "size": 22095,
+      "sha256": "8308cfe99a9769313024a6a6f64d4dfde171109ad8543ecfeedd8ad5828d4a1d"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/detectors/dishwasher/worker_process.json": {
+      "size": 11056,
+      "sha256": "78a901928b92c637ee3ce46ad6500144a19596ff25e1cbaf4d4ad31a2fb42d97"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/detectors/fridge/detector_config.json": {
+      "size": 991,
+      "sha256": "5ffb7adc41deeab0c587c8af78960a545f49752ea7ef0495e6846f055541faba"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/detectors/fridge/detector_result.json": {
+      "size": 9066,
+      "sha256": "1edf39d527e1ba962c83747eda1791d31315aba9d07003b0762026076732d20d"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/detectors/fridge/model.pkl": {
+      "size": 366360,
+      "sha256": "e354fd9335e7dd0c3f863d9e319c700bcdc523c51eaa54d32655fbb2477caa6c"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/detectors/fridge/raw_scores.npz": {
+      "size": 4258,
+      "sha256": "1b1e283719d92095dc380338c352e4b86b3788a7a422f9e42c9beede22aa9a15"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/detectors/fridge/test_raw_scores.csv": {
+      "size": 19379,
+      "sha256": "8149a819b8a5087364abbd905e7f3f75f8aa25bfe3c6bf822244faf4e3073130"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/detectors/fridge/training_history.csv": {
+      "size": 352,
+      "sha256": "de96eef396ce15ac665648bf3f276c4739c9dbbab13857d7b1371e342072e345"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/detectors/fridge/validation_raw_scores.csv": {
+      "size": 22291,
+      "sha256": "14c82b52e34443afa616c5f67e1de19c851c00b202bafc72c75c643cf505cf4e"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/detectors/fridge/worker_process.json": {
+      "size": 11046,
+      "sha256": "6d25a56e2cf97190fc73261e6bbaaa370bb04d204f44e20265dbb4ee14a32555"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/detectors/microwave/detector_config.json": {
+      "size": 993,
+      "sha256": "4448a4395cc266daa34520651c728db61d690161fb86c9ef7266fbb83209bfce"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/detectors/microwave/detector_result.json": {
+      "size": 9060,
+      "sha256": "0d862f14358d1d106ddf30967c26a4512ad9d8ead5fbcd41f4f79f3b3df78c06"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/detectors/microwave/model.pkl": {
+      "size": 366348,
+      "sha256": "c99b8cb957c9ab5f0756104a14bb3e67a2352e2e5c78372a2efec947c232c7b4"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/detectors/microwave/raw_scores.npz": {
+      "size": 4037,
+      "sha256": "a71236d030d12b6898e236cb75fb2bf5462249727616d0956f79ce0a8734192e"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/detectors/microwave/test_raw_scores.csv": {
+      "size": 19348,
+      "sha256": "fe4172da5f5a4052a8ec2be4e8ed6c201926e6faaba609b73c90ed8affc31ef9"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/detectors/microwave/training_history.csv": {
+      "size": 384,
+      "sha256": "41b1b41606c92a9dcb876e81c05dd0b3f1671d108d7ed40a6cbcde6b1f5a76cb"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/detectors/microwave/validation_raw_scores.csv": {
+      "size": 22290,
+      "sha256": "e9d534ce667ddfd50fa2a9ecde863612bd012bb5ba7bf6c98691d52517bed2d2"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/detectors/microwave/worker_process.json": {
+      "size": 11046,
+      "sha256": "9cb54c227be6386cd02eb433d6b229057bba32d1486b2337241235c9d9e95cf5"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/inactive_device_cross_talk.csv": {
+      "size": 197385,
+      "sha256": "6290fdf3b0d1c61a9b77b9c85fab11571e44e35648d8c187fef80076bd4ec7d6"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/paired_comparison.csv": {
+      "size": 7098468,
+      "sha256": "7d1760c56812d6ca5a4694a85a0809c6c9cee5974b3ae5bb74619f1a93224bab"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/predictions.npz": {
+      "size": 9512,
+      "sha256": "f27bf9c81e112fe3cd274e2ebaa5ab3c91c871d4f7b5e1363a5747fe33cb0b50"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/seed_result.json": {
+      "size": 347842,
+      "sha256": "d08ec3349f17102b9e53d1b7020e7c58a2a76f8a6aa58dda1954b9ae117db774"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/test_metrics.json": {
+      "size": 149606,
+      "sha256": "3e8eb9fdd32f5ebeb79795a53711ae0565514214b4b02d4895319f0b5fc920a9"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/thresholds.json": {
+      "size": 4186,
+      "sha256": "5881bc72b989a46c75be8d8e6e0c35ff5c030de0ae87b1a38007e69b0d8ebd98"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4004/validation_metrics.json": {
+      "size": 149028,
+      "sha256": "7962f60919544a1652057ae3b5bf6bb1f8b6de7096f2a84f866deaea4840c464"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/assembled_score_rows.csv": {
+      "size": 52165,
+      "sha256": "09b85aafc098163701b54940544a507dcb6616688180d97395030d102e6cd90c"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/assembled_scores.npz": {
+      "size": 6806,
+      "sha256": "9ab7184b249462718496814ae39b3c598ae00147aeaa1974877a0fef600a1b0e"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/condition_config.json": {
+      "size": 1177,
+      "sha256": "2ecbb42c49a7fbf2138467f660cbebf76da4ed8ed7dde32cb38a47101db8e178"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/counterfactual_raw_rows.csv": {
+      "size": 38126,
+      "sha256": "71df7a34eb3276a29638d51755ffb483fd7107b5bedf3bc104ab45a9ce927195"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/detectors/dishwasher/detector_config.json": {
+      "size": 995,
+      "sha256": "9f0c3309374bbdd0ef1352a204484cdd22a8517dac2304d4393f008aed95d9da"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/detectors/dishwasher/detector_result.json": {
+      "size": 9057,
+      "sha256": "ff9fb919c90f184f4ffdcdb56fb76cff4f728c79ab005bd395a82abf8a8937ea"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/detectors/dishwasher/model.pkl": {
+      "size": 366348,
+      "sha256": "a2bad043c9ad0697e3c7251f13e7b09edb9e65f53c1d019e6de12c5292c7c9d8"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/detectors/dishwasher/raw_scores.npz": {
+      "size": 4214,
+      "sha256": "873d781bc80cdb8a81c9257d28a3224f71d3488a406718ee4dd45bff954f0435"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/detectors/dishwasher/test_raw_scores.csv": {
+      "size": 19265,
+      "sha256": "5ef965841d17fa7758f1b83be92aafc7d6dbffc7e5b5c9f5ffb52053791313f4"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/detectors/dishwasher/training_history.csv": {
+      "size": 322,
+      "sha256": "78d90bb55216a0b22671ab2c985a677eaa68e36165ca722dfd545eec2ce17036"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/detectors/dishwasher/validation_raw_scores.csv": {
+      "size": 22159,
+      "sha256": "bb2ae62d3ae0a30bbc041e840d43412687002632e0ff6f81321c9df9082eb9bc"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/detectors/dishwasher/worker_process.json": {
+      "size": 11045,
+      "sha256": "72210bf9d9bca38798f19a3ace6525a91a5ddd7e451178d322b2ab7d9345d2d2"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/detectors/fridge/detector_config.json": {
+      "size": 990,
+      "sha256": "14f1f349312382d0266ddef89b970f7ff2a09172fd1588a516e8132c88517df8"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/detectors/fridge/detector_result.json": {
+      "size": 9067,
+      "sha256": "6f2ce14e9efde56578f631263ec4d372b7783682d50d6d2cb06958582dc8ec44"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/detectors/fridge/model.pkl": {
+      "size": 366348,
+      "sha256": "7d1ef2d9b72c4cc9a77f8e740b33190cb606d046324b40b1eb47e180faba85c0"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/detectors/fridge/raw_scores.npz": {
+      "size": 4180,
+      "sha256": "a81102758022e9cca87d95a4734570d699f0132eb1f5828345aef8951e28a2a9"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/detectors/fridge/test_raw_scores.csv": {
+      "size": 19357,
+      "sha256": "db32a138a1fcb226b8965c4ec2017c5854f1fe6597eea089abd3b329b0a06ee0"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/detectors/fridge/training_history.csv": {
+      "size": 399,
+      "sha256": "f524e43832d19d1167f0867b1684d55c6f18d8a5403509e0634dd41785a942de"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/detectors/fridge/validation_raw_scores.csv": {
+      "size": 22244,
+      "sha256": "d46aae32f95805a53c1dd58d8a2f41e8059bef046eb6d665c043ab236f7be444"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/detectors/fridge/worker_process.json": {
+      "size": 11047,
+      "sha256": "1977bccc3c996414573b60d9dc09264fa9b625c4eb21e6d12373820a4bdee78a"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/detectors/microwave/detector_config.json": {
+      "size": 994,
+      "sha256": "b1a834148da5349d976720ebf70a6a2ffdaab929931dad5cba6c4cf5291ef6d2"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/detectors/microwave/detector_result.json": {
+      "size": 9056,
+      "sha256": "cfba4ac2fed001c2d4d15bb37c1b960e9528d38f4656dd8ab4c91981b3ac5915"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/detectors/microwave/model.pkl": {
+      "size": 366349,
+      "sha256": "76536c3ee1d3c0752edb854b00a31b58257a8746e1762fee2c2fe494ccf9f094"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/detectors/microwave/raw_scores.npz": {
+      "size": 3963,
+      "sha256": "badb1ce6f0ccfe9f416842effedc7f9f3cd1954de325cafed3646b1496020ca8"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/detectors/microwave/test_raw_scores.csv": {
+      "size": 19236,
+      "sha256": "755281975360d3bcf15410b9924050313e7de6b6bddbba487d1c3f99c0132de5"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/detectors/microwave/training_history.csv": {
+      "size": 350,
+      "sha256": "f69d35d0d36fc9bac39d0bf639a3adff7586cf7025f207c087733f4b1975994b"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/detectors/microwave/validation_raw_scores.csv": {
+      "size": 22118,
+      "sha256": "476ed7d767d2617f5621b9106fffe63c6a7c0d57bdf7786132e8d9efb931f800"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/detectors/microwave/worker_process.json": {
+      "size": 11042,
+      "sha256": "b99d9224475c88fb660a314af03dbb8c1d693fc8fd81ff21025cc618f30c3180"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/inactive_device_cross_talk.csv": {
+      "size": 197158,
+      "sha256": "0ce38510ced0cf77a37878b672439a9d5899d7698c4f7aadf086b1e54d739beb"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/paired_comparison.csv": {
+      "size": 7120051,
+      "sha256": "823b43fdcfaa3cadf33048e5788add7c7eb6def582ae5b228be28e068b1c9b54"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/predictions.npz": {
+      "size": 9174,
+      "sha256": "fad5a5a03418e5f531b964e95f9b938cb04c46ff61baf089c79b70f6e423fcf0"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/seed_result.json": {
+      "size": 346513,
+      "sha256": "b21358a9d1acdbd5be31e5974babdbff93ae35ea02794303a9e2758e8288102a"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/test_metrics.json": {
+      "size": 149040,
+      "sha256": "b450bcad39e0fbb28a491d2d930ac1a3d2b572a58074fb1e6f6aaf9a8ad77274"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/thresholds.json": {
+      "size": 4165,
+      "sha256": "c53ae22af02e3ba0eb7235fc0b55623a1aed4c75fac6d25ca1b4c2594c60e41e"
+    },
+    "thermometer4_ovr50_total_capacity_matched/seed_4005/validation_metrics.json": {
+      "size": 148254,
+      "sha256": "2e1a104a93368322fa294c602b77dc22718998ddf82ccf83697c7c05b27889ca"
+    },
+    "tmu_binary_api_audit.json": {
+      "size": 1048,
+      "sha256": "c552c33f78b4ce5c92e17d20030959e4aaf0703d09bc5d96355fb348b7540768"
+    }
+  },
+  "passed": true
+}

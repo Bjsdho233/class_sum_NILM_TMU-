@@ -1,0 +1,190 @@
+{
+  "experiment_id": "round3a_tmu_multiclass_vs_independent_one_vs_rest_class_sum_test",
+  "experiment_name": "Round 3A — TMU multiclass versus independent one-vs-rest class-sum test",
+  "research_question": "Does replacing one competitive three-class cTM with three independent one-vs-rest binary cTMs restore fridge and triple raw class-sum response?",
+  "conditions": [
+    {
+      "condition_id": "binary4_multiclass100",
+      "condition_display_name": "Ordinary binary 4-bit encoding with one three-class multiclass TM, 100 clauses per class",
+      "encoding": "binary4",
+      "architecture": "one_three_class_multiclass_tm",
+      "number_of_clauses": 100,
+      "model_count": 1,
+      "total_class_clauses": 300,
+      "clauses_per_target_class": 100,
+      "training_rows_per_model_per_epoch": 150,
+      "training_rows_per_ensemble_per_epoch": 150,
+      "source": "strictly_reused_frozen_five_seed_reference"
+    },
+    {
+      "condition_id": "thermometer4_multiclass100",
+      "condition_display_name": "Thermometer 4-bit feature-matched encoding with one three-class multiclass TM, 100 clauses per class",
+      "encoding": "thermometer4",
+      "architecture": "one_three_class_multiclass_tm",
+      "number_of_clauses": 100,
+      "model_count": 1,
+      "total_class_clauses": 300,
+      "clauses_per_target_class": 100,
+      "training_rows_per_model_per_epoch": 150,
+      "training_rows_per_ensemble_per_epoch": 150,
+      "source": "strictly_reused_frozen_five_seed_reference"
+    },
+    {
+      "condition_id": "binary4_ovr100",
+      "condition_display_name": "Ordinary binary 4-bit encoding with three independent one-vs-rest TMs, 100 clauses per class",
+      "encoding": "binary4",
+      "architecture": "three_independent_one_vs_rest_binary_tms",
+      "number_of_clauses": 100,
+      "model_count": 3,
+      "total_class_clauses": 600,
+      "clauses_per_target_class": 100,
+      "training_rows_per_model_per_epoch": 150,
+      "training_rows_per_ensemble_per_epoch": 450,
+      "source": "new_independent_binary_training"
+    },
+    {
+      "condition_id": "thermometer4_ovr100",
+      "condition_display_name": "Thermometer 4-bit feature-matched encoding with three independent one-vs-rest TMs, 100 clauses per class",
+      "encoding": "thermometer4",
+      "architecture": "three_independent_one_vs_rest_binary_tms",
+      "number_of_clauses": 100,
+      "model_count": 3,
+      "total_class_clauses": 600,
+      "clauses_per_target_class": 100,
+      "training_rows_per_model_per_epoch": 150,
+      "training_rows_per_ensemble_per_epoch": 450,
+      "source": "new_independent_binary_training"
+    },
+    {
+      "condition_id": "binary4_ovr50_total_capacity_matched",
+      "condition_display_name": "Ordinary binary 4-bit encoding with total-capacity-matched three independent one-vs-rest TMs, 50 clauses per class",
+      "encoding": "binary4",
+      "architecture": "three_independent_one_vs_rest_binary_tms",
+      "number_of_clauses": 50,
+      "model_count": 3,
+      "total_class_clauses": 300,
+      "clauses_per_target_class": 50,
+      "training_rows_per_model_per_epoch": 150,
+      "training_rows_per_ensemble_per_epoch": 450,
+      "source": "new_independent_binary_training"
+    },
+    {
+      "condition_id": "thermometer4_ovr50_total_capacity_matched",
+      "condition_display_name": "Thermometer 4-bit feature-matched encoding with total-capacity-matched three independent one-vs-rest TMs, 50 clauses per class",
+      "encoding": "thermometer4",
+      "architecture": "three_independent_one_vs_rest_binary_tms",
+      "number_of_clauses": 50,
+      "model_count": 3,
+      "total_class_clauses": 300,
+      "clauses_per_target_class": 50,
+      "training_rows_per_model_per_epoch": 150,
+      "training_rows_per_ensemble_per_epoch": 450,
+      "source": "new_independent_binary_training"
+    }
+  ],
+  "model_root_seeds": [
+    4001,
+    4002,
+    4003,
+    4004,
+    4005
+  ],
+  "child_seed_rule": "SeedSequence([root_seed, device_id]).generate_state(1, uint32)",
+  "child_seed_mapping": {
+    "4001": {
+      "fridge": 3128901855,
+      "microwave": 599029896,
+      "dishwasher": 2139074655
+    },
+    "4002": {
+      "fridge": 2377668939,
+      "microwave": 4017247776,
+      "dishwasher": 3593098656
+    },
+    "4003": {
+      "fridge": 3765266615,
+      "microwave": 1022361706,
+      "dishwasher": 885602160
+    },
+    "4004": {
+      "fridge": 2148852609,
+      "microwave": 214607173,
+      "dishwasher": 2608344546
+    },
+    "4005": {
+      "fridge": 116107519,
+      "microwave": 1339091913,
+      "dishwasher": 1256756794
+    }
+  },
+  "frozen_data_source": "D:\\projects\\class_sum_rTM_NILM\\results\\phase2_tmu_encoding_ablation_20260809_verified",
+  "frozen_model": {
+    "class": "tmu.models.classification.vanilla_classifier.TMClassifier",
+    "T": 20,
+    "s": 6.0,
+    "epochs": 10,
+    "platform": "CPU",
+    "feature_negation": true,
+    "weighted_clauses": false,
+    "clip_class_sum": false,
+    "return_class_sums": true
+  },
+  "training": {
+    "train_rows": 150,
+    "per_detector_labels": "50 target present, 100 other-appliance rest",
+    "background_rows": 0,
+    "overlap_rows": 0,
+    "resampling": false,
+    "class_weighting": false
+  },
+  "score_semantics": {
+    "primary": "binary class 1 S_present assembled in fridge/microwave/dishwasher order",
+    "secondary": "margin=S_present-S_absent and native independent binary prediction",
+    "OVR100_S_present_range": [
+      -50,
+      50
+    ],
+    "OVR100_margin_range": [
+      -100,
+      100
+    ],
+    "OVR50_S_present_range": [
+      -25,
+      25
+    ],
+    "OVR50_margin_range": [
+      -50,
+      50
+    ],
+    "OVR50_normalization": "raw / (number_of_clauses/2); raw integer retained"
+  },
+  "implementation_gate": "every OVR100 detector validation k=1 target-vs-other margin AUROC >= 0.95",
+  "interpretation": {
+    "stable_across_roots": "strictly positive paired delta in at least 4 of 5 root seeds",
+    "isolated_evidence_intact": "for every device, E_iso > 0 in at least 80% of groups in at least 4 of 5 roots",
+    "stable_fridge_route": "candidate pair strict is nonzero in at least 4 of 5 roots",
+    "inactive_cross_talk_not_large": "OVR minus multiclass inactive positive-rate delta is <= 0.10 for isolated and pair",
+    "OVR50_same_direction": "mean paired deltas for pair strict, triple strict, fridge E_pair and fridge E_triple are all positive",
+    "strong_support": [
+      "both encodings meet the OVR100 criteria below; thermometer-only improvement remains partial support",
+      "OVR100 pair and triple strict improve in at least 4/5 roots",
+      "OVR100 triple strict is nonzero in at least 4/5 roots",
+      "fridge E_pair and E_triple improve in at least 4/5 roots",
+      "at least two fridge routes gain stable joint response",
+      "isolated evidence remains intact",
+      "inactive positive-rate increase is no larger than 0.10",
+      "OVR50 moves in the same direction on all four registered endpoints"
+    ],
+    "partial_support": "pair-only, route-limited, fridge-limited, capacity-only, margin-only, or encoding-by-topology improvement",
+    "no_support": "OVR learns isolated discrimination but S_present mechanism does not improve"
+  },
+  "not_run": [
+    "background training",
+    "overlap training",
+    "thermometer15",
+    "REDD",
+    "rTM",
+    "streaming",
+    "Round 3B"
+  ]
+}

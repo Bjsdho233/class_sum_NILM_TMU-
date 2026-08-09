@@ -1,0 +1,49 @@
+{
+  "experiment_id": "round3a_tmu_multiclass_vs_independent_one_vs_rest_class_sum_test",
+  "experiment_name": "Round 3A — TMU multiclass versus independent one-vs-rest class-sum test",
+  "condition_id": "binary4_ovr50_total_capacity_matched",
+  "condition_display_name": "Ordinary binary 4-bit encoding with total-capacity-matched three independent one-vs-rest TMs, 50 clauses per class",
+  "encoding": "binary4",
+  "architecture": "three_independent_one_vs_rest_binary_tms",
+  "number_of_clauses": 50,
+  "model_count": 3,
+  "total_class_clauses": 300,
+  "clauses_per_target_class": 50,
+  "training_rows_per_model_per_epoch": 150,
+  "training_rows_per_ensemble_per_epoch": 450,
+  "source": "new_independent_binary_training",
+  "model_root_seeds": [
+    4001,
+    4002,
+    4003,
+    4004,
+    4005
+  ],
+  "child_seed_mapping": {
+    "4001": {
+      "fridge": 3128901855,
+      "microwave": 599029896,
+      "dishwasher": 2139074655
+    },
+    "4002": {
+      "fridge": 2377668939,
+      "microwave": 4017247776,
+      "dishwasher": 3593098656
+    },
+    "4003": {
+      "fridge": 3765266615,
+      "microwave": 1022361706,
+      "dishwasher": 885602160
+    },
+    "4004": {
+      "fridge": 2148852609,
+      "microwave": 214607173,
+      "dishwasher": 2608344546
+    },
+    "4005": {
+      "fridge": 116107519,
+      "microwave": 1339091913,
+      "dishwasher": 1256756794
+    }
+  }
+}

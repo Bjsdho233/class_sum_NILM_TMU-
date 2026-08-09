@@ -1,0 +1,129 @@
+{
+  "experiment_id": "round3a_tmu_multiclass_vs_independent_one_vs_rest_class_sum_test",
+  "experiment_name": "Round 3A — TMU multiclass versus independent one-vs-rest class-sum test",
+  "source_root": "D:\\projects\\class_sum_rTM_NILM",
+  "file_count": 30,
+  "files": {
+    "code_snapshot_manifest.json": {
+      "size": 4768,
+      "sha256": "d1c45edc65578b1c8adee4d4810826818e0585dc222f84f5ff5426c55c37c4de"
+    },
+    "pyproject.toml": {
+      "size": 515,
+      "sha256": "54395a28f3f8b9ca4b3da634e7e501b6f77d9198be943788f94b76c17de5a8dc"
+    },
+    "README.md": {
+      "size": 1221,
+      "sha256": "c3ed91148388a36b50deb178344b9748b68bfbd93d6e5db771dec3092ae5ba98"
+    },
+    "run_tmu_class_sum_multiseed.py": {
+      "size": 138,
+      "sha256": "60cd514bacc7780bd48cc50c56711f25a47b609580e4cd2aa09a117fd3a653d0"
+    },
+    "run_tmu_encoding_ablation.py": {
+      "size": 136,
+      "sha256": "1ab57ed44bc9a9b8819d7361f24d34fa7a818282e550bc67a6238e64e89d10b6"
+    },
+    "run_tmu_objective_ablation.py": {
+      "size": 162,
+      "sha256": "60f299d26646e972ee0e5d4b3e494168f9697bb445a0d7d9d65bb0ba2d06031c"
+    },
+    "scripts/archive_encoding_results.py": {
+      "size": 5128,
+      "sha256": "b1970521bcb6a3b987c5f038ddd465dc30f4d2e53d3f5908f0837e51441fe415"
+    },
+    "scripts/export_source_reference.py": {
+      "size": 4160,
+      "sha256": "d23af803d188185e80243eb15146676061e13698c9328814c8871cba4047eceb"
+    },
+    "scripts/verify_encoding_results.py": {
+      "size": 8955,
+      "sha256": "aace907f54aa98e6f045f7c080326125d078220d94929c37ada105508f36b57d"
+    },
+    "scripts/verify_round3a_results.py": {
+      "size": 20896,
+      "sha256": "b1afdb7e8ec5759201feec5978d5241ff2b476cc09b1cdcab6ec033fc7f8bfec"
+    },
+    "simulator.py": {
+      "size": 14521,
+      "sha256": "ee7a213cf80aa01f4eb815b62c68d57aa77b579929b58e671bcdf17d08436d99"
+    },
+    "src/class_sum_rtm_nilm/__init__.py": {
+      "size": 95,
+      "sha256": "0f0a2d335851f6023337079ed1344f0dad88546bf7ad002e92583d3c21702cb6"
+    },
+    "src/class_sum_rtm_nilm/config.py": {
+      "size": 3327,
+      "sha256": "621cb57e5828ed65d083be7c16c4e7256cf7259109b94aa2acd78bfa4ed92ea9"
+    },
+    "src/class_sum_rtm_nilm/data.py": {
+      "size": 24324,
+      "sha256": "a46f252a65d9ce3176f836d6385a4ff2be9612c0fcddf7e99a15c54b1a7b2f4e"
+    },
+    "src/class_sum_rtm_nilm/encoding_ablation.py": {
+      "size": 75076,
+      "sha256": "e665f490903f499ebdb895e57553effcc7e0a6cc38705b06f38aff419a4f4ac7"
+    },
+    "src/class_sum_rtm_nilm/experiment.py": {
+      "size": 32071,
+      "sha256": "2a9abe52ac81737dfc02c1421ee8c628d4a008be3cfe525ec12ad15b1267c0bb"
+    },
+    "src/class_sum_rtm_nilm/metrics.py": {
+      "size": 21472,
+      "sha256": "329682e863574e56771261627cb206a0b1e630b889431b660bc1b9fd9c4cc25e"
+    },
+    "src/class_sum_rtm_nilm/objective_ablation.py": {
+      "size": 179579,
+      "sha256": "5edea060e485e23386606f05989b8ab9964a5f268e484ade0533a3e6e273b225"
+    },
+    "src/class_sum_rtm_nilm/reporting.py": {
+      "size": 24708,
+      "sha256": "33315bf29a728e84b22f24cd776ba32a85f3cb0f8830d99b95f6fdec5f4b64ff"
+    },
+    "src/class_sum_rtm_nilm/tmu_adapter.py": {
+      "size": 5371,
+      "sha256": "8dbc0af84b910e3ab9965be495fb106db3bcd5e01f871a38e0e8c5c166590cd5"
+    },
+    "src/class_sum_rtm_nilm/tmu_ovr_adapter.py": {
+      "size": 7927,
+      "sha256": "61733a594df3720e48bb26a098166da199cee34955bff903a7a764fa0474a42c"
+    },
+    "tests/test_data_pipeline.py": {
+      "size": 8556,
+      "sha256": "072cb845220ed3b7a32576bf6b5d8bbb9b4bad7ef07813c6c22960be45d4b087"
+    },
+    "tests/test_encoding.py": {
+      "size": 7379,
+      "sha256": "f9b91f9a913ae922a85f10038f3ebb6f53d51a12cb4bf802724500ba9669576c"
+    },
+    "tests/test_encoding_ablation.py": {
+      "size": 14425,
+      "sha256": "80b69f8e57526055c93fdbba30022c865eca6bdf59fa787e6221e95f84c9e618"
+    },
+    "tests/test_experiment.py": {
+      "size": 9205,
+      "sha256": "b974a4f250466218f9d1022c022dc17d282b35ad2aca64c4512606a37d4574eb"
+    },
+    "tests/test_objective_ablation.py": {
+      "size": 21330,
+      "sha256": "af267ced2d5b3bf49cc08b80d984c9af308e1e71880b47d12920cfc35f3970fb"
+    },
+    "tests/test_simulator.py": {
+      "size": 14345,
+      "sha256": "34822a0447edeb773dd5bed32b527f1a96f783cce3cf278794ca10993378bdc9"
+    },
+    "tests/test_tmu_adapter.py": {
+      "size": 6522,
+      "sha256": "f558643255d4c1bcc4bf3a36a4afca1328eb955b9e14d5c99eb627d14a5b24f9"
+    },
+    "tests/test_tmu_ovr_adapter.py": {
+      "size": 9662,
+      "sha256": "f6939790536a47e7738bf3b7f46c8eae72838764b4aa852b1ca3a6c48c166062"
+    },
+    "uv.lock": {
+      "size": 281144,
+      "sha256": "87dd4a9aa3d8263657ecd91663d2b1681f4ede06be66b63ee0ffffec8313b503"
+    }
+  },
+  "manifest_excludes_self": true
+}

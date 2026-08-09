@@ -1,0 +1,174 @@
+{
+  "baseline_dir": "D:\\projects\\class_sum_rTM_NILM\\temp\\class_sum_tmu",
+  "root_files_present": {
+    "data_hashes.json": true,
+    "multiseed_summary.json": true,
+    "multiseed_summary.csv": true,
+    "shared_phase2_dataset.npz": true,
+    "shared_phase2_metadata.json": true
+  },
+  "root_files_sha256": {
+    "data_hashes.json": "6558ed8e93d4184bac0eeb0f60a442832ac33295215e7aa72b2b7fcaf7a69d77",
+    "multiseed_summary.json": "af41c93664636f9f9baea403ca5d3701954c67a328be3d880f89444e4e2f17da",
+    "multiseed_summary.csv": "8e66060455f31629f9164a97da5bf924b1fb76f6a21e2881f570560aae1ceaff",
+    "shared_phase2_dataset.npz": "dbb5f1ec1fbe5e5435c59e83d4ff7e4118706d8a34a4a440279fddda2949c94d",
+    "shared_phase2_metadata.json": "89f349b881053d99dff9d72b7690ecc0d1cb790cbc0d91f68be39df074ca7feb"
+  },
+  "seeds": {
+    "4001": {
+      "files_present": {
+        "raw_class_sums.npz": true,
+        "seed_result.json": true,
+        "run_config.json": true,
+        "training_history.csv": true,
+        "thresholds.json": true,
+        "validation_metrics.json": true,
+        "test_metrics.json": true,
+        "validation_raw_class_sums.csv": true,
+        "test_raw_class_sums.csv": true,
+        "counterfactual_deltas.csv": true
+      },
+      "files_sha256": {
+        "raw_class_sums.npz": "79e35a238647f7f75a3cb52fb3759eafe1251509950ca6cc4398aba9dd745bd2",
+        "seed_result.json": "a0c70078fed8086eb1c7e42ed6a3bea7b498fa141e6c0491ee4dd8c3bcd8fd77",
+        "run_config.json": "8a224b678c869884acaf43f90385045d10701ef4ea2dcd32112452d1ce5a6acf",
+        "training_history.csv": "90c12e725acbabbd8df81b2ccc5b00d990d8d8fec76b915f680602fb190f16db",
+        "thresholds.json": "a731cb67184cea33e41513859e54c66004de063c4066c4e13132da24ec315b29",
+        "validation_metrics.json": "1e220bc3b68ae3c0cd7d9ec4f41d76bd25d1bcddbd201fddff716bc1401e8135",
+        "test_metrics.json": "4fee0852f0a9373057e204573603320ec5795d7e4ff452c1c60cc8cc667c57af",
+        "validation_raw_class_sums.csv": "3bf85aaf31e8d48b7401a46488bab548b0545681cadcedb5da9b5522e88e3de2",
+        "test_raw_class_sums.csv": "5ba36ed5c64e9c59309fb017e2883142e6835b4a779d498be6f87ef31949730f",
+        "counterfactual_deltas.csv": "000695a254c044f56ff2cec763bdc91b856d13a9719f1ee9108a0fff779fca8c"
+      },
+      "model_file_present": false
+    },
+    "4002": {
+      "files_present": {
+        "raw_class_sums.npz": true,
+        "seed_result.json": true,
+        "run_config.json": true,
+        "training_history.csv": true,
+        "thresholds.json": true,
+        "validation_metrics.json": true,
+        "test_metrics.json": true,
+        "validation_raw_class_sums.csv": true,
+        "test_raw_class_sums.csv": true,
+        "counterfactual_deltas.csv": true
+      },
+      "files_sha256": {
+        "raw_class_sums.npz": "060a9fdb6926ad578f821372e2094b57dfba8f292ae8ea4121ea4113bb01f52a",
+        "seed_result.json": "0ef9c8e32e7f543959ee07d893321b571185e956966223272c96bbecc25b4c33",
+        "run_config.json": "6a1acc26dd4cd70481542f90d8419cfb2d07e849df0e96791e05c9c492d2f85f",
+        "training_history.csv": "0f2100ace6fb0b23097c8ae7e24e1682ed9a8516efc7e8d1ecf906cc4421b0ac",
+        "thresholds.json": "5ea68799e7a4df6c922f0fc4720b90a6484c766a9a45814bf8ecf6000b9fae74",
+        "validation_metrics.json": "1ea9de5f7a772757d621d712317adf42f59f14b892c5214aa6785909d7139914",
+        "test_metrics.json": "e9f5c77fdcf54f21cf4705549a176e6957415f7e8df8d8e39c2e051c353d4214",
+        "validation_raw_class_sums.csv": "e43eb5875da0500ffe5f14784b347180746c8683e250617169e5f19edb0afbfc",
+        "test_raw_class_sums.csv": "3f831520c21a2b3f3ed179dd538ec386f422afccadaece47c91277648fbcdcd1",
+        "counterfactual_deltas.csv": "864ddda4c81a221421049bc12bbc96d252c7e4efc75e29933f84173bc1dc8956"
+      },
+      "model_file_present": false
+    },
+    "4003": {
+      "files_present": {
+        "raw_class_sums.npz": true,
+        "seed_result.json": true,
+        "run_config.json": true,
+        "training_history.csv": true,
+        "thresholds.json": true,
+        "validation_metrics.json": true,
+        "test_metrics.json": true,
+        "validation_raw_class_sums.csv": true,
+        "test_raw_class_sums.csv": true,
+        "counterfactual_deltas.csv": true
+      },
+      "files_sha256": {
+        "raw_class_sums.npz": "d5bf5aaf30d2b8742f97913cf1408b5825273b8391c6dda1e26b47193f398364",
+        "seed_result.json": "7b55dbb33951e2d3fdc28fdb15901e4ead9cbff288cf6f52363df9c0661383ad",
+        "run_config.json": "4282fae61511ef7002a7de88c50f81186b8d02b7f1c621594587e82d369280f1",
+        "training_history.csv": "a416856cf653cf2e676a7d2adc4e1c9a7ae2814e7663ea2dd9459b03c2ab3991",
+        "thresholds.json": "2815b082ce77f5006f3ee6efbe449fcbdc20e9951c861fda040767d9821035d4",
+        "validation_metrics.json": "91da3aba18711890627d02b19d6e8a3c00cf9be4331f23877405607e8867fdca",
+        "test_metrics.json": "2ea7a0e1efa6054efbe3d35208a7325488439f7ffac9e70911a9737cc118982f",
+        "validation_raw_class_sums.csv": "d9d13c198f44438a0cda1d9f3d655b3bcfea36541fbe55ed5e926523f1db6c3b",
+        "test_raw_class_sums.csv": "960bc252062d6995e977fcc62e6d6ce92963f4a11aa7a80e30c55b6a7a8d0f5d",
+        "counterfactual_deltas.csv": "205b8d0608e9137a9662630e4fa5e623a3a897b012ac607b75568391ffeec6ea"
+      },
+      "model_file_present": false
+    },
+    "4004": {
+      "files_present": {
+        "raw_class_sums.npz": true,
+        "seed_result.json": true,
+        "run_config.json": true,
+        "training_history.csv": true,
+        "thresholds.json": true,
+        "validation_metrics.json": true,
+        "test_metrics.json": true,
+        "validation_raw_class_sums.csv": true,
+        "test_raw_class_sums.csv": true,
+        "counterfactual_deltas.csv": true
+      },
+      "files_sha256": {
+        "raw_class_sums.npz": "76df79dbd1b25b749f1d3972927580e49292c46a74123dda418ce72561f1e55a",
+        "seed_result.json": "513ee4aa6afca0a00f5d50b6f9c302dabfbbce10361d5f6a90853eba7b7185ad",
+        "run_config.json": "671a271da3e9ffb297e1b3537f44ab2d42d49593f0b63ee97874c13b61ea8f87",
+        "training_history.csv": "aeba6e0962e49009cf0ff36e2f0dad4dc6ba88e8f4a7492ba5436143457ff73a",
+        "thresholds.json": "b406e085fff6582ead51ec5bf128f3d7636ee5863f72d9e5529c76f7541a8446",
+        "validation_metrics.json": "277134fa2b59ccd24db8dc15b2c8bd9572c7f7257fa03005ac9f60da0141fee3",
+        "test_metrics.json": "37aef835473f4b0655e48ceb23fd08e79dcde230f7014ff86bc5faee805adb41",
+        "validation_raw_class_sums.csv": "9547ac4280d54e493f312ad55e9ea239731d28f1cf0b400bcc8da7f148766ad4",
+        "test_raw_class_sums.csv": "a0c290dce8802d2f7314bf46dcb4be55de570b534e7dafa508e3bf6e6474c025",
+        "counterfactual_deltas.csv": "e6dce1366ba0571c1f1524d0950084e064770cb232d210090374653b2d9b128e"
+      },
+      "model_file_present": false
+    },
+    "4005": {
+      "files_present": {
+        "raw_class_sums.npz": true,
+        "seed_result.json": true,
+        "run_config.json": true,
+        "training_history.csv": true,
+        "thresholds.json": true,
+        "validation_metrics.json": true,
+        "test_metrics.json": true,
+        "validation_raw_class_sums.csv": true,
+        "test_raw_class_sums.csv": true,
+        "counterfactual_deltas.csv": true
+      },
+      "files_sha256": {
+        "raw_class_sums.npz": "72782855db54e4faa819c883f0d11a5fc888eaba689b46aa36d0a40a7bab1282",
+        "seed_result.json": "64686f378ad5e3770ba9ecb54eff30b9329ad61a4c20ff0127c97e62d73fe2fb",
+        "run_config.json": "d86b2efb1bcb2df96d44d2701a80ef7172543596db96aaf3a14e723818f5cd3a",
+        "training_history.csv": "a79e5ca0ce37c7e5456e721fe62e16abf7b01995ad4bd6895b69273e1a3add3d",
+        "thresholds.json": "2163d2800cb1b2564fc3ace4226256138a37c9f07420a6b18dea2437e42152ef",
+        "validation_metrics.json": "31c87cf1c66f337f6aedc9565427c365f3ad87d1b7b6e77fb29a9287953ed70c",
+        "test_metrics.json": "218fe49b1932bc79e65eb1014a91e3d411322ecb54ecd9dce296fed931f7473d",
+        "validation_raw_class_sums.csv": "47c471476f9ac9226724828662450a83a34ef601be7ab20bff17c2f966b32e94",
+        "test_raw_class_sums.csv": "f5f8ba5b1b0bc5e14ff96ddcfc68214ed12a0fc71b9fd51f52a4ee06759f068f",
+        "counterfactual_deltas.csv": "4f309df257327d5620f651f7c0edd44811da31fad05a1db8b6bddde0dd7f5a75"
+      },
+      "model_file_present": false
+    }
+  },
+  "raw_300_sample_windows_present": false,
+  "scientific_files_complete": true,
+  "all_baseline_models_present": false,
+  "model_config": {
+    "T": 20,
+    "epochs": 10,
+    "feature_negation": true,
+    "model_seeds": [
+      4001,
+      4002,
+      4003,
+      4004,
+      4005
+    ],
+    "number_of_clauses": 100,
+    "platform": "CPU",
+    "s": 6.0,
+    "weighted_clauses": false
+  },
+  "seed_execution": true
+}

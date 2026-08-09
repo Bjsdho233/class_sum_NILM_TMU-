@@ -1,0 +1,23 @@
+{
+  "command": [
+    "D:\\projects\\class_sum_rTM_NILM\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "class_sum_rtm_nilm.encoding_ablation",
+    "--worker",
+    "--encoding",
+    "thermometer4_feature_matched",
+    "--output-dir",
+    "D:\\projects\\class_sum_rTM_NILM\\temp\\class_sum_tmu_encoding_ablation\\thermometer4_feature_matched",
+    "--common-npz",
+    "D:\\projects\\class_sum_rTM_NILM\\temp\\class_sum_tmu_encoding_ablation\\shared_continuous_dataset.npz",
+    "--common-metadata",
+    "D:\\projects\\class_sum_rTM_NILM\\temp\\class_sum_tmu_encoding_ablation\\shared_continuous_metadata.json",
+    "--seeds",
+    "4001,4002,4003,4004,4005",
+    "--no-plots"
+  ],
+  "returncode": 0,
+  "stdout": "2026-08-09 08:54:34,902 - matplotlib.font_manager - DEBUG - Using fontManager instance from C:\\Users\\TTH\\.matplotlib\\fontlist-v390.json\n2026-08-09 08:54:35,770 - tmu.util.cuda_profiler - WARNING - Could not import pycuda: No module named 'pycuda'\n2026-08-09 08:54:35,772 - tmu.clause_bank.clause_bank_cuda - ERROR - No module named 'pycuda'\nTraceback (most recent call last):\n  File \"D:\\projects\\class_sum_rTM_NILM\\.venv\\Lib\\site-packages\\tmu\\clause_bank\\clause_bank_cuda.py\", line 41, in <module>\n    from pycuda._driver import Device, Context\nModuleNotFoundError: No module named 'pycuda'\n2026-08-09 08:54:35,772 - tmu.clause_bank.clause_bank_cuda - WARNING - Could not import pycuda. This indicates that it is not installed! A possible fix is to run 'pip install pycuda'. Fallback to CPU ClauseBanks.\n",
+  "stderr": ""
+}

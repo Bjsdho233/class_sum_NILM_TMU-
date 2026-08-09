@@ -1,0 +1,10 @@
+{
+  "output_dir": "D:\\projects\\class_sum_rTM_NILM\\temp\\class_sum_tmu_encoding_ablation",
+  "baseline_parity": true,
+  "rng_reproducibility": true,
+  "encodings": [
+    "binary4_reference",
+    "thermometer4_feature_matched",
+    "thermometer15_level_matched"
+  ]
+}

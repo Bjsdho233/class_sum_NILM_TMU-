@@ -1,0 +1,19 @@
+{
+  "tmu_version": "0.8.3",
+  "python": "3.11.15",
+  "numpy": "1.26.4",
+  "binary_labels": "uint32 vector containing exactly class 0 and class 1",
+  "number_of_classes_initialization": "first fit uses max(y)+1; adapter asserts exactly 2",
+  "class_sum_columns": [
+    "class 0 absent/rest",
+    "class 1 target present"
+  ],
+  "prediction_api": "predict(X, clip_class_sum=False, return_class_sums=True) -> native_prediction, signed (N,2) raw sums",
+  "tie": "NumPy argmax returns first maximum, therefore class 0 absent",
+  "clauses_semantics": "number_of_clauses is per class bank",
+  "unweighted_polarity": "first half +1, second half -1",
+  "fit_call": "one complete shuffled epoch",
+  "global_rng": "CPU ClauseBank seeds process-global pcg32/xorshift; each detector uses a fresh Python process and models are never epoch-interleaved",
+  "pickle_cache": "train/test encoder cache hash and encoded_data are both cleared before pickle",
+  "pickle_scope": "reload inference parity only; global C RNG continuation is not saved"
+}

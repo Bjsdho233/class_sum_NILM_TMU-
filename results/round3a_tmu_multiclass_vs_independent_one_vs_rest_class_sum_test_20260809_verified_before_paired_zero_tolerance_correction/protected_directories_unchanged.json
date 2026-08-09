@@ -1,0 +1,23 @@
+{
+  "experiment_id": "round3a_tmu_multiclass_vs_independent_one_vs_rest_class_sum_test",
+  "experiment_name": "Round 3A — TMU multiclass versus independent one-vs-rest class-sum test",
+  "roots": {
+    "original_multiclass_baseline": {
+      "path": "D:\\projects\\class_sum_rTM_NILM\\temp\\class_sum_tmu",
+      "file_count": 82,
+      "all_files_equal": true
+    },
+    "encoding_ablation_formal_results": {
+      "path": "D:\\projects\\class_sum_rTM_NILM\\temp\\class_sum_tmu_encoding_ablation",
+      "file_count": 231,
+      "all_files_equal": true
+    },
+    "verified_encoding_ablation_archive": {
+      "path": "D:\\projects\\class_sum_rTM_NILM\\results\\phase2_tmu_encoding_ablation_20260809_verified",
+      "file_count": 258,
+      "all_files_equal": true
+    }
+  },
+  "all_files_equal": true,
+  "passed": true
+}

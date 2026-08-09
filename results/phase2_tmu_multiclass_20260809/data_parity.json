@@ -1,0 +1,179 @@
+{
+  "all_arrays_equal": true,
+  "arrays": {
+    "train_continuous": {
+      "equal": true,
+      "target_hash": "208c0335a7eeca8eb109422ca558532da30bbb1ac6beebbe7b24f199195a3bdd",
+      "reference_hash": "208c0335a7eeca8eb109422ca558532da30bbb1ac6beebbe7b24f199195a3bdd",
+      "target_dtype": "<f8",
+      "reference_dtype": "<f8",
+      "target_shape": [
+        150,
+        60
+      ],
+      "reference_shape": [
+        150,
+        60
+      ]
+    },
+    "validation_continuous": {
+      "equal": true,
+      "target_hash": "9b12bec4f5264d8ecba4c54b1153705b9ad36dd5cff5b269027d3e9c356846fe",
+      "reference_hash": "9b12bec4f5264d8ecba4c54b1153705b9ad36dd5cff5b269027d3e9c356846fe",
+      "target_dtype": "<f8",
+      "reference_dtype": "<f8",
+      "target_shape": [
+        240,
+        60
+      ],
+      "reference_shape": [
+        240,
+        60
+      ]
+    },
+    "test_continuous": {
+      "equal": true,
+      "target_hash": "90d76ad5b502aa2de825be6203d4327e637ac121b524be69f819529c0ec3d7a4",
+      "reference_hash": "90d76ad5b502aa2de825be6203d4327e637ac121b524be69f819529c0ec3d7a4",
+      "target_dtype": "<f8",
+      "reference_dtype": "<f8",
+      "target_shape": [
+        240,
+        60
+      ],
+      "reference_shape": [
+        240,
+        60
+      ]
+    },
+    "X_train": {
+      "equal": true,
+      "target_hash": "1acf9ae501ec34961b00c524aaa8780e5523ca1876d20b477b1d00f424783a34",
+      "reference_hash": "1acf9ae501ec34961b00c524aaa8780e5523ca1876d20b477b1d00f424783a34",
+      "target_dtype": "<u4",
+      "reference_dtype": "<u4",
+      "target_shape": [
+        150,
+        240
+      ],
+      "reference_shape": [
+        150,
+        240
+      ]
+    },
+    "X_validation": {
+      "equal": true,
+      "target_hash": "b19e69c81dec50ffcf9c69d65a4e3594bba98ef9fc224a7fe4b966f2c0d523d1",
+      "reference_hash": "b19e69c81dec50ffcf9c69d65a4e3594bba98ef9fc224a7fe4b966f2c0d523d1",
+      "target_dtype": "<u4",
+      "reference_dtype": "<u4",
+      "target_shape": [
+        240,
+        240
+      ],
+      "reference_shape": [
+        240,
+        240
+      ]
+    },
+    "X_test": {
+      "equal": true,
+      "target_hash": "317ddbf30bf9bcfe89caa884e5b8453eb5d17749d1ebc548a4ad1625c8686d1a",
+      "reference_hash": "317ddbf30bf9bcfe89caa884e5b8453eb5d17749d1ebc548a4ad1625c8686d1a",
+      "target_dtype": "<u4",
+      "reference_dtype": "<u4",
+      "target_shape": [
+        240,
+        240
+      ],
+      "reference_shape": [
+        240,
+        240
+      ]
+    },
+    "y_train": {
+      "equal": true,
+      "target_hash": "3a1f2d0b17bf87cf954574e4f00ea49f298f030829d06c9fa702194d83f9f706",
+      "reference_hash": "3a1f2d0b17bf87cf954574e4f00ea49f298f030829d06c9fa702194d83f9f706",
+      "target_dtype": "<u4",
+      "reference_dtype": "<u4",
+      "target_shape": [
+        150
+      ],
+      "reference_shape": [
+        150
+      ]
+    },
+    "Y_train": {
+      "equal": true,
+      "target_hash": "21f62406367cad11d387a8e4204884746590c737f74144efa70beb7bdb23ee28",
+      "reference_hash": "21f62406367cad11d387a8e4204884746590c737f74144efa70beb7bdb23ee28",
+      "target_dtype": "<u4",
+      "reference_dtype": "<u4",
+      "target_shape": [
+        150,
+        3
+      ],
+      "reference_shape": [
+        150,
+        3
+      ]
+    },
+    "Y_validation": {
+      "equal": true,
+      "target_hash": "17ac5cada0c16c3de31b5e5bf96117e63ed11f9c856eb97f459aebca2faf940d",
+      "reference_hash": "17ac5cada0c16c3de31b5e5bf96117e63ed11f9c856eb97f459aebca2faf940d",
+      "target_dtype": "<u4",
+      "reference_dtype": "<u4",
+      "target_shape": [
+        240,
+        3
+      ],
+      "reference_shape": [
+        240,
+        3
+      ]
+    },
+    "Y_test": {
+      "equal": true,
+      "target_hash": "17ac5cada0c16c3de31b5e5bf96117e63ed11f9c856eb97f459aebca2faf940d",
+      "reference_hash": "17ac5cada0c16c3de31b5e5bf96117e63ed11f9c856eb97f459aebca2faf940d",
+      "target_dtype": "<u4",
+      "reference_dtype": "<u4",
+      "target_shape": [
+        240,
+        3
+      ],
+      "reference_shape": [
+        240,
+        3
+      ]
+    },
+    "encoder_mean": {
+      "equal": true,
+      "target_hash": "a0e3cb56616a13838953e753667ad0aa3598b4646eb6e5b39bdb0f36e1fbead1",
+      "reference_hash": "a0e3cb56616a13838953e753667ad0aa3598b4646eb6e5b39bdb0f36e1fbead1",
+      "target_dtype": "<f8",
+      "reference_dtype": "<f8",
+      "target_shape": [
+        60
+      ],
+      "reference_shape": [
+        60
+      ]
+    },
+    "encoder_std": {
+      "equal": true,
+      "target_hash": "50fa149b29bea8aee573b8b349cf7c133e21eb5051467f842903f8038fb24d4c",
+      "reference_hash": "50fa149b29bea8aee573b8b349cf7c133e21eb5051467f842903f8038fb24d4c",
+      "target_dtype": "<f8",
+      "reference_dtype": "<f8",
+      "target_shape": [
+        60
+      ],
+      "reference_shape": [
+        60
+      ]
+    }
+  }
+}

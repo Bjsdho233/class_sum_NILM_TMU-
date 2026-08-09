@@ -1,0 +1,193 @@
+{
+  "benchmark_status": "provisional context only; not a final Han benchmark",
+  "reason": "Han source remained dirty and under concurrent repair. The five-seed artifacts were generated before later pipeline/test/source edits and did not save the complete shared input hashes used by this TMU run.",
+  "old_single_seed": {
+    "test_metrics_path": "D:\\projects\\class_sum_NILM\\temp\\class_sum_mvp\\test_metrics.json",
+    "sha256": "f02ffef21949fdeb46191abaecd569b1eec268715fd9271647e333a5458089d6",
+    "generated_local": "2026-08-08 23:04:50 +01:00",
+    "known_buggy_snapshot": true,
+    "test_isolated_argmax": 1.0,
+    "overall_auroc": {
+      "fridge": 0.4360764,
+      "microwave": 0.5184028,
+      "dishwasher": 0.9986806
+    },
+    "pair_retention": {
+      "fridge": -2.02998,
+      "microwave": -0.80362,
+      "dishwasher": 0.732
+    },
+    "triple_retention": {
+      "fridge": -1.90219,
+      "microwave": -1.23812,
+      "dishwasher": 0.45547
+    },
+    "fixed_macro_f1": 0.74742,
+    "fixed_k0_fpr": 1.0,
+    "dynamic_macro_f1": 0.50576,
+    "dynamic_k0_fpr": 1.0
+  },
+  "repair_snapshot_five_seed": {
+    "summary_path": "D:\\projects\\class_sum_NILM\\temp\\class_sum_han_fixed\\multiseed_summary.json",
+    "sha256": "03c163e91381ebd137b00d252804c2b65857c6f2a82d98b609e0145f1b461522",
+    "generated_local": "2026-08-09 00:13:12 +01:00",
+    "model_seeds": [
+      4001,
+      4002,
+      4003,
+      4004,
+      4005
+    ],
+    "train_final_accuracy": {
+      "mean": 1.0,
+      "std": 0.0
+    },
+    "test_isolated_argmax": {
+      "mean": 1.0,
+      "std": 0.0
+    },
+    "class_mechanism": {
+      "fridge": {
+        "auroc": [
+          0.450972,
+          0.044492
+        ],
+        "E_iso": [
+          4.57,
+          0.7769
+        ],
+        "E_pair": [
+          -5.61,
+          1.7545
+        ],
+        "E_triple": [
+          -4.84,
+          2.2359
+        ],
+        "pair_retention": [
+          -1.76349,
+          0.7535
+        ],
+        "triple_retention": [
+          -1.43532,
+          0.78879
+        ],
+        "pair_positive": [
+          0.03,
+          0.04
+        ],
+        "triple_positive": [
+          0.0,
+          0.0
+        ]
+      },
+      "microwave": {
+        "auroc": [
+          0.6175,
+          0.068788
+        ],
+        "E_iso": [
+          5.07,
+          1.2998
+        ],
+        "E_pair": [
+          -1.11,
+          1.2643
+        ],
+        "E_triple": [
+          -2.77,
+          2.0612
+        ],
+        "pair_retention": [
+          -0.3573,
+          0.43473
+        ],
+        "triple_retention": [
+          -0.74042,
+          0.65878
+        ],
+        "pair_positive": [
+          0.24,
+          0.23958
+        ],
+        "triple_positive": [
+          0.01,
+          0.02
+        ]
+      },
+      "dishwasher": {
+        "auroc": [
+          0.991528,
+          0.010573
+        ],
+        "E_iso": [
+          12.94,
+          1.8554
+        ],
+        "E_pair": [
+          10.05,
+          1.501
+        ],
+        "E_triple": [
+          7.31,
+          1.2843
+        ],
+        "pair_retention": [
+          0.81745,
+          0.03522
+        ],
+        "triple_retention": [
+          0.60937,
+          0.04711
+        ],
+        "pair_positive": [
+          1.0,
+          0.0
+        ],
+        "triple_positive": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    "pair_strict_all_positive": [
+      0.02,
+      0.03232
+    ],
+    "triple_strict_all_positive": [
+      0.0,
+      0.0
+    ],
+    "fixed_macro_f1": [
+      0.79293,
+      0.00558
+    ],
+    "fixed_k0_fpr": [
+      1.0,
+      0.0
+    ],
+    "dynamic_macro_f1": [
+      0.63978,
+      0.05952
+    ],
+    "dynamic_k0_fpr": [
+      1.0,
+      0.0
+    ],
+    "always_on_macro_f1": [
+      0.6666667,
+      0.0
+    ],
+    "always_on_k0_fpr": [
+      1.0,
+      0.0
+    ]
+  },
+  "qualitative_pattern": {
+    "dishwasher": "stable under overlap",
+    "fridge": "collapses under overlap",
+    "microwave": "unstable/route-dependent"
+  },
+  "shared_data_parity_for_tmu_snapshot": true,
+  "comparison_policy": "Compare qualitative patterns and dimensionless summaries cautiously. Do not directly compare Han and TMU raw score magnitude, and do not promote the repair snapshot to a final benchmark."
+}

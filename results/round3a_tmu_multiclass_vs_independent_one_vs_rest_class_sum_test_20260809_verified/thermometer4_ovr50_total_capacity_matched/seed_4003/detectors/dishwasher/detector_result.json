@@ -1,0 +1,305 @@
+{
+  "experiment_id": "round3a_tmu_multiclass_vs_independent_one_vs_rest_class_sum_test",
+  "experiment_name": "Round 3A — TMU multiclass versus independent one-vs-rest class-sum test",
+  "condition_id": "thermometer4_ovr50_total_capacity_matched",
+  "condition_display_name": "Thermometer 4-bit feature-matched encoding with total-capacity-matched three independent one-vs-rest TMs, 50 clauses per class",
+  "root_seed": 4003,
+  "device": "dishwasher",
+  "device_id": 2,
+  "child_seed": 885602160,
+  "class_mapping": {
+    "absent_or_rest": 0,
+    "target_present": 1
+  },
+  "training_label_counts": {
+    "0": 100,
+    "1": 50
+  },
+  "training_rows_per_epoch": 150,
+  "epochs": 10,
+  "runtime_seconds": 0.2596778000006452,
+  "final_train_accuracy": 1.0,
+  "validation_k1_target_vs_other_margin_auroc": 0.98875,
+  "validation_k1_target_vs_other_S_present_auroc": 0.983125,
+  "implementation_gate_margin_auroc_at_least_0_95": true,
+  "raw_score_semantics": {
+    "class_0": "S_absent",
+    "class_1": "S_present",
+    "primary_mechanism_score": "S_present",
+    "secondary_decision_score": "margin=S_present-S_absent",
+    "raw_class_sum_range": [
+      -25,
+      25
+    ],
+    "margin_range": [
+      -50,
+      50
+    ],
+    "tie_prediction": "class 0 absent",
+    "clip_class_sum": false
+  },
+  "model_artifact": {
+    "file": "model.pkl",
+    "bytes": 366349,
+    "sha256": "e73e4306fddbb262d2ff23ec90166f23f26164fbac70873524ed670f9d9afcd5",
+    "reload_raw_class_sums_equal": true,
+    "reload_checks": {
+      "test": {
+        "rows": 240,
+        "native_prediction_equal": true,
+        "raw_class_sums_equal": true
+      },
+      "validation": {
+        "rows": 240,
+        "native_prediction_equal": true,
+        "raw_class_sums_equal": true
+      }
+    }
+  },
+  "data_record": {
+    "frozen_dir": "D:\\projects\\class_sum_rTM_NILM\\results\\phase2_tmu_encoding_ablation_20260809_verified",
+    "common_file_sha256": "4d3ba606a575f3989da4f1ab943f363bfe557202fb17141299c7cd0e133f0da9",
+    "metadata_file_sha256": "7968b287bca0eee2a2bb15613c212600baba985d655d674ce8fd005e51588e82",
+    "encoded_file_sha256": "a2bfd7f08b7de990dbe03444fb0909999a8c05118665e6ab1ff79a9a333f5c38",
+    "common_arrays": {
+      "encoder_mean": {
+        "sha256": "a0e3cb56616a13838953e753667ad0aa3598b4646eb6e5b39bdb0f36e1fbead1",
+        "dtype": "<f8",
+        "shape": [
+          60
+        ]
+      },
+      "encoder_std": {
+        "sha256": "50fa149b29bea8aee573b8b349cf7c133e21eb5051467f842903f8038fb24d4c",
+        "dtype": "<f8",
+        "shape": [
+          60
+        ]
+      },
+      "encoder_n_bit": {
+        "sha256": "d10479e4560803aaaba606082599915bbc1412becaffc39c2fcc79f5e3c021ed",
+        "dtype": "<i8",
+        "shape": []
+      },
+      "class_names": {
+        "sha256": "fdab866773173e3478af14ae57af2adb4553a2aa7313c37c97684f20c839e18d",
+        "dtype": "<U10",
+        "shape": [
+          3
+        ]
+      },
+      "train_raw_windows": {
+        "sha256": "7509904fe578db117f7c31f341d3d567514dcb76ad9a87111d64513053b1f7d7",
+        "dtype": "<f8",
+        "shape": [
+          150,
+          300
+        ]
+      },
+      "train_continuous": {
+        "sha256": "208c0335a7eeca8eb109422ca558532da30bbb1ac6beebbe7b24f199195a3bdd",
+        "dtype": "<f8",
+        "shape": [
+          150,
+          60
+        ]
+      },
+      "Y_train": {
+        "sha256": "21f62406367cad11d387a8e4204884746590c737f74144efa70beb7bdb23ee28",
+        "dtype": "<u4",
+        "shape": [
+          150,
+          3
+        ]
+      },
+      "class_ids_train": {
+        "sha256": "3a1f2d0b17bf87cf954574e4f00ea49f298f030829d06c9fa702194d83f9f706",
+        "dtype": "<u4",
+        "shape": [
+          150
+        ]
+      },
+      "validation_raw_windows": {
+        "sha256": "9d401cef2c2f4538f3669c2a7c1db2e67aadbf306022ef2f600eb2f21d7bbdfd",
+        "dtype": "<f8",
+        "shape": [
+          240,
+          300
+        ]
+      },
+      "validation_continuous": {
+        "sha256": "9b12bec4f5264d8ecba4c54b1153705b9ad36dd5cff5b269027d3e9c356846fe",
+        "dtype": "<f8",
+        "shape": [
+          240,
+          60
+        ]
+      },
+      "Y_validation": {
+        "sha256": "17ac5cada0c16c3de31b5e5bf96117e63ed11f9c856eb97f459aebca2faf940d",
+        "dtype": "<u4",
+        "shape": [
+          240,
+          3
+        ]
+      },
+      "class_ids_validation": {
+        "sha256": "cb16b7d4f8980e1923436ac7cf6278dcadfe2371bc7404f3c3213eefa1db11b6",
+        "dtype": "<u4",
+        "shape": [
+          240
+        ]
+      },
+      "test_raw_windows": {
+        "sha256": "460756b2de24424a4527358ce060d8b816fd381a4bb850de9dd04f9ba3a50fd1",
+        "dtype": "<f8",
+        "shape": [
+          240,
+          300
+        ]
+      },
+      "test_continuous": {
+        "sha256": "90d76ad5b502aa2de825be6203d4327e637ac121b524be69f819529c0ec3d7a4",
+        "dtype": "<f8",
+        "shape": [
+          240,
+          60
+        ]
+      },
+      "Y_test": {
+        "sha256": "17ac5cada0c16c3de31b5e5bf96117e63ed11f9c856eb97f459aebca2faf940d",
+        "dtype": "<u4",
+        "shape": [
+          240,
+          3
+        ]
+      },
+      "class_ids_test": {
+        "sha256": "cb16b7d4f8980e1923436ac7cf6278dcadfe2371bc7404f3c3213eefa1db11b6",
+        "dtype": "<u4",
+        "shape": [
+          240
+        ]
+      },
+      "y_train": {
+        "sha256": "3a1f2d0b17bf87cf954574e4f00ea49f298f030829d06c9fa702194d83f9f706",
+        "dtype": "<u4",
+        "shape": [
+          150
+        ]
+      }
+    },
+    "encoded_arrays": {
+      "X_train": {
+        "sha256": "72168b197456147e24e027720c6ba102d6f5be2cdd053be4b2d3644e3182c9f6",
+        "dtype": "<u4",
+        "shape": [
+          150,
+          240
+        ]
+      },
+      "X_validation": {
+        "sha256": "79d66027817ed3d917a53c9de0b461c54ee2a24aa6d858705a68c0b0b397dc98",
+        "dtype": "<u4",
+        "shape": [
+          240,
+          240
+        ]
+      },
+      "X_test": {
+        "sha256": "951ce337c805052d62acd0575b46b1084271f94a723834c9dd365d2571073b1c",
+        "dtype": "<u4",
+        "shape": [
+          240,
+          240
+        ]
+      }
+    },
+    "counterfactual_metadata_sha256": "c6a6b3a2cace9c5b8ee48b39a524ddc786a09859b1941831e9e9a8ab4be6d796",
+    "group_ids_sha256": {
+      "train": "e6f29ed5bce2fafbf11314d4292484d4eb0b9256603fd9c3b49184944a19b7f7",
+      "validation": "c1744613616eded4ca23d5545a489ea3d7241925f8cef026a63daef41228150e",
+      "test": "b3ead6dcf701b526e8d96e10f592a2cf6d756355dc297b2622aa0253e27c0fd1"
+    },
+    "active_sets_sha256": {
+      "train": "89a83530c01f00537cd1bbefda6669cd18a48a8651a30103d07be55182249e6f",
+      "validation": "98132c116466ac0d26b1b31c4c0cef2ea33bc773fb8afb7e00a6dd4fc590e350",
+      "test": "98132c116466ac0d26b1b31c4c0cef2ea33bc773fb8afb7e00a6dd4fc590e350"
+    }
+  },
+  "raw_scores_file_sha256": "e0ba115e1b590b50c9d6fb9ab7dbd4bbba3d907f8bd1e8c131f2547dd18cb24d",
+  "array_hashes": {
+    "validation_native_prediction": {
+      "sha256": "1b2dc93ed7f6c18ba79ebb58c592e3ef949c1b7fad7766ebdab0ea9d6e6d18d2",
+      "dtype": "<u4",
+      "shape": [
+        240
+      ]
+    },
+    "validation_class_sums": {
+      "sha256": "898b3960f47cf9f90c03b8d688b2e32a89ea620a20b523d0f4441261f6f02d20",
+      "dtype": "<i4",
+      "shape": [
+        240,
+        2
+      ]
+    },
+    "validation_S_absent": {
+      "sha256": "80896b22597f1a114fda0b89289aa95838195bfa178fa88a170a6dba9370c37c",
+      "dtype": "<i4",
+      "shape": [
+        240
+      ]
+    },
+    "validation_S_present": {
+      "sha256": "0e1109dc45506665bc4e1f5f384613467438cf155c4035b963a52f350cd698d3",
+      "dtype": "<i4",
+      "shape": [
+        240
+      ]
+    },
+    "validation_margin": {
+      "sha256": "e9a21d5b5fc5d030f3ce476915a526ba4ce4ed8b7162ddebb3bb8cd557ada44e",
+      "dtype": "<i4",
+      "shape": [
+        240
+      ]
+    },
+    "test_native_prediction": {
+      "sha256": "5bf08cace16f3dac171d1e037faed0db9273b8cf20843b9334baf147daceab07",
+      "dtype": "<u4",
+      "shape": [
+        240
+      ]
+    },
+    "test_class_sums": {
+      "sha256": "a58728e3840aa708e7d8519ece44204c8f4609b868bd9a0388dda00484c62d6e",
+      "dtype": "<i4",
+      "shape": [
+        240,
+        2
+      ]
+    },
+    "test_S_absent": {
+      "sha256": "034df77b4e473e09b07bf19383a0d21aa5c46ed744e302e57634391d8ceb83e3",
+      "dtype": "<i4",
+      "shape": [
+        240
+      ]
+    },
+    "test_S_present": {
+      "sha256": "0c47a28a8af1b2ef2f332a74747f6278b0ff370f114c166107832c71ee71012e",
+      "dtype": "<i4",
+      "shape": [
+        240
+      ]
+    },
+    "test_margin": {
+      "sha256": "d7bae3a5a5719bd62c0d6305f7dfec6059ca5570455842a94ec303fb1b0cef71",
+      "dtype": "<i4",
+      "shape": [
+        240
+      ]
+    }
+  }
+}

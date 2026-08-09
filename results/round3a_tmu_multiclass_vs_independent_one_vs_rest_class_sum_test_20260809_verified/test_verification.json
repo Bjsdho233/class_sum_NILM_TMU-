@@ -1,0 +1,25 @@
+{
+  "experiment_id": "round3a_tmu_multiclass_vs_independent_one_vs_rest_class_sum_test",
+  "experiment_name": "Round 3A — TMU multiclass versus independent one-vs-rest class-sum test",
+  "command": [
+    "D:\\projects\\class_sum_rTM_NILM\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_*.py",
+    "-v"
+  ],
+  "returncode": 0,
+  "tests_run": 75,
+  "unittest_reported_seconds": 10.702,
+  "wall_runtime_seconds": 13.057327900001837,
+  "passed": true,
+  "expected_warnings": [
+    "pycuda is not installed; TMU uses CPU ClauseBanks",
+    "TMU 0.8.3 may emit NumPy uint32 deprecation warnings"
+  ]
+}

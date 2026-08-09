@@ -1,0 +1,180 @@
+{
+  "S_present": {
+    "legacy": {
+      "selected_on": "validation only (overlap k=0/1/2/3 labels)",
+      "clauses_training_scope": "isolated train only; validation labels never update clauses",
+      "class_mapping": {
+        "fridge": 0,
+        "microwave": 1,
+        "dishwasher": 2
+      },
+      "fixed_per_class": {
+        "thresholds": [
+          -7,
+          0,
+          2
+        ],
+        "comparison": ">="
+      },
+      "dynamic_mvp": {
+        "formula_name": "project_mvp_absent_mad_relative_margin",
+        "absent_median": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "absent_mad": [
+          4.0,
+          1.0,
+          1.0
+        ],
+        "denominator": [
+          5.0,
+          2.0,
+          2.0
+        ],
+        "tau": -1.0,
+        "delta": 1.0,
+        "tau_candidates": [
+          -1.0,
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0,
+          3.0,
+          4.0
+        ],
+        "delta_candidates": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0,
+          3.0,
+          4.0,
+          6.0
+        ],
+        "comparison": "Z_c >= max(tau, max_j(Z_j) - delta)"
+      }
+    },
+    "background_constrained": {
+      "selected_on": "validation only",
+      "constraint": "per-device absent FPR <= 0.05",
+      "objective": "maximize recall; lowest threshold breaks recall ties",
+      "max_absent_fpr": 0.05,
+      "thresholds": [
+        10,
+        1,
+        2
+      ],
+      "comparison": ">=",
+      "per_device": {
+        "fridge": {
+          "threshold": 10,
+          "validation_absent_fpr": 0.008333333333333333,
+          "validation_recall": 0.008333333333333333
+        },
+        "microwave": {
+          "threshold": 1,
+          "validation_absent_fpr": 0.0,
+          "validation_recall": 0.275
+        },
+        "dishwasher": {
+          "threshold": 2,
+          "validation_absent_fpr": 0.0,
+          "validation_recall": 0.85
+        }
+      }
+    }
+  },
+  "margin": {
+    "legacy": {
+      "selected_on": "validation only (overlap k=0/1/2/3 labels)",
+      "clauses_training_scope": "isolated train only; validation labels never update clauses",
+      "class_mapping": {
+        "fridge": 0,
+        "microwave": 1,
+        "dishwasher": 2
+      },
+      "fixed_per_class": {
+        "thresholds": [
+          -13,
+          0,
+          2
+        ],
+        "comparison": ">="
+      },
+      "dynamic_mvp": {
+        "formula_name": "project_mvp_absent_mad_relative_margin",
+        "absent_median": [
+          0.5,
+          -2.0,
+          -3.0
+        ],
+        "absent_mad": [
+          6.5,
+          1.5,
+          3.5
+        ],
+        "denominator": [
+          7.5,
+          2.5,
+          4.5
+        ],
+        "tau": -1.0,
+        "delta": 1.5,
+        "tau_candidates": [
+          -1.0,
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0,
+          3.0,
+          4.0
+        ],
+        "delta_candidates": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0,
+          3.0,
+          4.0,
+          6.0
+        ],
+        "comparison": "Z_c >= max(tau, max_j(Z_j) - delta)"
+      }
+    },
+    "background_constrained": {
+      "selected_on": "validation only",
+      "constraint": "per-device absent FPR <= 0.05",
+      "objective": "maximize recall; lowest threshold breaks recall ties",
+      "max_absent_fpr": 0.05,
+      "thresholds": [
+        20,
+        1,
+        2
+      ],
+      "comparison": ">=",
+      "per_device": {
+        "fridge": {
+          "threshold": 20,
+          "validation_absent_fpr": 0.008333333333333333,
+          "validation_recall": 0.008333333333333333
+        },
+        "microwave": {
+          "threshold": 1,
+          "validation_absent_fpr": 0.0,
+          "validation_recall": 0.2916666666666667
+        },
+        "dishwasher": {
+          "threshold": 2,
+          "validation_absent_fpr": 0.0,
+          "validation_recall": 0.8833333333333333
+        }
+      }
+    }
+  }
+}

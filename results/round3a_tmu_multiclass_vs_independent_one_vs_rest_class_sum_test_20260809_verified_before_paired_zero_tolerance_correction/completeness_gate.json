@@ -1,0 +1,265 @@
+{
+  "experiment_id": "round3a_tmu_multiclass_vs_independent_one_vs_rest_class_sum_test",
+  "experiment_name": "Round 3A — TMU multiclass versus independent one-vs-rest class-sum test",
+  "conditions": {
+    "binary4_multiclass100": {
+      "condition_display_name": "Ordinary binary 4-bit encoding with one three-class multiclass TM, 100 clauses per class",
+      "seeds": {
+        "4001": {
+          "passed": true,
+          "models": {
+            "frozen_multiclass_reference": true
+          }
+        },
+        "4002": {
+          "passed": true,
+          "models": {
+            "frozen_multiclass_reference": true
+          }
+        },
+        "4003": {
+          "passed": true,
+          "models": {
+            "frozen_multiclass_reference": true
+          }
+        },
+        "4004": {
+          "passed": true,
+          "models": {
+            "frozen_multiclass_reference": true
+          }
+        },
+        "4005": {
+          "passed": true,
+          "models": {
+            "frozen_multiclass_reference": true
+          }
+        }
+      },
+      "five_root_seeds_complete": true
+    },
+    "thermometer4_multiclass100": {
+      "condition_display_name": "Thermometer 4-bit feature-matched encoding with one three-class multiclass TM, 100 clauses per class",
+      "seeds": {
+        "4001": {
+          "passed": true,
+          "models": {
+            "frozen_multiclass_reference": true
+          }
+        },
+        "4002": {
+          "passed": true,
+          "models": {
+            "frozen_multiclass_reference": true
+          }
+        },
+        "4003": {
+          "passed": true,
+          "models": {
+            "frozen_multiclass_reference": true
+          }
+        },
+        "4004": {
+          "passed": true,
+          "models": {
+            "frozen_multiclass_reference": true
+          }
+        },
+        "4005": {
+          "passed": true,
+          "models": {
+            "frozen_multiclass_reference": true
+          }
+        }
+      },
+      "five_root_seeds_complete": true
+    },
+    "binary4_ovr100": {
+      "condition_display_name": "Ordinary binary 4-bit encoding with three independent one-vs-rest TMs, 100 clauses per class",
+      "seeds": {
+        "4001": {
+          "passed": true,
+          "models": {
+            "fridge": true,
+            "microwave": true,
+            "dishwasher": true
+          }
+        },
+        "4002": {
+          "passed": true,
+          "models": {
+            "fridge": true,
+            "microwave": true,
+            "dishwasher": true
+          }
+        },
+        "4003": {
+          "passed": true,
+          "models": {
+            "fridge": true,
+            "microwave": true,
+            "dishwasher": true
+          }
+        },
+        "4004": {
+          "passed": true,
+          "models": {
+            "fridge": true,
+            "microwave": true,
+            "dishwasher": true
+          }
+        },
+        "4005": {
+          "passed": true,
+          "models": {
+            "fridge": true,
+            "microwave": true,
+            "dishwasher": true
+          }
+        }
+      },
+      "five_root_seeds_complete": true
+    },
+    "thermometer4_ovr100": {
+      "condition_display_name": "Thermometer 4-bit feature-matched encoding with three independent one-vs-rest TMs, 100 clauses per class",
+      "seeds": {
+        "4001": {
+          "passed": true,
+          "models": {
+            "fridge": true,
+            "microwave": true,
+            "dishwasher": true
+          }
+        },
+        "4002": {
+          "passed": true,
+          "models": {
+            "fridge": true,
+            "microwave": true,
+            "dishwasher": true
+          }
+        },
+        "4003": {
+          "passed": true,
+          "models": {
+            "fridge": true,
+            "microwave": true,
+            "dishwasher": true
+          }
+        },
+        "4004": {
+          "passed": true,
+          "models": {
+            "fridge": true,
+            "microwave": true,
+            "dishwasher": true
+          }
+        },
+        "4005": {
+          "passed": true,
+          "models": {
+            "fridge": true,
+            "microwave": true,
+            "dishwasher": true
+          }
+        }
+      },
+      "five_root_seeds_complete": true
+    },
+    "binary4_ovr50_total_capacity_matched": {
+      "condition_display_name": "Ordinary binary 4-bit encoding with total-capacity-matched three independent one-vs-rest TMs, 50 clauses per class",
+      "seeds": {
+        "4001": {
+          "passed": true,
+          "models": {
+            "fridge": true,
+            "microwave": true,
+            "dishwasher": true
+          }
+        },
+        "4002": {
+          "passed": true,
+          "models": {
+            "fridge": true,
+            "microwave": true,
+            "dishwasher": true
+          }
+        },
+        "4003": {
+          "passed": true,
+          "models": {
+            "fridge": true,
+            "microwave": true,
+            "dishwasher": true
+          }
+        },
+        "4004": {
+          "passed": true,
+          "models": {
+            "fridge": true,
+            "microwave": true,
+            "dishwasher": true
+          }
+        },
+        "4005": {
+          "passed": true,
+          "models": {
+            "fridge": true,
+            "microwave": true,
+            "dishwasher": true
+          }
+        }
+      },
+      "five_root_seeds_complete": true
+    },
+    "thermometer4_ovr50_total_capacity_matched": {
+      "condition_display_name": "Thermometer 4-bit feature-matched encoding with total-capacity-matched three independent one-vs-rest TMs, 50 clauses per class",
+      "seeds": {
+        "4001": {
+          "passed": true,
+          "models": {
+            "fridge": true,
+            "microwave": true,
+            "dishwasher": true
+          }
+        },
+        "4002": {
+          "passed": true,
+          "models": {
+            "fridge": true,
+            "microwave": true,
+            "dishwasher": true
+          }
+        },
+        "4003": {
+          "passed": true,
+          "models": {
+            "fridge": true,
+            "microwave": true,
+            "dishwasher": true
+          }
+        },
+        "4004": {
+          "passed": true,
+          "models": {
+            "fridge": true,
+            "microwave": true,
+            "dishwasher": true
+          }
+        },
+        "4005": {
+          "passed": true,
+          "models": {
+            "fridge": true,
+            "microwave": true,
+            "dishwasher": true
+          }
+        }
+      },
+      "five_root_seeds_complete": true
+    }
+  },
+  "six_conditions_five_seeds_complete": true,
+  "all_OVR_models_reload_equal": true,
+  "passed": true
+}

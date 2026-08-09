@@ -1,0 +1,25 @@
+{
+  "tmu_version": "0.8.3",
+  "entrypoint": "tmu.models.classification.vanilla_classifier.TMClassifier",
+  "constructor_signature": "(number_of_clauses: int, T: int, s: float, confidence_driven_updating: bool = False, type_i_ii_ratio: float = 1.0, type_i_feedback: bool = True, type_ii_feedback: bool = True, type_iii_feedback: bool = False, d: float = 200.0, platform: str = 'CPU', patch_dim=None, feature_negation=True, boost_true_positive_feedback=1, reuse_random_feedback=0, max_included_literals=None, number_of_state_bits_ta=8, number_of_state_bits_ind=8, weighted_clauses=False, clause_drop_p=0.0, literal_drop_p=0.0, batch_size=100, incremental=True, type_ia_ii_feedback_ratio=0, absorbing=-1, absorbing_include=None, absorbing_exclude=None, literal_sampling=1.0, feedback_rate_excluded_literals=1, literal_insertion_state=-1, seed=None)",
+  "fit_signature": "(self, X: numpy.ndarray[numpy.uint32], Y: numpy.ndarray[numpy.uint32], shuffle: bool = True, metrics: Optional[list] = None, *args, **kwargs)",
+  "predict_signature": "(self, X: numpy.ndarray, clip_class_sum: bool = False, return_class_sums: bool = False, **kwargs)",
+  "semantics_verified_from_local_source": {
+    "number_of_clauses": "100 per class; three classes create 300 clauses total. Each class has 50 positive and 50 negative clauses.",
+    "polarity_and_weights": "For each class the first half starts at +1 and the second half at -1. weighted_clauses=False leaves these weights fixed.",
+    "fit": "One fit(X, y, shuffle=True) call traverses every training row once and is one epoch; it returns a metrics dict, not a model.",
+    "raw_class_sums": "predict(..., clip_class_sum=False, return_class_sums=True) returns signed int32 dot products of clause outputs and weights, without [-T,T] clipping.",
+    "raw_range": "With 100 unweighted clauses/class the theoretical raw range is [-50,+50]. Dividing by 100 gives optional normalized range [-0.5,+0.5].",
+    "seed": "The seed reaches wrapper-visible NumPy RandomState instances and CPU C PCG/xorshift entry points. The C RNG is library-global, so seeds are trained to completion sequentially and never round-robin interleaved. Same-seed sequential reproducibility was locally checked."
+  },
+  "local_source_evidence": {
+    "classifier": "D:\\projects\\class_sum_rTM_NILM\\.venv\\Lib\\site-packages\\tmu\\models\\classification\\vanilla_classifier.py",
+    "classifier_constructor_lines": "32-103",
+    "classifier_clause_weight_lines": "107-177",
+    "classifier_fit_lines": "367-419",
+    "classifier_predict_lines": "421-475",
+    "base_model": "D:\\projects\\class_sum_rTM_NILM\\.venv\\Lib\\site-packages\\tmu\\models\\base.py",
+    "cpu_clause_bank": "D:\\projects\\class_sum_rTM_NILM\\.venv\\Lib\\site-packages\\tmu\\clause_bank\\clause_bank.py"
+  },
+  "defaults_policy": "Only number_of_clauses, T, s, platform, feature_negation, weighted_clauses, and seed are passed; every other TMU 0.8.3 constructor parameter remains its standard default."
+}
